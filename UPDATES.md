@@ -4,7 +4,13 @@ Screenshots, showcases and concise briefings live here in the repository so they
 
 [Roadmap](ROADMAP.md) · [Latest briefing](docs/briefings/LATEST.md) · [Development workflow](docs/WORKFLOW.md)
 
-## Latest development — isolated map candidate
+## Latest asset study — subscription outputs
+
+![Actual Linux subscription showcase](docs/briefings/images/2026-11-29-showcase/player-overview.png)
+
+Four Meshy models, three Unity AI material studies and six sound auditions are in a separate local player. Meshy used 220 credits (22.45% of its observed expiring pool); Unity used 226/1000 (22.6%). Soldier rig/motion trials are archived separately. These are candidates with recorded defects, not gameplay replacements. [Briefing, controls and limits](docs/briefings/2026-11-29-subscriptions.md).
+
+## Map candidate foundation
 
 The terrain experiment now has separate scene, mesh/navigation, Linux build and save destinations. It remains a 600m clone; generation/persistence/reload checks and an actual-player smoke passed. [Briefing and screenshot](docs/briefings/2026-11-15-candidate.md) · [Build provenance](docs/maps/M01-CANDIDATE-BUILD.json)
 
@@ -33,6 +39,7 @@ Switching to the disc keeps its current placeholder while the new rifle is hidde
 
 | Update | What changed | Evidence |
 | --- | --- | --- |
+| [2026-11-29 — Subscription study](docs/briefings/2026-11-29-subscriptions.md) | Meshy models, Unity materials/sounds and staged motion trials | Exact credit debits, actual-build gallery and defect records |
 | [2026-11-15 — Isolated map candidate](docs/briefings/2026-11-15-candidate.md) | Separate experiment assets/saves, legacy compatibility and editor reload | Targeted checks, default field validation, Linux build and rendered smoke passed |
 | [2026-11-15 — Paired review-tool trial](docs/reviews/README.md) | PR-Agent and Alibaba OpenCodeReview; separate outputs for later audit | Hosted trial evidence and coverage limits; no gameplay change |
 | [2026-11-15 — Map layout foundation](docs/briefings/2026-11-15-layout.md) | Shared current layout and GitHub update pages; larger map still planned | Generation/runtime/field checks and new candidate smoke passed |

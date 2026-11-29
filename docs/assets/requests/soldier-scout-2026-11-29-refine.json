@@ -1,0 +1,11 @@
+{
+  "mode": "refine",
+  "preview_task_id": "01a229a4-1b4a-7705-a75a-3d8d1b959481",
+  "enable_pbr": true,
+  "texture_resolution": "2k",
+  "texture_prompt": "Original industrial science fiction field equipment. Matte graphite structural parts, desaturated steel armor plates, small warm ivory panels, restrained wear on exposed corners, no text, no logos, no baked shadows or lighting. Broad clean color regions, neutral grayscale armor with small cyan equipment indicators. Keep areas suitable for later team-color overlays neutral.",
+  "target_formats": [
+    "fbx",
+    "glb"
+  ]
+}

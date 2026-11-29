@@ -1,0 +1,14 @@
+{
+  "mode": "preview",
+  "prompt": "Original industrial sci-fi handheld DISC LAUNCHER. Wide flat horizontal machine, NOT a tube barrel: short broad rectangular nose with a large clearly open horizontal exit slot, circular flat discus chamber behind nose, visible thick circular disc rim inside the chamber. Front silhouette is a wide low rectangle. Short broad body, compact pistol grip underneath rear, small trigger guard, angular shoulder pad behind body. Width 0.3m length 0.7m. Plain large hard-surface armor plates, minimal recessed panel seams. Single isolated complete connected weapon, no human, no bullets, no text or logos, no floating parts. Distinct original equipment for a team aerial shooter, no franchise references.",
+  "ai_model": "meshy-7.1",
+  "model_type": "standard",
+  "geometry_resolution": "standard",
+  "should_remesh": true,
+  "topology": "triangle",
+  "target_polycount": 8000,
+  "target_formats": [
+    "fbx",
+    "glb"
+  ]
+}

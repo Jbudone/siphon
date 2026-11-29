@@ -1,0 +1,14 @@
+{
+  "mode": "preview",
+  "prompt": "Original industrial sci-fi equipment for Siphon, a fast aerial team shooter. Compact shoulder-fired disc launcher, 0.8 metre long. Squared forward receiver with wide horizontal disc exit slot, low circular magazine drum beneath, open trigger guard, sturdy pistol grip and short shoulder stock. Broad clean wedge surfaces, unmistakable side silhouette. Large clean forms, restrained panel seams. Single isolated complete model. No text, logos, background, floating pieces or recognizable franchise features. Geometry only; neutral untextured model.",
+  "ai_model": "meshy-7.1",
+  "model_type": "standard",
+  "geometry_resolution": "standard",
+  "should_remesh": true,
+  "topology": "triangle",
+  "target_polycount": 8000,
+  "target_formats": [
+    "glb",
+    "fbx"
+  ]
+}

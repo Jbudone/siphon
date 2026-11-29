@@ -1,0 +1,12 @@
+{
+  "model": "patina-material",
+  "params": {
+    "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+    "width": 1024,
+    "height": 1024,
+    "enable_prompt_expansion": false
+  },
+  "out": "artifacts/unity-ai/2026-11-29/industrial-deck.png",
+  "org": "1375988431442",
+  "purpose": "Siphon material candidate; no baseline terrain replacement"
+}

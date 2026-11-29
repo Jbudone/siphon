@@ -95,4 +95,15 @@ This is a local field test with fourteen team bots, five creatures, and one Ward
 
 The 600-meter graybox has forests, icefields, supply routes, ruins and a guarded vault. The new economy, survival, automation and persistence systems are small playable slices. Large biome depths, a full tech tree, more boss equipment, drones, industrial logistics, authoritative networking, distant-agent simulation and a production persistent world remain future work. Human playtesting is needed for feel, readability and balance.
 
+## Subscription asset showcase
+
+Run `Builds/SubscriptionShowcase/Siphon.x86_64` for the separate model, material and sound study, or open `Assets/Siphon/Scenes/SubscriptionShowcase.unity`. Keys 1–7 focus an exhibit, A/D orbit, O returns to overview, and Escape quits. Sound buttons audition one sample at 20% source volume. These are candidates; the assault scenes retain their accepted visuals and gameplay. [Production and limitations](docs/assets/UNITY-AI-2026-11-29.md) · [Build checks](docs/assets/SHOWCASE-CHECKS.md).
+
+```sh
+"$UNITY" -batchmode -nographics -projectPath "$PWD" -executeMethod Siphon.Editor.SubscriptionShowcaseValidation.Run -logFile /tmp/siphon-showcase-validation.log
+"$UNITY" -batchmode -nographics -projectPath "$PWD" -executeMethod Siphon.Editor.SubscriptionShowcaseBuilder.BuildLinux -quit -logFile /tmp/siphon-showcase-build.log
+```
+
+Staged heavy rig/motions are separate Git LFS originals under `docs/assets/motion-trials/`; inspect them with `env -u UNITY_NO_AUTH_BROKER unity ai preview docs/assets/motion-trials/heavy-idle.glb --open`. They are not played by the static showcase.
+
 The design and open questions live in [CONTEXT.md](CONTEXT.md). Initial server scope is recorded in [the architecture decision](docs/adr/0001-initial-server-scope.md). A Unity MCP bridge is not installed or connected; the installed editor provides direct automation.

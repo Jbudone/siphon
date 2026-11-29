@@ -1,0 +1,11 @@
+{
+  "model": "uthana-character-rig",
+  "params": {
+    "name": "Siphon-heavy-trial",
+    "output_format": "glb",
+    "reference_model": "01a229a7-db61-7e7b-a908-2d140bfd23e1"
+  },
+  "org": "1375988431442",
+  "purpose": "Subscription evaluation; opt-in showcase and staged animation trials",
+  "localInput": "artifacts/meshy/downloads/01a229a5-5a28-71ad-b46b-3a4fd4ec0bba/model.glb"
+}

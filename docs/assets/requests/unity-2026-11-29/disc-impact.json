@@ -1,0 +1,11 @@
+{
+  "model": "elevenlabs-sound-effects-v3",
+  "params": {
+    "prompt": "One original science fiction energy disc impact, broad low mechanical thump with short crackling electrical breakup and tiny metallic fragments, clean restrained transient. No voice, music, ambience or reverb.",
+    "duration": 2,
+    "output_format": "wav_mono",
+    "loop": false
+  },
+  "out": "artifacts/unity-ai/2026-11-29/disc-impact.wav",
+  "org": "1375988431442"
+}

@@ -1,0 +1,11 @@
+{
+  "model": "elevenlabs-sound-effects-v3",
+  "params": {
+    "prompt": "One original industrial science fiction disc launcher firing, spring loaded metallic clack with a short ascending electromagnetic spin and tight air snap, clean dry restrained transient. No voice, music, ambience or reverb.",
+    "duration": 1,
+    "output_format": "wav_mono",
+    "loop": false
+  },
+  "out": "artifacts/unity-ai/2026-11-29/disc-launch.wav",
+  "org": "1375988431442"
+}
