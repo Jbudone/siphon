@@ -17,9 +17,19 @@ namespace Siphon.Editor
         public static readonly string[] Sounds = { "pulse-shot", "pulse-impact", "disc-launch", "disc-impact", "jet-loop", "grapple-launch" };
         public static void Identity()
         {
-            if (Path.GetFullPath(Application.dataPath) != "/home/jbud/jdrive/jstuff/work/personal/siphon/Assets")
-                throw new Exception("Wrong Unity project: " + Application.dataPath);
-            Debug.Log("SHOWCASE projectPath verified: " + Directory.GetParent(Application.dataPath).FullName);
+            string projectPath = Directory.GetParent(Path.GetFullPath(Application.dataPath)).FullName;
+            Debug.Log("SHOWCASE actual projectPath: " + projectPath);
+            VerifyIdentity(PlayerSettings.productGUID.ToString(),
+                AssetDatabase.AssetPathToGUID("Assets/Siphon/Scenes/MovementPlayground.unity"),
+                AssetDatabase.AssetPathToGUID("Assets/Siphon/Art/PulseRifle/PulseRifle.prefab"));
+            Debug.Log("SHOWCASE projectPath verified: " + projectPath);
+        }
+        internal static void VerifyIdentity(string productGuid, string playgroundGuid, string rifleGuid)
+        {
+            if (productGuid != "af630b67-3870-f4ad-9ac7-c4a52eefa7cc"
+                || playgroundGuid != "f69a1a4c5ccee1cc29a40e6061efc1b5"
+                || rifleGuid != "02a14fecd593cafd9bf84b0a5633099c")
+                throw new Exception("Wrong Unity project: Siphon product GUID and baseline asset GUIDs are required; actual product=" + productGuid + ", playground=" + playgroundGuid + ", rifle=" + rifleGuid + "; see logged actual projectPath.");
         }
         [MenuItem("Siphon/Build subscription showcase scene")]
         public static void Build()

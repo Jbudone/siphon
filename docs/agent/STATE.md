@@ -2,7 +2,7 @@
 
 Updated 2026-11-29. Read this first, then [current task](CURRENT-TASK.md). ROADMAP owns priorities; CONTEXT owns terminology and design constraints.
 
-## Completed work, integration pending
+## Verified slice; final hosted review pending
 
 User-directed subscription study: Meshy used **220 credits**, from monthly 980→760 (22.45% of observed expiring balance; allocation quota unknown), permanent 1270 untouched. Reset 2026-12-25. Nine preview/four refine jobs all succeeded/downloaded; four static candidates imported, five previews rejected. [Exact Meshy record](../assets/MESHY-2026-11-29.md).
 
@@ -10,13 +10,17 @@ Unity AI used **226/1000 credits (22.6%)**, final 774 available. Three five-map 
 
 Opt-in `SubscriptionShowcase.unity` and local `Builds/SubscriptionShowcase/Siphon.x86_64`: four model plinths, three material studies, six audition buttons, focus/orbit controls. Fresh final import/scene validator, isolated Linux build and rendered smoke exit 0. Eight actual-build screenshots inspected by worker/root, nonzero OS audio capture; all 194 existing source/assets/settings files unchanged. [Exact checks](../assets/SHOWCASE-CHECKS.md), [source/build/log/image hashes](../assets/showcase-2026-11-29-build.json), [briefing](../briefings/2026-11-29-subscriptions.md).
 
-335 build-input files recorded, source digest `08ae69b7c5e3490025458435900ceca5c4675ebe031ed1aabf78c6bd234f3f7c`; 283-file/478633144-byte player tree digest `1ecd3efbaf18933a4a591e2317fe16cabf6ecefbb4ebe6920fb5b182a9a81fbc`. Base `10b73c19b9db3a6bc1da589a5bbb64ea1cb443c7` plus recorded new files. No movement/gameplay regression claim from a gallery; baseline bytes preserved, full war validators not rerun. Xvfb/llvmpipe is not performance evidence.
+341 source/config inputs recorded, source digest `21bf6f9ae36f2b167b2a6382dc5f9e39094395ffece70af155d083c5ac8da92c`; 283-file/478633153-byte player tree digest `1b4733d18605f84ac33838e830e891883095c79fd56f5107e3aacfb29a266d78`. Base `d9032b3` plus recorded portability fix/scene bytes. No movement/gameplay regression claim from a gallery; baseline bytes preserved, full war validators not rerun. Xvfb/llvmpipe is not performance evidence.
 
 Static gallery soldiers are separate from external rig/motions. Visible model dents/triangulation, snow highlights and texture tiling remain candidate limitations. Grapple 76ms lead-in, jet 19ms trailing silence, varying loudness need editing/mix. Idle endpoint drift and run root travel/foot slide need cleanup; no accepted character controller or spatial combat audio. Three generated launcher silhouettes failed; do not blindly repeat them.
 
 ## Integration and next action
 
-Branch `assets/subscription-showcase-2026-11-29`; staged slice, no commit yet. Fresh standard worker finished; [separate independent review](../reviews/local-2026-11-29.md) returned no actionable findings and independently verified source/build/asset/audio evidence. Next exact command now: `git diff --cached --check -- '*.cs' '*.md' '*.json' .gitattributes`, then retain local review, commit, push internal PR, run PR-Agent and OpenCodeReview, retain their evidence in docs/reviews, address concrete findings and integrate. Briefing/root links prepared; replace pending-review notes before final handoff. Unity-generated YAML/meta whitespace retained to preserve exact build inputs.
+Branch `assets/subscription-showcase-2026-11-29`, initial slice commit `d9032b3`, [PR #4](https://github.com/Jbudone/siphon/pull/4). All 52 new LFS objects uploaded (156 MB); public overview and representative heavy-rig GLB downloaded and hash-matched. Fresh initial local reviewer found no actionable issues, but hosted reviews caught two portability failures: personal absolute-path identity guard and ignored baseline dependency. Initial hosted runs both succeeded, OCR 4/4 selected complete/193 excluded; PR-Agent returned full 9382-token diff. [Trial 004/dispositions](../reviews/trial-004.md).
+
+Fresh fix worker finished portable project/asset GUID identity checks and committed original 194-file fixture with pre-mutation format/path/bytes checks. Wrong identity, missing/empty/malformed/unsafe fixtures and blank-line handling passed through engine harness (removed before final build). Fresh final validator/build/smoke exit 0, all 194 baseline files unchanged; actual 21.8718s smoke audio peak 0.1215515 / RMS 0.00533814. [New separate fresh review](../reviews/local-2026-11-29-portability.md) found no actionable issues and independently matched all source/build/log/image/fixture/audio evidence; scene graph 105 records unchanged after ID normalization. No separate clone launched. Final source manifest includes six top-level Unity inputs missing from initial 335 scope.
+
+Next exact command: `git diff --cached --check -- '*.cs' '*.md' '*.json' '*.sha256' .gitattributes`, commit/push verified fixes, then `gh pr checks 4`. Retain both hosted reviews on corrected source before merge, archive final reports, update main handoff. No more engine runs unless concrete findings require source changes. Unity-generated YAML/meta whitespace is intentionally retained.
 
 Following slice: choose one candidate for actual game integration, with explicit acceptance targets from the asset records, or resume M01 terrain expansion under a new layout/save identity. M01 remains an isolated 600m clone; no 2km geometry/reachability/performance acceptance. Preserve accepted movement/rifle/lab. No more paid requests required to inspect this batch.
 

@@ -1,5 +1,7 @@
 using System;
 using System.IO;
+using System.Collections.Generic;
+using System.Text.RegularExpressions;
 using System.Security.Cryptography;
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -14,6 +16,8 @@ namespace Siphon.Editor
             try
             {
                 SubscriptionShowcaseBuilder.Identity();
+                var baseline = ReadBaseline(BaselinePath);
+                CheckBaseline(baseline); // Fail before regeneration if the accepted baseline is already changed.
                 SubscriptionShowcaseBuilder.Build();
                 EditorSceneManager.OpenScene(SubscriptionShowcaseBuilder.ScenePath);
                 var control = UnityEngine.Object.FindAnyObjectByType<SubscriptionShowcase>();
@@ -49,15 +53,42 @@ namespace Siphon.Editor
                 }
                 foreach (string name in SubscriptionShowcaseBuilder.Models) CheckMaterial(name);
                 foreach (string name in SubscriptionShowcaseBuilder.Surfaces) CheckMaterial(name);
-                foreach (string line in File.ReadAllLines("artifacts/showcase/baseline.sha256"))
-                {
-                    string[] fields = line.Split('|'); Require(File.Exists(fields[1]) && Hash(fields[1]) == fields[0], "Baseline bytes unchanged: " + fields[1]);
-                }
+                CheckBaseline(baseline);
                 Require(UnityEngine.Object.FindAnyObjectByType<WarDirector>() == null && UnityEngine.Object.FindAnyObjectByType<PlaygroundPlayer>() == null, "Presentation scene isolated from gameplay");
                 Debug.Log("SHOWCASE VALIDATION PASS: seven exhibits, six PCM clips, prefab scales, URP maps, linear data/normal imports, 194 baseline source/assets/settings unchanged.");
                 EditorApplication.Exit(0);
             }
             catch (Exception error) { Debug.LogException(error); EditorApplication.Exit(1); }
+        }
+        public const string BaselinePath = "docs/assets/showcase-baseline-2026-11-29.sha256";
+        private const int BaselineCount = 194;
+        internal static Dictionary<string, string> ReadBaseline(string fixture)
+        {
+            Require(File.Exists(fixture), "Missing showcase baseline fixture: " + fixture + "; restore it from Git before rebuilding.");
+            var entries = new Dictionary<string, string>(StringComparer.Ordinal);
+            int number = 0;
+            foreach (string line in File.ReadAllLines(fixture))
+            {
+                number++;
+                if (string.IsNullOrWhiteSpace(line)) continue;
+                string[] fields = line.Split('|');
+                Require(fields.Length == 2 && Regex.IsMatch(fields[0], "^[0-9a-f]{64}$"),
+                    "Malformed showcase baseline entry at " + fixture + ":" + number + "; expected sha256|relative/path.");
+                string path = fields[1];
+                Require((path.StartsWith("Assets/Siphon/", StringComparison.Ordinal) || path.StartsWith("ProjectSettings/", StringComparison.Ordinal))
+                    && !path.Contains("\\") && !path.Contains(":") && !path.Contains("//")
+                    && Array.TrueForAll(path.Split('/'), part => part.Length > 0 && part != "." && part != ".."),
+                    "Unsafe showcase baseline path at " + fixture + ":" + number + ": " + path);
+                Require(!entries.ContainsKey(path), "Duplicate showcase baseline path: " + path);
+                entries.Add(path, fields[0]);
+            }
+            Require(entries.Count == BaselineCount, "Showcase baseline must contain " + BaselineCount + " unique files; found " + entries.Count + ". Restore the historical fixture from Git.");
+            return entries;
+        }
+        private static void CheckBaseline(Dictionary<string, string> entries)
+        {
+            foreach (var entry in entries)
+                Require(File.Exists(entry.Key) && Hash(entry.Key) == entry.Value, "Baseline bytes unchanged: " + entry.Key);
         }
         private static void CheckMaterial(string name)
         {

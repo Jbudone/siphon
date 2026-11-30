@@ -2,8 +2,8 @@
   "schema": 1,
   "project_path": "/home/jbud/jdrive/jstuff/work/personal/siphon",
   "unity": "6000.6.0f1",
-  "base_git_head": "10b73c19b9db3a6bc1da589a5bbb64ea1cb443c7",
-  "source_state": "base plus uncommitted showcase files identified by source_files hashes",
+  "base_git_head": "d9032b31e53201336ea85e9d87e2c18b97c4cfdb",
+  "source_state": "base plus two Editor portability fixes and regenerated showcase scene; exact build inputs identified by source_files hashes",
   "scene": "Assets/Siphon/Scenes/SubscriptionShowcase.unity",
   "output": "Builds/SubscriptionShowcase/Siphon.x86_64",
   "build_options": "Development, StandaloneLinux64, scene list contains only SubscriptionShowcase",
@@ -11,12 +11,24 @@
   "build_exit": 0,
   "baseline_files": 194,
   "baseline_manifest_sha256": "82e14d117acab283a615858a5831b1a002750e8fc8e8211bc7730dc535a4b5f7",
-  "source_manifest_sha256": "08ae69b7c5e3490025458435900ceca5c4675ebe031ed1aabf78c6bd234f3f7c",
-  "build_tree_manifest_sha256": "1ecd3efbaf18933a4a591e2317fe16cabf6ecefbb4ebe6920fb5b182a9a81fbc",
+  "source_manifest_sha256": "21bf6f9ae36f2b167b2a6382dc5f9e39094395ffece70af155d083c5ac8da92c",
+  "build_tree_manifest_sha256": "1b4733d18605f84ac33838e830e891883095c79fd56f5107e3aacfb29a266d78",
   "build_file_count": 283,
-  "build_bytes": 478633144,
+  "build_bytes": 478633153,
   "executable_sha256": "de3009bc2c3a8a7c25f347c0c0a098a1c49dbbb6ee6ec100562e61fb50cae261",
   "source_files": [
+    {
+      "path": "Assets/Assets.meta",
+      "sha256": "6a43c166de8f24a5f80624847eefde1a1e794d9faf6132c7daa4894a1d720450"
+    },
+    {
+      "path": "Assets/DefaultVolumeProfile.asset",
+      "sha256": "4b5957cba6aa270a83802284f9af6b9d1f85a708ba5af1fa2def5723ba3aa31f"
+    },
+    {
+      "path": "Assets/DefaultVolumeProfile.asset.meta",
+      "sha256": "13f15331afd6a7f416943e37d1679a9e4a195328e19fb21f1910f124be139e1f"
+    },
     {
       "path": "Assets/Siphon/Art/PulseRifle/PulseRifle.mat",
       "sha256": "0a063258f6aaa338961ef77255bfcbc3dadb653d9eaaa7652e6a3fdf44474e4a"
@@ -727,7 +739,7 @@
     },
     {
       "path": "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs",
-      "sha256": "a6fec7db46f5578038d449e6b2d918a0e5cd3a9290c37a0c53b8b16aefbb01e1"
+      "sha256": "71ee7b4beb174818fdf6e60c35a9ba60fcb98c3cce75048c9bee4eef447fbbb4"
     },
     {
       "path": "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs.meta",
@@ -735,7 +747,7 @@
     },
     {
       "path": "Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs",
-      "sha256": "0d612a0060c4388b30475797d94b474be8c4bb581d493f447d574603b144cd84"
+      "sha256": "c767939f33cc2d4d2fc1984ecee17c5b5ff5f7bed316dfa5ad7a621c160c795e"
     },
     {
       "path": "Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs.meta",
@@ -1179,7 +1191,7 @@
     },
     {
       "path": "Assets/Siphon/Scenes/SubscriptionShowcase.unity",
-      "sha256": "ae9d9ed067e9b2cbba39e0bd094017e2df400d931b82af885eab7d2cae8d4a0e"
+      "sha256": "358da7d73b2c7ebdda2a1583e84c567d67ce9c771142bb5aac5f76038b6eca75"
     },
     {
       "path": "Assets/Siphon/Scenes/SubscriptionShowcase.unity.meta",
@@ -1244,6 +1256,18 @@
     {
       "path": "Assets/Siphon/Shaders.meta",
       "sha256": "b2c58f1fe9b3fee1ff371bcb08f21aaaea2a9516d8c1bcabf7e569a5266b98f9"
+    },
+    {
+      "path": "Assets/Siphon.meta",
+      "sha256": "fa709454101f4699660d97e77a17a6117da16454be19eb3f89095a0faaba890a"
+    },
+    {
+      "path": "Assets/UniversalRenderPipelineGlobalSettings.asset",
+      "sha256": "45b0b0b5c3a88ea832ce9a752fc8520c359cb5137ba55f87c86e03876a703a4b"
+    },
+    {
+      "path": "Assets/UniversalRenderPipelineGlobalSettings.asset.meta",
+      "sha256": "142d94667402f149dab56bd883735ec270fa72ab051d31a3b060994cc4ad76c1"
     },
     {
       "path": "Packages/manifest.json",
@@ -2706,12 +2730,12 @@
     },
     {
       "path": "Siphon_Data/boot.config",
-      "sha256": "bca8da9512ae89d2bed1630b62c6cf6dd4390b9cf082c599e8b74493c3618f20",
-      "bytes": 639
+      "sha256": "ab13be621d4bba7f620197491ad4228a8addbf247f9a7132b070baf6ce7e9127",
+      "bytes": 640
     },
     {
       "path": "Siphon_Data/globalgamemanagers",
-      "sha256": "95ecacf40e313073c5bf7dd0ecfa5f55476cd854f4564bc6171d33241d93968d",
+      "sha256": "864e9fa787833abca73a468e3496f2057b5619668e6795b9e44c5a72dd6470a0",
       "bytes": 61156
     },
     {
@@ -2726,13 +2750,13 @@
     },
     {
       "path": "Siphon_Data/level0",
-      "sha256": "5a1325c44d4db180ada57a4a8e4a5cb3ae9875c539c4085699646c66f13659a1",
+      "sha256": "e61f71ebc533cb5fcf44ca057f77a470573024cb2c00f61d6398ad4c6751eef0",
       "bytes": 15208
     },
     {
       "path": "Siphon_Data/resources.assets",
-      "sha256": "f6eb72236c18f6f52b8634a50391d8ee0ccf0412af6e454fece56508148a4edc",
-      "bytes": 32132
+      "sha256": "788c4fdf71d48ea04030026964c8899539bdaf321e11307b55e21370334f3d7e",
+      "bytes": 32140
     },
     {
       "path": "Siphon_Data/sharedassets0.assets",
@@ -2778,28 +2802,32 @@
   "logs": [
     {
       "path": "artifacts/showcase/validation.log",
-      "sha256": "13cf438a857ff8e3cbe7287c846f1f5af37bbf45aef0cc02046ed78cdb82ea7b"
+      "sha256": "24a04aa77603874f569d36ba652e8af82d08f65a3bd53262a44bbdfbea3b5933"
     },
     {
       "path": "artifacts/showcase/build.log",
-      "sha256": "2a3ad8dfd82de3c9a08a05b1e85dc9549e98b36f7bfceaae28ca8fd1ced96fb4"
+      "sha256": "5d7fe66e4fc3befaa069d09d80f56ee69a8e3f062213402d434c81dedbc66fd7"
     },
     {
       "path": "artifacts/showcase/smoke.log",
-      "sha256": "84afaf8eb0f97690e06be11919bc39b96c1479022d62dabb2d677dfb18cf2b43"
+      "sha256": "9b1fc9c24275bf7ca85f0e9e75c8255c37281389bf7af9bdba5cc3635c57e6eb"
+    },
+    {
+      "path": "artifacts/showcase/portability.log",
+      "sha256": "1dfd6613553b204ec4d2ad74206cb3ec4239b5691e73a07fc2879b167288a142"
     }
   ],
   "smoke": {
     "player_exit": 0,
-    "seconds": 23.313781338045374,
+    "seconds": 21.871788394171745,
     "audio_streams_routed": [
-      112773
+      113176
     ],
     "capture_peak": 0.121551513671875,
-    "capture_rms": 0.005212266502645144,
+    "capture_rms": 0.005338143590955807,
     "renderer": "llvmpipe (LLVM 23.1.3, 256 bits)",
     "audio_note": "Only this player FMOD stream moved to an isolated null sink; monitor capture had nonzero signal. Capture proves output signal, not a subjective listening verdict. Temporary sink unloaded; default devices untouched.",
-    "audio_capture_sha256": "5f4d3d0240c9b7461bddc59e2a4a10ea4792ea7a3d4b20f579b3241580b5bff0"
+    "audio_capture_sha256": "9a275e123344273d23c4011c886da5684414b5312e2d463337e2fef6fe9e528d"
   },
   "screenshots": [
     {
@@ -2832,7 +2860,35 @@
     },
     {
       "path": "docs/briefings/images/2026-11-29-showcase/player-overview.png",
-      "sha256": "6d2527f6975450906bfc19e187c8234b8096513faa0934193012b93615a95c5e"
+      "sha256": "6930ee8f07dd9ddfc6e672b80a2fbd11f553c9e11eab512ebcbc6342edbc85c4"
     }
-  ]
+  ],
+  "baseline_fixture": "docs/assets/showcase-baseline-2026-11-29.sha256",
+  "preflight": {
+    "exit": 0,
+    "checks": [
+      "actual project identity accepted",
+      "wrong product GUID rejected",
+      "wrong baseline sentinel GUID rejected",
+      "committed 194-file baseline bytes unchanged",
+      "blank lines accepted",
+      "empty/malformed/path traversal/missing fixtures rejected before regeneration"
+    ],
+    "temporary_harness": "artifacts/showcase/portability-harness.cs.txt",
+    "temporary_harness_sha256": "3928c4e4570c6da3a2beb83c565eb03d24d01b882f4c4cfafa9d8833cb787b02",
+    "note": "Harness temporarily compiled into Validation.cs, removed before final validator/build. No scene mutation by harness."
+  },
+  "commands": {
+    "startup": "python3 tools/unity_auth.py",
+    "preflight": "/home/jbud/Unity/Hub/Editor/6000.6.0f1/Editor/Unity -batchmode -nographics -projectPath /home/jbud/jdrive/jstuff/work/personal/siphon -executeMethod Siphon.Editor.SubscriptionShowcaseValidation.VerifyPortability -logFile /tmp/siphon-showcase-portability.log",
+    "validator": "/home/jbud/Unity/Hub/Editor/6000.6.0f1/Editor/Unity -batchmode -nographics -projectPath /home/jbud/jdrive/jstuff/work/personal/siphon -executeMethod Siphon.Editor.SubscriptionShowcaseValidation.Run -logFile /tmp/siphon-showcase-validation.log",
+    "build": "/home/jbud/Unity/Hub/Editor/6000.6.0f1/Editor/Unity -batchmode -nographics -projectPath /home/jbud/jdrive/jstuff/work/personal/siphon -executeMethod Siphon.Editor.SubscriptionShowcaseBuilder.BuildLinux -quit -logFile /tmp/siphon-showcase-build.log",
+    "smoke": "python3 artifacts/showcase/capture_player.py",
+    "audio_sink_create": "pactl load-module module-null-sink sink_name=siphon_showcase sink_properties=device.description=SiphonShowcase",
+    "audio_sink_remove": "pactl unload-module 536870916"
+  },
+  "capture_wrapper": {
+    "path": "artifacts/showcase/capture_player.py",
+    "sha256": "4000f5cded24f3a4bb1d507b37b2de5e442e2fcfccb32a87477129538d9c4b2a"
+  }
 }
