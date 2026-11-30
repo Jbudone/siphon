@@ -4,7 +4,13 @@ Screenshots, showcases and concise briefings live here in the repository so they
 
 [Roadmap](ROADMAP.md) · [Latest briefing](docs/briefings/LATEST.md) · [Development workflow](docs/WORKFLOW.md)
 
-## Latest asset study — subscription outputs
+## Latest release — Linux subscription showcase
+
+[Download the Linux x86_64 prerelease](https://github.com/Jbudone/siphon/releases/tag/showcase-2026-11-29) · [Release briefing and controls](docs/briefings/2026-11-29-release.md)
+
+The verified standalone gallery is now packaged with checksums and build provenance. Four Meshy models, three Unity AI surfaces and six sound auditions can be inspected without opening Unity. This package is the asset study; the assault game and unfinished terrain expansion remain separate.
+
+## Subscription outputs
 
 ![Actual Linux subscription showcase](docs/briefings/images/2026-11-29-showcase/player-overview.png)
 
@@ -39,6 +45,7 @@ Switching to the disc keeps its current placeholder while the new rifle is hidde
 
 | Update | What changed | Evidence |
 | --- | --- | --- |
+| [2026-11-29 — Linux showcase release](docs/briefings/2026-11-29-release.md) | Downloadable standalone gallery with checksum/provenance | Exact player bytes reverified and archive independently reviewed |
 | [2026-11-29 — Subscription study](docs/briefings/2026-11-29-subscriptions.md) | Meshy models, Unity materials/sounds and staged motion trials | Exact credit debits, actual-build gallery and defect records |
 | [2026-11-15 — Isolated map candidate](docs/briefings/2026-11-15-candidate.md) | Separate experiment assets/saves, legacy compatibility and editor reload | Targeted checks, default field validation, Linux build and rendered smoke passed |
 | [2026-11-15 — Paired review-tool trial](docs/reviews/README.md) | PR-Agent and Alibaba OpenCodeReview; separate outputs for later audit | Hosted trial evidence and coverage limits; no gameplay change |

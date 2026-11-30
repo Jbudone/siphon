@@ -97,6 +97,8 @@ The 600-meter graybox has forests, icefields, supply routes, ruins and a guarded
 
 ## Subscription asset showcase
 
+[Download the Linux x86_64 prerelease](https://github.com/Jbudone/siphon/releases/tag/showcase-2026-11-29). Extract the archive and run `./Siphon.x86_64` inside its folder, keeping all adjacent files together. [Release notes and screenshots](docs/briefings/2026-11-29-release.md).
+
 Run `Builds/SubscriptionShowcase/Siphon.x86_64` for the separate model, material and sound study, or open `Assets/Siphon/Scenes/SubscriptionShowcase.unity`. Keys 1–7 focus an exhibit, A/D orbit, O returns to overview, and Escape quits. Sound buttons audition one sample at 20% source volume. These are candidates; the assault scenes retain their accepted visuals and gameplay. [Production and limitations](docs/assets/UNITY-AI-2026-11-29.md) · [Build checks](docs/assets/SHOWCASE-CHECKS.md).
 
 ```sh

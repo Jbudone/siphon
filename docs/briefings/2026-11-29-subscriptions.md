@@ -4,7 +4,7 @@ A separate Linux showcase now presents four Meshy models, three Unity AI materia
 
 ![Actual Linux showcase overview](images/2026-11-29-showcase/player-overview.png)
 
-Run local `Builds/SubscriptionShowcase/Siphon.x86_64`. Keys 1–7 focus an exhibit, A/D orbit, O overview, Escape quits. Sound buttons play one clip at a time at 20% source volume. The assault scenes, accepted movement, weapon balance and saves are unchanged. No downloadable release is published.
+Run local `Builds/SubscriptionShowcase/Siphon.x86_64`. Keys 1–7 focus an exhibit, A/D orbit, O overview, Escape quits. Sound buttons play one clip at a time at 20% source volume. The assault scenes, accepted movement, weapon balance and saves are unchanged. The verified gallery is now available as a [Linux prerelease](2026-11-29-release.md).
 
 ## Credits and results
 

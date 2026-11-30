@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-30T01:56:51.059003+00:00",
+  "source_commit": "11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+  "packaging_git_head": "b0b53dd8b3dede5e142c7a0f281969eaa706ec37",
+  "project_identity": {
+    "project_path": "/home/jbud/jdrive/jstuff/work/personal/siphon",
+    "product_guid": "76b036fa0783da4fa97c4c5ae2fe7acc",
+    "check": "local repository path and serialized product GUID matched; no Unity connection tool available or editor mutation performed"
+  },
+  "build_provenance": {
+    "path": "docs/assets/showcase-2026-11-29-build.json",
+    "sha256": "0f2212f4d3f6b38b04bf9c5e84dd541e01df6249ce14b00a01cb7d90a9367094",
+    "original_source_manifest_sha256": "21bf6f9ae36f2b167b2a6382dc5f9e39094395ffece70af155d083c5ac8da92c",
+    "original_build_tree_manifest_sha256": "1b4733d18605f84ac33838e830e891883095c79fd56f5107e3aacfb29a266d78"
+  },
+  "archive": {
+    "path": "artifacts/releases/showcase-2026-11-29/Siphon-Subscription-Showcase-linux-x86_64.tar.gz",
+    "sha256": "2e3d68d7265bcf85c72e3c40d9a9d74ec9665876d80dffdfee3d442c6c7917ff",
+    "bytes": 149120180,
+    "top_directory": "Siphon-Subscription-Showcase-linux-x86_64",
+    "player_file_count": 283,
+    "player_bytes": 478633153,
+    "recipient_document_count": 3,
+    "total_regular_file_count": 286,
+    "total_member_count": 301
+  },
+  "external_checksums": {
+    "path": "artifacts/releases/showcase-2026-11-29/SHA256SUMS",
+    "sha256": "a668cf4ac2ca7e13957325d4d55b4795cd78b04dcfb47e8241bab765d7c3ad53"
+  },
+  "recipient_documents": [
+    {
+      "path": "Siphon-Subscription-Showcase-linux-x86_64/PLAYER-SHA256SUMS",
+      "sha256": "bb898f5920ebfd9a46fe61763719607caf7d1cb1da6f79d748af4d1efe56da37",
+      "bytes": 33756
+    },
+    {
+      "path": "Siphon-Subscription-Showcase-linux-x86_64/README.md",
+      "sha256": "cae54b63654419cc2e39175842a3af532b8bbf1ef67ee16afb6ce53cba34fb63",
+      "bytes": 1832
+    },
+    {
+      "path": "Siphon-Subscription-Showcase-linux-x86_64/build-provenance.json",
+      "sha256": "0f2212f4d3f6b38b04bf9c5e84dd541e01df6249ce14b00a01cb7d90a9367094",
+      "bytes": 114444
+    }
+  ],
+  "verification": {
+    "unity_auth_exit": 0,
+    "unity_auth_result": "Unity login and Cloud access OK",
+    "source_hashes_matched": 341,
+    "source_commit_inputs_matched": 341,
+    "source_commit_lfs": "Git LFS pointer SHA-256 OIDs compared to captured asset hashes",
+    "build_hashes_and_sizes_matched": 283,
+    "extra_build_files": [],
+    "symlinks": [],
+    "archive_extract_player_hashes_sizes_and_modes_matched": 283,
+    "archive_executable_permission_preserved": true,
+    "archive_recipient_document_hashes_matched": 3,
+    "archive_single_safe_top_directory": true,
+    "recipient_sha256sum_exit": 0,
+    "external_sha256sum_exit": 0,
+    "archive_allowlist": "Only the exact verified player files plus README.md, build-provenance.json and PLAYER-SHA256SUMS. No raw logs, credential files or signed URLs added.",
+    "fresh_engine_build_or_smoke": false
+  },
+  "limits": [
+    "Existing verified Development build repackaged without modification; engine build/smoke results belong to original build provenance.",
+    "Physical keyboard/button input, Linux distribution coverage, hardware performance and subjective audio quality remain unverified.",
+    "Candidate art and sound limitations are documented in the recipient README."
+  ],
+  "paid_job_ids": [],
+  "paid_requests": 0,
+  "next_action": "Independent release artifact review, then root publishes prerelease and checksums to GitHub.",
+  "release_tag": "showcase-2026-11-29"
+}
