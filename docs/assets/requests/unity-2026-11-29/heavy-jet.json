@@ -1,0 +1,12 @@
+{
+  "model": "uthana-text-to-motion-3",
+  "params": {
+    "prompt": "An armored soldier making a vertical jet-assisted takeoff, knees bend briefly then extend, feet lift together, torso upright and arms balancing at the sides, short airborne hover followed by a controlled landing, no somersaults or weapon props.",
+    "length": 4,
+    "output_format": "glb",
+    "rewrite_prompt": false,
+    "target_character_id": "c1S7gUqcbQ28"
+  },
+  "out": "artifacts/unity-ai/2026-11-29/heavy-jet.glb",
+  "org": "1375988431442"
+}

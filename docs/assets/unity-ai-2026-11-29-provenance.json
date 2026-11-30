@@ -1,0 +1,875 @@
+[
+  {
+    "file": "basalt-basecolor.png",
+    "sha256": "67d3e354c4aee4d79a487df06dcf9d53ae3ad0e4e3243d3f21964931ed7b1c2e",
+    "bytes": 2127673,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a5-2f61-79a0-968c-a442cabe1ab3",
+    "assetId": "01a229a5-8ef8-7332-8c58-2a86ede9b545",
+    "approval": "yes",
+    "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 1,
+      "count": 5,
+      "generationId": "01a229a5-2f61-79a0-968c-a442cabe1ab3",
+      "type": "basecolor",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:30:47.0437364+00:00"
+  },
+  {
+    "file": "basalt-height.png",
+    "sha256": "93483800c8c56d117da174aa83c6a7d6487ef0616e47cb79d9e95c97eb3c885e",
+    "bytes": 408774,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a5-2f61-748f-a0ca-551076a2f21b",
+    "assetId": "01a229a5-94ea-7a54-b00c-ffcf1c1e0d0a",
+    "approval": "yes",
+    "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 5,
+      "count": 5,
+      "generationId": "01a229a5-2f61-79a0-968c-a442cabe1ab3",
+      "type": "height",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:30:54.5378165+00:00"
+  },
+  {
+    "file": "basalt-metallic.png",
+    "sha256": "6d26cff949819f131f6543d3e3c479207e7295ccb078bacf9cbef0205f5421a8",
+    "bytes": 14121,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a5-2f61-7a5e-9272-ea066cdf00a0",
+    "assetId": "01a229a5-93ce-7877-b7cd-6c4e0c7015cc",
+    "approval": "yes",
+    "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 4,
+      "count": 5,
+      "generationId": "01a229a5-2f61-79a0-968c-a442cabe1ab3",
+      "type": "metallic",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:30:52.7113572+00:00"
+  },
+  {
+    "file": "basalt-normal.png",
+    "sha256": "94ab7d783db51b726bdc6628b64102151dfb62ac2d8f9dcf9b0e61eaf2b7c382",
+    "bytes": 2258027,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a5-2f61-79db-bbbd-916c2b04ad48",
+    "assetId": "01a229a5-90eb-70f4-9f0c-a1de437bc2b6",
+    "approval": "yes",
+    "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 2,
+      "count": 5,
+      "generationId": "01a229a5-2f61-79a0-968c-a442cabe1ab3",
+      "type": "normal",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:30:49.2550507+00:00"
+  },
+  {
+    "file": "basalt-smoothness.png",
+    "sha256": "218b45517e40cceca8cfa9f5af76434fa2d1d044bec06654bf940a14e4edb929",
+    "bytes": 625189,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a5-2f61-7d56-ac64-f772e2fc1044",
+    "assetId": "01a229a5-927c-7fb0-be8e-d0a76a6e056e",
+    "approval": "yes",
+    "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless weathered dark basalt terrain, broad fractured stone mixed with fine gray grit, subtle natural roughness, no large isolated rocks, neutral flat albedo lighting, original outdoor science fiction battlefield ground, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 3,
+      "count": 5,
+      "generationId": "01a229a5-2f61-79a0-968c-a442cabe1ab3",
+      "type": "smoothness",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:30:51.1661445+00:00"
+  },
+  {
+    "file": "disc-impact.wav",
+    "sha256": "2366211e3d38d0ed521674ce1caeb58a0d6f7c7a0c2b8480f72aa1486730e822",
+    "bytes": 179756,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "elevenlabs-sound-effects-v3",
+    "orgId": "1375988431442",
+    "jobId": "01a229a7-1e01-78f2-b037-098f0db63096",
+    "assetId": "01a229a7-3d75-7349-a8bf-503e39d8eb2b",
+    "approval": "yes",
+    "prompt": "One original science fiction energy disc impact, broad low mechanical thump with short crackling electrical breakup and tiny metallic fragments, clean restrained transient. No voice, music, ambience or reverb.",
+    "modelName": "ElevenLabs Sound Effects V3",
+    "modality": "Sound",
+    "params": {
+      "prompt": "One original science fiction energy disc impact, broad low mechanical thump with short crackling electrical breakup and tiny metallic fragments, clean restrained transient. No voice, music, ambience or reverb.",
+      "duration": 2,
+      "output_format": "wav_mono",
+      "loop": false
+    },
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229a7-1e01-78f2-b037-098f0db63096",
+      "format": "wav"
+    },
+    "pointsCost": 2,
+    "createdAt": "2026-11-29T23:32:37.4369882+00:00"
+  },
+  {
+    "file": "disc-launch.wav",
+    "sha256": "f569b2e4ac6a71fe4ebc0a496e01e087f6d66dedd340189e5fa366073077c4cb",
+    "bytes": 92204,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "elevenlabs-sound-effects-v3",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-ea3f-70b4-93f6-bce39d27c765",
+    "assetId": "01a229a7-08ed-7610-b401-63641a386d3c",
+    "approval": "yes",
+    "prompt": "One original industrial science fiction disc launcher firing, spring loaded metallic clack with a short ascending electromagnetic spin and tight air snap, clean dry restrained transient. No voice, music, ambience or reverb.",
+    "modelName": "ElevenLabs Sound Effects V3",
+    "modality": "Sound",
+    "params": {
+      "prompt": "One original industrial science fiction disc launcher firing, spring loaded metallic clack with a short ascending electromagnetic spin and tight air snap, clean dry restrained transient. No voice, music, ambience or reverb.",
+      "duration": 1,
+      "output_format": "wav_mono",
+      "loop": false
+    },
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229a6-ea3f-70b4-93f6-bce39d27c765",
+      "format": "wav"
+    },
+    "pointsCost": 2,
+    "createdAt": "2026-11-29T23:32:24.1462067+00:00"
+  },
+  {
+    "file": "grapple-launch.wav",
+    "sha256": "e2ba637cc7c282e9f1d122d7395f17fe559d45aff5e2022a689a8a1ab20d2f8f",
+    "bytes": 92204,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "elevenlabs-sound-effects-v3",
+    "orgId": "1375988431442",
+    "jobId": "01a229a7-99f4-7d36-b557-9d585c0f635b",
+    "assetId": "01a229a7-b94a-70c2-a181-386b180d0642",
+    "approval": "yes",
+    "prompt": "One compact powered grappling launcher, dry mechanical latch snap then short cable zip, clean restrained transient, no voice music ambience reverb or repeated shots.",
+    "modelName": "ElevenLabs Sound Effects V3",
+    "modality": "Sound",
+    "params": {
+      "prompt": "One compact powered grappling launcher, dry mechanical latch snap then short cable zip, clean restrained transient, no voice music ambience reverb or repeated shots.",
+      "duration": 1,
+      "output_format": "wav_mono",
+      "loop": false
+    },
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229a7-99f4-7d36-b557-9d585c0f635b",
+      "format": "wav"
+    },
+    "pointsCost": 2,
+    "createdAt": "2026-11-29T23:33:09.0023035+00:00"
+  },
+  {
+    "file": "heavy-idle.glb",
+    "sha256": "b6265a4246c814680cb50650747567372687f6830506123632ba4a050784c3c3",
+    "bytes": 7691800,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "uthana-text-to-motion-3",
+    "orgId": "1375988431442",
+    "jobId": "01a229a9-0008-75bc-8464-db892a511bee",
+    "assetId": "01a229aa-a880-7090-aab9-5d69a1db2c65",
+    "partnerResultId": "mdZ2uNk5rAec",
+    "approval": "yes",
+    "prompt": "An armored soldier standing idle in place, subtle breathing and small weight shifts, hands held ready at chest height, feet planted, no walking or turning, seamless idle loop.",
+    "modelName": "Uthana Text to Motion 3.0",
+    "modality": "Animate",
+    "params": {
+      "prompt": "An armored soldier standing idle in place, subtle breathing and small weight shifts, hands held ready at chest height, feet planted, no walking or turning, seamless idle loop.",
+      "length": 4,
+      "output_format": "glb",
+      "rewrite_prompt": false,
+      "target_character_id": "c1S7gUqcbQ28"
+    },
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229a9-0008-75bc-8464-db892a511bee",
+      "material": {
+        "roughnessMedian": 0.45,
+        "metallicMedian": 0.04,
+        "metalShare": 0.0,
+        "glossyShare": 0.04,
+        "samples": 10633
+      },
+      "textures": {
+        "reencoded": 2,
+        "originalBytes": 10304532
+      },
+      "clipName": "heavy-idle",
+      "format": "glb"
+    },
+    "pointsCost": 49,
+    "createdAt": "2026-11-29T23:36:25.0119272+00:00"
+  },
+  {
+    "file": "heavy-jet.glb",
+    "sha256": "9102c5664c9d6c2d0b56b248d82843183de9846cccde9f4708efee691899371b",
+    "bytes": 7691840,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "uthana-text-to-motion-3",
+    "orgId": "1375988431442",
+    "jobId": "01a229ad-4a05-72bb-9f61-8437310e5593",
+    "assetId": "01a229ae-f29a-77b7-b621-3662d021fa84",
+    "partnerResultId": "m6LMALcjhJqL",
+    "approval": "yes",
+    "prompt": "An armored soldier making a vertical jet-assisted takeoff, knees bend briefly then extend, feet lift together, torso upright and arms balancing at the sides, short airborne hover followed by a controlled landing, no somersaults or weapon props.",
+    "modelName": "Uthana Text to Motion 3.0",
+    "modality": "Animate",
+    "params": {
+      "prompt": "An armored soldier making a vertical jet-assisted takeoff, knees bend briefly then extend, feet lift together, torso upright and arms balancing at the sides, short airborne hover followed by a controlled landing, no somersaults or weapon props.",
+      "length": 4,
+      "output_format": "glb",
+      "rewrite_prompt": false,
+      "target_character_id": "c1S7gUqcbQ28"
+    },
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229ad-4a05-72bb-9f61-8437310e5593",
+      "material": {
+        "roughnessMedian": 0.45,
+        "metallicMedian": 0.04,
+        "metalShare": 0.0,
+        "glossyShare": 0.04,
+        "samples": 10633
+      },
+      "textures": {
+        "reencoded": 2,
+        "originalBytes": 10304572
+      },
+      "clipName": "heavy-jet",
+      "format": "glb"
+    },
+    "pointsCost": 49,
+    "createdAt": "2026-11-29T23:41:06.2044511+00:00"
+  },
+  {
+    "file": "heavy-rig.glb",
+    "sha256": "658c5035940d1b9a25d84e0b7a2852c59bea5104ed0c232b78b558b83ebf12a4",
+    "bytes": 7588208,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "uthana-character-rig",
+    "orgId": "1375988431442",
+    "jobId": "01a229a7-e8d9-7838-a5dd-6071fe184182",
+    "assetId": "01a229a8-7a30-77f7-ac6a-b940026aa67f",
+    "partnerResultId": "c1S7gUqcbQ28",
+    "approval": "yes",
+    "modelName": "Uthana Character Rig",
+    "modality": "Animate",
+    "params": {
+      "name": "Siphon-heavy-trial",
+      "output_format": "glb",
+      "reference_model": "01a229a7-db61-7e7b-a908-2d140bfd23e1"
+    },
+    "inputs": [
+      {
+        "param": "reference_model",
+        "file": "model.glb",
+        "assetId": "01a229a7-db61-7e7b-a908-2d140bfd23e1"
+      }
+    ],
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229a7-e8d9-7838-a5dd-6071fe184182",
+      "material": {
+        "roughnessMedian": 0.45,
+        "metallicMedian": 0.04,
+        "metalShare": 0.0,
+        "glossyShare": 0.04,
+        "samples": 10633
+      },
+      "textures": {
+        "reencoded": 2,
+        "originalBytes": 10200904
+      },
+      "format": "glb"
+    },
+    "pointsCost": 18,
+    "createdAt": "2026-11-29T23:34:00.2029375+00:00"
+  },
+  {
+    "file": "heavy-run.glb",
+    "sha256": "ea90ff84bbe8be8048b1e944cfba3ec585cdbc53af9097426ead1298b5758e26",
+    "bytes": 7691816,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "uthana-text-to-motion-3",
+    "orgId": "1375988431442",
+    "jobId": "01a229ab-0791-7162-8d4b-5c8654a8c6c7",
+    "assetId": "01a229ac-ff3b-79ce-b565-e6aefc5d48ec",
+    "partnerResultId": "mhfggoE8uuaB",
+    "approval": "yes",
+    "prompt": "An armored soldier running forward at a steady athletic pace, clean alternating foot contact and opposite arm swing, torso leaning slightly forward, no turns, no jumps, a continuous repeatable run cycle.",
+    "modelName": "Uthana Text to Motion 3.0",
+    "modality": "Animate",
+    "params": {
+      "prompt": "An armored soldier running forward at a steady athletic pace, clean alternating foot contact and opposite arm swing, torso leaning slightly forward, no turns, no jumps, a continuous repeatable run cycle.",
+      "length": 4,
+      "output_format": "glb",
+      "rewrite_prompt": false,
+      "target_character_id": "c1S7gUqcbQ28"
+    },
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229ab-0791-7162-8d4b-5c8654a8c6c7",
+      "material": {
+        "roughnessMedian": 0.45,
+        "metallicMedian": 0.04,
+        "metalShare": 0.0,
+        "glossyShare": 0.04,
+        "samples": 10633
+      },
+      "textures": {
+        "reencoded": 2,
+        "originalBytes": 10304548
+      },
+      "clipName": "heavy-run",
+      "format": "glb"
+    },
+    "pointsCost": 49,
+    "createdAt": "2026-11-29T23:38:58.4072453+00:00"
+  },
+  {
+    "file": "industrial-deck-basecolor.png",
+    "sha256": "cc46ba34ebfd6f30e5548bd7032020d5cc2a7df6110ef229d08b70d088f96002",
+    "bytes": 1683315,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-bc6e-708f-96c9-153ffadeb994",
+    "assetId": "01a229a7-1de7-793b-a2a1-f043053e1377",
+    "approval": "yes",
+    "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 1,
+      "count": 5,
+      "generationId": "01a229a6-bc6e-708f-96c9-153ffadeb994",
+      "type": "basecolor",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:32:29.4575964+00:00"
+  },
+  {
+    "file": "industrial-deck-height.png",
+    "sha256": "e85e95e5d07ec75ffddd5765334834af997aa6cf917a7393ec2e8cde2f0dd286",
+    "bytes": 490899,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-bc6e-7c45-a736-23f3abba55b3",
+    "assetId": "01a229a7-2568-7a43-b4cd-5ea1175cff4a",
+    "approval": "yes",
+    "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 5,
+      "count": 5,
+      "generationId": "01a229a6-bc6e-708f-96c9-153ffadeb994",
+      "type": "height",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:32:35.9434953+00:00"
+  },
+  {
+    "file": "industrial-deck-metallic.png",
+    "sha256": "1ce2a298cd1daf5390138c79ef8fe0b2fd120fe3621279350e5439c8e117b065",
+    "bytes": 14121,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-bc6e-720c-b4c8-0987df364f28",
+    "assetId": "01a229a7-23db-71d8-b085-b24f5382d900",
+    "approval": "yes",
+    "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 4,
+      "count": 5,
+      "generationId": "01a229a6-bc6e-708f-96c9-153ffadeb994",
+      "type": "metallic",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:32:34.3100613+00:00"
+  },
+  {
+    "file": "industrial-deck-normal.png",
+    "sha256": "92387b2c886356826f484e6b12786c18d4c873d5d70dd1e5e3221203ab28d68f",
+    "bytes": 1819478,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-bc6e-765e-855c-b681566508c4",
+    "assetId": "01a229a7-20ad-74e7-b00e-68e61f331603",
+    "approval": "yes",
+    "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 2,
+      "count": 5,
+      "generationId": "01a229a6-bc6e-708f-96c9-153ffadeb994",
+      "type": "normal",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:32:31.1994802+00:00"
+  },
+  {
+    "file": "industrial-deck-smoothness.png",
+    "sha256": "350c201b8b452b604096a1b5b7584682214b151d04e09e224951aba1361eab3c",
+    "bytes": 728036,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-bc6e-760c-97ed-84eca5088071",
+    "assetId": "01a229a7-2276-7ac8-9b3c-51ce58083e25",
+    "approval": "yes",
+    "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless original industrial science fiction outpost floor, dark graphite steel anti slip tread plates, restrained wear on raised edges, regular broad panels, no text no symbols no bolts casting long shadows, neutral flat albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 3,
+      "count": 5,
+      "generationId": "01a229a6-bc6e-708f-96c9-153ffadeb994",
+      "type": "smoothness",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:32:32.8439562+00:00"
+  },
+  {
+    "file": "jet-loop.wav",
+    "sha256": "2aadfddb462d49216e4c5128e63b6a9d2c8a79e00602ff1833a585a6dc5e0a37",
+    "bytes": 357164,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "elevenlabs-sound-effects-v3",
+    "orgId": "1375988431442",
+    "jobId": "01a229a7-51fc-7047-9e25-4a72ad47816a",
+    "assetId": "01a229a7-8608-7c49-b987-e19eb54a845a",
+    "approval": "yes",
+    "prompt": "Steady compact science fiction suit thruster, smooth pressurized air hiss and controlled low turbine hum, constant power, seamless loop, no startup or shutdown, no voices music or environment.",
+    "modelName": "ElevenLabs Sound Effects V3",
+    "modality": "Sound",
+    "params": {
+      "prompt": "Steady compact science fiction suit thruster, smooth pressurized air hiss and controlled low turbine hum, constant power, seamless loop, no startup or shutdown, no voices music or environment.",
+      "duration": 4,
+      "output_format": "wav_mono",
+      "loop": true
+    },
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229a7-51fc-7047-9e25-4a72ad47816a",
+      "format": "wav"
+    },
+    "pointsCost": 3,
+    "createdAt": "2026-11-29T23:32:55.3654257+00:00"
+  },
+  {
+    "file": "pulse-impact.wav",
+    "sha256": "663993971f41c6f0cbf90d13df28b6d2b6d3acf69a0123b54c5f7a3f0f95fd38",
+    "bytes": 92204,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "elevenlabs-sound-effects-v3",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-b513-752b-946c-120f21d78173",
+    "assetId": "01a229a6-d695-7a80-a5ed-53275358d4f3",
+    "approval": "yes",
+    "prompt": "One dry compact electrical pulse striking a hard metal plate, bright short zap and tight metallic tick, clean restrained transient with short decay. No voice, music, ambience or reverb.",
+    "modelName": "ElevenLabs Sound Effects V3",
+    "modality": "Sound",
+    "params": {
+      "prompt": "One dry compact electrical pulse striking a hard metal plate, bright short zap and tight metallic tick, clean restrained transient with short decay. No voice, music, ambience or reverb.",
+      "duration": 1,
+      "output_format": "wav_mono",
+      "loop": false
+    },
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229a6-b513-752b-946c-120f21d78173",
+      "format": "wav"
+    },
+    "pointsCost": 2,
+    "createdAt": "2026-11-29T23:32:10.7452154+00:00"
+  },
+  {
+    "file": "pulse-shot.wav",
+    "sha256": "f7897ffd0bb31bcd800d368f55c7e68ddde911bacc5b11a9468ee4be02ace754",
+    "bytes": 92204,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "elevenlabs-sound-effects-v3",
+    "orgId": "1375988431442",
+    "jobId": "01a229a5-1148-7523-85b3-febdcec99b53",
+    "assetId": "01a229a5-46c1-7089-9cb2-c9c0a2d46a58",
+    "approval": "yes",
+    "prompt": "A single dry compact sci-fi pulse rifle shot: sharp electrical crack, tight low mechanical punch, brief ion tail. No voice, music, ambience, reverb or repeated shots. Original industrial game weapon.",
+    "modelName": "ElevenLabs Sound Effects V3",
+    "modality": "Sound",
+    "params": {
+      "prompt": "A single dry compact sci-fi pulse rifle shot: sharp electrical crack, tight low mechanical punch, brief ion tail. No voice, music, ambience, reverb or repeated shots. Original industrial game weapon.",
+      "duration": 1,
+      "output_format": "wav_mono"
+    },
+    "output": {
+      "index": 1,
+      "count": 1,
+      "generationId": "01a229a5-1148-7523-85b3-febdcec99b53",
+      "format": "wav"
+    },
+    "pointsCost": 2,
+    "createdAt": "2026-11-29T23:30:28.5381477+00:00"
+  },
+  {
+    "file": "snow-basecolor.png",
+    "sha256": "af5e4be86b47e90469068986c541637819c7b1226ef6515ea828b4a998a51feb",
+    "bytes": 1144886,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-29d1-77e0-80bd-f1bc8467822c",
+    "assetId": "01a229a6-89bd-70a7-9c08-dab6246aeb89",
+    "approval": "yes",
+    "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 1,
+      "count": 5,
+      "generationId": "01a229a6-29d1-77e0-80bd-f1bc8467822c",
+      "type": "basecolor",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:31:51.1912329+00:00"
+  },
+  {
+    "file": "snow-height.png",
+    "sha256": "93ca2c495fa0800e4d2bb0a4efab1f6a61d9f28634cc097360f2e4c3c7016bca",
+    "bytes": 327093,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-29d1-7dae-a37a-e1720ad73984",
+    "assetId": "01a229a6-9084-7fe2-9cfa-1aa2656d7ce6",
+    "approval": "yes",
+    "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 5,
+      "count": 5,
+      "generationId": "01a229a6-29d1-77e0-80bd-f1bc8467822c",
+      "type": "height",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:31:57.9054740+00:00"
+  },
+  {
+    "file": "snow-metallic.png",
+    "sha256": "fad9cf0379776727768a02701ea419d050f0c19779caf61c3a8ba3b62e94cbfd",
+    "bytes": 14121,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-29d1-72e7-aa17-9b5e12599d05",
+    "assetId": "01a229a6-8f08-7122-bbe5-ed8855b87961",
+    "approval": "yes",
+    "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 4,
+      "count": 5,
+      "generationId": "01a229a6-29d1-77e0-80bd-f1bc8467822c",
+      "type": "metallic",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:31:56.2473509+00:00"
+  },
+  {
+    "file": "snow-normal.png",
+    "sha256": "e05de1b1966f5939841c573f4fd63b4cd8e69ae46dc0b0176ecfe8aaf3a4e2cc",
+    "bytes": 1588615,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-29d1-7108-90a6-6e6d923eff5f",
+    "assetId": "01a229a6-8bc7-742b-aeb9-6820c9f1c6ad",
+    "approval": "yes",
+    "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 2,
+      "count": 5,
+      "generationId": "01a229a6-29d1-77e0-80bd-f1bc8467822c",
+      "type": "normal",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:31:52.9336402+00:00"
+  },
+  {
+    "file": "snow-smoothness.png",
+    "sha256": "3a204604bc17f47b102bab2a892be2f462b3cc05fa79967578d29acb3dad7d8d",
+    "bytes": 474890,
+    "schemaVersion": 1,
+    "generator": {
+      "name": "unity-ai",
+      "version": "0.1.0-beta.1"
+    },
+    "modelId": "patina-material",
+    "orgId": "1375988431442",
+    "jobId": "01a229a6-29d1-7216-8886-384584bc94b2",
+    "assetId": "01a229a6-8d66-73dc-8d2a-5a24754915de",
+    "approval": "yes",
+    "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+    "modelName": "PATINA Material",
+    "modality": "Texture2d",
+    "params": {
+      "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+      "width": 1024,
+      "height": 1024,
+      "enable_prompt_expansion": false
+    },
+    "output": {
+      "index": 3,
+      "count": 5,
+      "generationId": "01a229a6-29d1-77e0-80bd-f1bc8467822c",
+      "type": "smoothness",
+      "format": "png"
+    },
+    "pointsCost": 16,
+    "createdAt": "2026-11-29T23:31:54.5038966+00:00"
+  }
+]

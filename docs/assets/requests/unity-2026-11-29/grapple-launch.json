@@ -1,0 +1,11 @@
+{
+  "model": "elevenlabs-sound-effects-v3",
+  "params": {
+    "prompt": "One compact powered grappling launcher, dry mechanical latch snap then short cable zip, clean restrained transient, no voice music ambience reverb or repeated shots.",
+    "duration": 1,
+    "output_format": "wav_mono",
+    "loop": false
+  },
+  "out": "artifacts/unity-ai/2026-11-29/grapple-launch.wav",
+  "org": "1375988431442"
+}

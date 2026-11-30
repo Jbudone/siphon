@@ -1,0 +1,11 @@
+{
+  "model": "uthana-text-to-motion-3",
+  "params": {
+    "prompt": "An armored soldier standing idle in place, subtle breathing and small weight shifts, hands held ready at chest height, feet planted, no walking or turning, seamless idle loop.",
+    "length": 4,
+    "output_format": "glb",
+    "rewrite_prompt": false,
+    "target_character_id": "c1S7gUqcbQ28"
+  },
+  "org": "1375988431442"
+}

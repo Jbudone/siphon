@@ -1,0 +1,2894 @@
+{
+  "schema": 1,
+  "project_path": "/home/jbud/jdrive/jstuff/work/personal/siphon",
+  "unity": "6000.6.0f1",
+  "base_git_head": "d9032b31e53201336ea85e9d87e2c18b97c4cfdb",
+  "source_state": "base plus two Editor portability fixes and regenerated showcase scene; exact build inputs identified by source_files hashes",
+  "scene": "Assets/Siphon/Scenes/SubscriptionShowcase.unity",
+  "output": "Builds/SubscriptionShowcase/Siphon.x86_64",
+  "build_options": "Development, StandaloneLinux64, scene list contains only SubscriptionShowcase",
+  "validator_exit": 0,
+  "build_exit": 0,
+  "baseline_files": 194,
+  "baseline_manifest_sha256": "82e14d117acab283a615858a5831b1a002750e8fc8e8211bc7730dc535a4b5f7",
+  "source_manifest_sha256": "21bf6f9ae36f2b167b2a6382dc5f9e39094395ffece70af155d083c5ac8da92c",
+  "build_tree_manifest_sha256": "1b4733d18605f84ac33838e830e891883095c79fd56f5107e3aacfb29a266d78",
+  "build_file_count": 283,
+  "build_bytes": 478633153,
+  "executable_sha256": "de3009bc2c3a8a7c25f347c0c0a098a1c49dbbb6ee6ec100562e61fb50cae261",
+  "source_files": [
+    {
+      "path": "Assets/Assets.meta",
+      "sha256": "6a43c166de8f24a5f80624847eefde1a1e794d9faf6132c7daa4894a1d720450"
+    },
+    {
+      "path": "Assets/DefaultVolumeProfile.asset",
+      "sha256": "4b5957cba6aa270a83802284f9af6b9d1f85a708ba5af1fa2def5723ba3aa31f"
+    },
+    {
+      "path": "Assets/DefaultVolumeProfile.asset.meta",
+      "sha256": "13f15331afd6a7f416943e37d1679a9e4a195328e19fb21f1910f124be139e1f"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/PulseRifle.mat",
+      "sha256": "0a063258f6aaa338961ef77255bfcbc3dadb653d9eaaa7652e6a3fdf44474e4a"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/PulseRifle.mat.meta",
+      "sha256": "e90a1f3f9cfba3c264ba8566c7f92483619f6933bd3e8f89c4f157245c4c1f6d"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/PulseRifle.prefab",
+      "sha256": "dad7b586f11aecfcbd44813dc0fbca8bf17c78ad8fda8f377762ecef179dd62e"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/PulseRifle.prefab.meta",
+      "sha256": "287775a956a1fb87dca27ed526d41af57191685b58c493b65151429a5e785a1f"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/base_color.png",
+      "sha256": "0a632a5fb4fc0f2cf8388d6887500251b25a854217fb49caf6d4ac0dd5770ea4"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/base_color.png.meta",
+      "sha256": "76ee9b0dbc11336fdbd68dd9dabcd3e24232367c4d697761a27ab7310c4f839c"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/metallic.png",
+      "sha256": "2f040c874fbd84448a8f055d035605255bbb9eaff68d913cdeec884f829c0b0a"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/metallic.png.meta",
+      "sha256": "b45f56fb65b526a86016506a61e12a65aafb6998bb54993b6621a83271cdcf6f"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/metallic_smoothness.png",
+      "sha256": "64c52a0ed91ad1288d9a040ae0e45136dc7486b5f7fbf378d3b5e852c5e6c785"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/metallic_smoothness.png.meta",
+      "sha256": "b0e8e822e4c6843ed4af1c01c87aa400824f4c84f41938f656a56564266514d4"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/model.fbx",
+      "sha256": "916c0194d567b225a4a90f8a958a10cd3965a8773002dbaed50fabed754ca70b"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/model.fbx.meta",
+      "sha256": "a2b7007b0bdc5786873628ef2b3aeb49de0470103ad2d33b2b9fe3caf32c686d"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/normal.png",
+      "sha256": "c90d9cc2d06d6517314d48321bd1856a8190af9aeef632802970da87776e478e"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/normal.png.meta",
+      "sha256": "2b2357f82568e61e9c06d27ff47185d902cfc7097e2247b85ac88cd3b1d911e9"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/roughness.png",
+      "sha256": "c271cb3e4eed97ed208196899df3cc814f71c20689a0e38ea540bcf4033a1cd8"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle/roughness.png.meta",
+      "sha256": "88dd11475e6eb00b740dd7ed327ea354e6bacde044a435f1c6021692a8c8747a"
+    },
+    {
+      "path": "Assets/Siphon/Art/PulseRifle.meta",
+      "sha256": "66875466a65e1e34c3a56e8ffd9abb8ea5b82635d15646e6991fb5f7060af3d1"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/disc-impact.wav",
+      "sha256": "2366211e3d38d0ed521674ce1caeb58a0d6f7c7a0c2b8480f72aa1486730e822"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/disc-impact.wav.meta",
+      "sha256": "3e5b790cf78ceebc077459710f01920f30896cc47b83851af76bb09db14a1946"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/disc-launch.wav",
+      "sha256": "f569b2e4ac6a71fe4ebc0a496e01e087f6d66dedd340189e5fa366073077c4cb"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/disc-launch.wav.meta",
+      "sha256": "ae34c20683e2669fb765111b41d9500e1fe510ba2545163d2da973b06de11b3a"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/grapple-launch.wav",
+      "sha256": "e2ba637cc7c282e9f1d122d7395f17fe559d45aff5e2022a689a8a1ab20d2f8f"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/grapple-launch.wav.meta",
+      "sha256": "69ffdc88f4cb6a46f796b90449be81d7bec6ea3096e6d889709a92af33d9f2a4"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/jet-loop.wav",
+      "sha256": "2aadfddb462d49216e4c5128e63b6a9d2c8a79e00602ff1833a585a6dc5e0a37"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/jet-loop.wav.meta",
+      "sha256": "9b1b128e7e86c21f84f2af9f6373229c50bc26874b7ef436a8e97da3688351d0"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/pulse-impact.wav",
+      "sha256": "663993971f41c6f0cbf90d13df28b6d2b6d3acf69a0123b54c5f7a3f0f95fd38"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/pulse-impact.wav.meta",
+      "sha256": "25a94cfccaf222183d6f0ff95acb1c62649906a65788045087b6d0d2240269b4"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/pulse-shot.wav",
+      "sha256": "f7897ffd0bb31bcd800d368f55c7e68ddde911bacc5b11a9468ee4be02ace754"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/pulse-shot.wav.meta",
+      "sha256": "9c22c1cdd1beda8234e154f23d1eb03ec04a2616eda3d7504aaf117c436bf8a2"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio.meta",
+      "sha256": "3af0d7491c7fd161727569c95fd78f1e6570cce091cc70aacf97aa2885c5ad8c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Floor.mat",
+      "sha256": "5601b1b39980161ced1d13a645b542c4d806cf2d1e576cc4bda424681537a74c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Floor.mat.meta",
+      "sha256": "ba0a0d3716e2ad3d5b03ed676106d139e33559f11f50f214075ba1c2195f2cd8"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/Generator.prefab",
+      "sha256": "0b893d733452c88c85c806a0bc4b547e5c2edb3b7e123202f8dafa8cd9d5134f"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/Generator.prefab.meta",
+      "sha256": "740b4b5f8cb24db826b7f63430598265b7f922e958942a9c9ec0cca78b2fc230"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/Surface.mat",
+      "sha256": "68ca653287de0f7389fc16215955b6d30643ea1d499bfef29b4dca485e26ff9e"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/Surface.mat.meta",
+      "sha256": "246ed899842322260bf1e78c9508489ec3c7781f07aa225432f0123b77811564"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/base_color.png",
+      "sha256": "c6d447e2cad1bd5f5f6e30d53dc44b8ef27a45cf1a7fdebbcac32aae21215949"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/base_color.png.meta",
+      "sha256": "2bf3ce706c9b4822b02f21b7bd3b2c1d3ca58eece9a461a63583a14767b9ac37"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/metallic.png",
+      "sha256": "ebc729760ebb367169b8f919ef562eb0ed0f7dc04b9697b61fa11f0982678841"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/metallic.png.meta",
+      "sha256": "e1fb5c0f7e4ce930c47a40cf6e1cf89c374e5a269fac52bf62eb95cd62d2085c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/metallic_smoothness.png",
+      "sha256": "ba7ce24512fcb24fa9a512c496328eaa3c3a6c427afd9b2affd77f5040b591e9"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/metallic_smoothness.png.meta",
+      "sha256": "b65616ec1a23cfde10a9cd4d334df2fd524b94e2453e6a31795f83eeb3165484"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/model.fbx",
+      "sha256": "c481801348d97557d8838590a3f369318c2784c2e96eb0e86d2efaf624fef131"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/model.fbx.meta",
+      "sha256": "96a6bc1f71655b328250a63da63f688ab7a0a5c9224029d6b2b701672b4793ed"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/normal.png",
+      "sha256": "c2f15f5933c2663790e7c94dbe4db3823489617c2015161a5cd99420e41a7a9a"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/normal.png.meta",
+      "sha256": "a4ee0de682ad0f106f3ea0ccfba46c7f2d0b05d2742e707b58e81bc07c45061f"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/roughness.png",
+      "sha256": "afadb5dfdac0ef9490bdbd05c4a6259e4fa39920b388250356ebb4c42c536cbe"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/roughness.png.meta",
+      "sha256": "163ec0410177dd93d6644c29cf1765ff1f3cb991b2fc94a3e1f4a28b68c4eb53"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator.meta",
+      "sha256": "889e7aa78b603df6242be2ffaa3f29e05fccfbf0efcf98cb3c2c32114d0a125d"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/Heavy.prefab",
+      "sha256": "208594fdec528062e6b4cb1f086bd247a86763fd5a441b073284d9fc5dee2b20"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/Heavy.prefab.meta",
+      "sha256": "d9706a2c56e4078c5637409bfe0ffe32263c5b94d6693d82456caeda3dbdc50b"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/Surface.mat",
+      "sha256": "a21d10c021b7a319a68fed3f6e68fac842b0be18e494d789850db40dfabcb502"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/Surface.mat.meta",
+      "sha256": "c1f2c2f7925c84ece9517c6e4efee22fdee8d01e596c26b0bc4d2e16ac2cc963"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/base_color.png",
+      "sha256": "2ab8a39cb8993f0675aedda168325955a2afb83ebdee44298c033b2c55bc699a"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/base_color.png.meta",
+      "sha256": "08f984be4c73c73d61df4df93fa815b7f8921707faf69f8a284ec45be0b7ed05"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/metallic.png",
+      "sha256": "3b97f81030616fff2d6437cb45eb7c0d12c304ea713c5ae6096ee505e9c909da"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/metallic.png.meta",
+      "sha256": "255caf5a2cf24a1f38a79484062fe454560b2d50b90baf23020532dcb6e7d6e3"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/metallic_smoothness.png",
+      "sha256": "1f6b63e29f1f95d9149de86571d9a1408eb857efa82828238cfde1f49d3a9f1c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/metallic_smoothness.png.meta",
+      "sha256": "429033414d21fcc3604a8b3523291921f28cfa23f8a74e59722c1a7aeaa40542"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/model.fbx",
+      "sha256": "10348d44f17da77f00b5b5666582ac92354ef8032c7f7168acde225816459c24"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/model.fbx.meta",
+      "sha256": "1f3fd6ac41b33589faf10922c22de1c39caf2bc1e3548c8188062139c9b68d3d"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/normal.png",
+      "sha256": "7884f5e9c2f3cd68bac922816662fc3002f130a55d51a675e4e6a4804a8a8342"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/normal.png.meta",
+      "sha256": "9d70b42d52fadcb2985c43e618aeed313e5e1070b8f310041a88657e80a88938"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/roughness.png",
+      "sha256": "042b0ad6b5e5f8cc3e551cc735d2a69115510f563b27f21a3277b104a7e92bc2"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/roughness.png.meta",
+      "sha256": "b55e816dc1192b9ee6cc56351e23604c55d63012a34629fd644769513166a812"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy.meta",
+      "sha256": "f4e272c66dc55a004475ee7ecbaa40f4366870f07185b8d18f3ffa9127fb6085"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Plinth.mat",
+      "sha256": "5e5cb4d553dd8a75f4dfbc873cad2e23d04751b72262ffc5608c1c967f1fc964"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Plinth.mat.meta",
+      "sha256": "b60f3b28061d2e24a12cd3c031a84ec4aa2fe82ac1bb5bf58e24f060e4d89988"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/Scout.prefab",
+      "sha256": "ba416f452a5091e2f443e74c7373d785a5e3c2ee3636f3d275701d177b72f81e"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/Scout.prefab.meta",
+      "sha256": "7257a865f665cf08bfd525440f281a7338e6e8ffe2e2a0a526498a2b4651d46b"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/Surface.mat",
+      "sha256": "9c07ec2c9f193f0888f468df3c842123d42ebeb0debfd09cb0c86dd61039ccad"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/Surface.mat.meta",
+      "sha256": "37839d4aa55160b402dce0edfd3bc01df8e9204527761874efab23eca0594f95"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/base_color.png",
+      "sha256": "3225aa2639766d8ca5e500a9606c740911223e7bf05bc7f95eb97a5e29b0aae8"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/base_color.png.meta",
+      "sha256": "8dbcde0b90cf7cfd92f99cdd98883a63ba7de8cc83ffdd2665be6578c6d51a8b"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/metallic.png",
+      "sha256": "74126a5a84999c05ff442c2c2b46877dabf7196df0dd30d54f4ece8ee1ef72c0"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/metallic.png.meta",
+      "sha256": "ebbdf79c554510e5eba9bf518bf83ea5aa8458601119de3a215eac654d889d5f"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/metallic_smoothness.png",
+      "sha256": "8159de7623f37c836858884538467dd30ecff7eaf3b23a6c3852c7aa94c945d5"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/metallic_smoothness.png.meta",
+      "sha256": "209a3af223b55f45f1c4e4a6e11c577d0fc730351cf609e849d8d731eca86c7b"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/model.fbx",
+      "sha256": "220b9971d9801453e3db1fbac3621601944878726935daa60563755ee5fc4798"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/model.fbx.meta",
+      "sha256": "66503ae3296a9af2d36bd2a78e3da6e7e82660d648e3c0e58c6b19edaacc2e6f"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/normal.png",
+      "sha256": "3895d3a221695e7c67bbd8649166bcb5ca06f4aeec3a8ab89ab68ba41fb4d0fc"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/normal.png.meta",
+      "sha256": "4e43fad1c83de948bddc9c5ffe56a24363c4a89126f9064b11143ecf486c6918"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/roughness.png",
+      "sha256": "082df48a7bfdea227fa32467c43b92c783c41c5eb8d2e6fced771c524f251f23"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/roughness.png.meta",
+      "sha256": "369d85a62d48d937ea1b8d81b8884736f029713887ddc7f2e13435f5ba26d648"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout.meta",
+      "sha256": "f9df1912f91ec2dcfc7fc66d80a8b0661ca8f8b7214c3fc5fdb1333db12e6095"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/Supply.prefab",
+      "sha256": "5aab369a465b114e4a2b52e4468f31c96f16790fbac618bd8594fd86d9f9754e"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/Supply.prefab.meta",
+      "sha256": "111ec603bdf4db22d106165fee1713455c54b95cf12338ba73e6d42d5697d82c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/Surface.mat",
+      "sha256": "de7919dc5d1e7cb18cb1a82f14baedc7be70651d8f28a2e9ad7558cca764c67b"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/Surface.mat.meta",
+      "sha256": "cde15731870c79b27d1c442ad463728864c7cbe183fab8faf411c9e24974a41f"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/base_color.png",
+      "sha256": "f712e33430d2ff8b9e36b0474f1a3709a30d16362295a242c1f9a7b79ef405ae"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/base_color.png.meta",
+      "sha256": "e888247d468ac13bf45777f81a2c26bc16e6fc9d069921a9ee115909133bcab4"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/metallic.png",
+      "sha256": "117160b794ac9873607fce6e04dc4170708f9d2c30a9b0b8cf3b4009b23fcb41"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/metallic.png.meta",
+      "sha256": "758f29f06baebbec051663348930cb874fc58b5c2ed0f7c9d972e2ad183fd3d1"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/metallic_smoothness.png",
+      "sha256": "3508faecdf0bdc3e7b3e34400295499655d5d5eef154648414142e7ec4e3df49"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/metallic_smoothness.png.meta",
+      "sha256": "7097b822bbe878afb3a574b0eecd499fd693c30f2786134e27f719c71c012dee"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/model.fbx",
+      "sha256": "5d1c29159547f79131f6a4ba33be0f3a7f2545e45fef4c1117d77c47a70abed8"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/model.fbx.meta",
+      "sha256": "07d15959b66e9a7ec2f86be373d15544691ec8fc479480b02c7899fabafa7107"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/normal.png",
+      "sha256": "0de5be3a58824dfb1c10ff251b4ce515dad51b19eb46cd74f3b3246764ba2078"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/normal.png.meta",
+      "sha256": "f035877357473e48cfe8bf3640f7e77fe0b3dc7fdde4675981149a481b9710d6"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/roughness.png",
+      "sha256": "cf19e934acac451554309e8de688df6b0ebcabcf193f0555602fe4d071f7e60c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/roughness.png.meta",
+      "sha256": "1bbb96cbd697e5638581ba1b4f67cd1be254eea6e3c5f3d511b11a7efc795a8b"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply.meta",
+      "sha256": "f855c0bb58c81d2444c976cd96ead89bd7fa083ddc196a24028ee16fe8d18a76"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/Surface.mat",
+      "sha256": "682bdc39685930d531b7a5f4cb5a48c19ddbc8f58ec920b2b07b772549d2bc5f"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/Surface.mat.meta",
+      "sha256": "fb30ee4e0cba0098a87b33a3c5997329a600f9545f673d2974c2b62e527197a8"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/basecolor.png",
+      "sha256": "67d3e354c4aee4d79a487df06dcf9d53ae3ad0e4e3243d3f21964931ed7b1c2e"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/basecolor.png.meta",
+      "sha256": "0fa561f06268ed6bbbf406bad50cdadaa31685fc6072200469fe302f9bc4cd31"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/height.png",
+      "sha256": "93483800c8c56d117da174aa83c6a7d6487ef0616e47cb79d9e95c97eb3c885e"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/height.png.meta",
+      "sha256": "ad93292b080857c7e7ed331b9dc5776cd53337954619a8d971fa81f60e28c1d3"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/metallic.png",
+      "sha256": "6d26cff949819f131f6543d3e3c479207e7295ccb078bacf9cbef0205f5421a8"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/metallic.png.meta",
+      "sha256": "0dfce3f06534e873522c1565031c9e61e6f5b986bc6f8721fbce0b3468099f1c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/metallic_smoothness.png",
+      "sha256": "926542ed9db98412786a55f1a10e4c44855dd4a143592dc904d11b0ba50364db"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/metallic_smoothness.png.meta",
+      "sha256": "2d44d2e269ede5f4a4a0c34b30567f12a3b50b5e67d51d1b1cdba4acd84afd6c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/normal.png",
+      "sha256": "94ab7d783db51b726bdc6628b64102151dfb62ac2d8f9dcf9b0e61eaf2b7c382"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/normal.png.meta",
+      "sha256": "286c07efc4e4598ace1d9393ab6b7dd027ea57120473e31043b70a24fb98ada8"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/smoothness.png",
+      "sha256": "218b45517e40cceca8cfa9f5af76434fa2d1d044bec06654bf940a14e4edb929"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/smoothness.png.meta",
+      "sha256": "b933c9be78591b7076723063b0aeb979c95022a23eedeebdeaab6864772b9312"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt.meta",
+      "sha256": "ec2621700e9853b7fd527c6b1c2814008d35abcb2f5b34b40203f63c950a387d"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/Surface.mat",
+      "sha256": "c73b8f773b7b26f3bfaa4340cd2291b236486a9a60f495810af61ec2205ebf15"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/Surface.mat.meta",
+      "sha256": "a5f4c2e15430e163df7d1d1c49b9436dd6fa537ca8a462d8987e2228e4ad4c15"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/basecolor.png",
+      "sha256": "cc46ba34ebfd6f30e5548bd7032020d5cc2a7df6110ef229d08b70d088f96002"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/basecolor.png.meta",
+      "sha256": "73f6ed3a6a17206936089e4af1367bf1973b961f67b9ab7a2f1f98e12b3279fd"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/height.png",
+      "sha256": "e85e95e5d07ec75ffddd5765334834af997aa6cf917a7393ec2e8cde2f0dd286"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/height.png.meta",
+      "sha256": "a529b296bd1ed26e2150a8d72940527de5e9404b4b21da08e3da22fae07fa79f"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/metallic.png",
+      "sha256": "1ce2a298cd1daf5390138c79ef8fe0b2fd120fe3621279350e5439c8e117b065"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/metallic.png.meta",
+      "sha256": "5242cab414635d6a61fc94ffc4045fa22ce4bf01ab3edcfd9d052b588b56250e"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/metallic_smoothness.png",
+      "sha256": "17ec7e1bf9a218471650c25ec691ed03e163a0b455e0644e70ba72aa32275e1a"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/metallic_smoothness.png.meta",
+      "sha256": "60590f8f35df6376600de8129da5d68e05bf9d4f23a250f095ae8108b266b514"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/normal.png",
+      "sha256": "92387b2c886356826f484e6b12786c18d4c873d5d70dd1e5e3221203ab28d68f"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/normal.png.meta",
+      "sha256": "ff8e4aa87d8b3e5dcc119ffc5d98dc73cad6b22de4a73146a1e79ac3cb4eeaf0"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/smoothness.png",
+      "sha256": "350c201b8b452b604096a1b5b7584682214b151d04e09e224951aba1361eab3c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/smoothness.png.meta",
+      "sha256": "69f742abc7579406290c00bf1bcb9cd8c6747ac3ead8f9ac0117f0c26777faf4"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck.meta",
+      "sha256": "453ff354b43e27a693cd29ad4db878a17b1e8251bb5ce1612d49c6527068b1b6"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/Surface.mat",
+      "sha256": "481dcb8c2ad581b037e6b17f22ded7d3ad4819fe44dcd12ae70b5cb34ab3c9ba"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/Surface.mat.meta",
+      "sha256": "134816f1a144ed886bd73df3ba49e6f27f5cf0dcbb23369e595ad4ed5955b164"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/basecolor.png",
+      "sha256": "af5e4be86b47e90469068986c541637819c7b1226ef6515ea828b4a998a51feb"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/basecolor.png.meta",
+      "sha256": "aa6f30970bd967cc55cf7a6fbadf6621125087463f8f9aeaee7a0a0a9420031c"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/height.png",
+      "sha256": "93ca2c495fa0800e4d2bb0a4efab1f6a61d9f28634cc097360f2e4c3c7016bca"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/height.png.meta",
+      "sha256": "391b91092d2840a59088bc4b6872e26b09a220316a7a00a1a81f8f0f89fa5079"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/metallic.png",
+      "sha256": "fad9cf0379776727768a02701ea419d050f0c19779caf61c3a8ba3b62e94cbfd"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/metallic.png.meta",
+      "sha256": "c3b4c767863861f1594f42d747764dadad45a6d7554994f7155c4927b74b1c03"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/metallic_smoothness.png",
+      "sha256": "0cd24c1ebd3e04bfa05e552588cc6d4e891ad6da69f6d25ba4afe7c279354702"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/metallic_smoothness.png.meta",
+      "sha256": "0cfebaa91905311d2931091b6534867b4dfb37a66f352d611dd8fbac5e44b3d3"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/normal.png",
+      "sha256": "e05de1b1966f5939841c573f4fd63b4cd8e69ae46dc0b0176ecfe8aaf3a4e2cc"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/normal.png.meta",
+      "sha256": "bf4292ec2bdbf25c9bab41d0797e86e0ce39bf3556a22da9dd861be518995d6d"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/smoothness.png",
+      "sha256": "3a204604bc17f47b102bab2a892be2f462b3cc05fa79967578d29acb3dad7d8d"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/smoothness.png.meta",
+      "sha256": "ecc102063ca51b50ead150a23466664faa034886ffb45468f8af4bcd8ec02a2b"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase/snow.meta",
+      "sha256": "4d25595844b23303f5e54e76dfb4cdba7a277cd27290087044ec5ee4fec7e81b"
+    },
+    {
+      "path": "Assets/Siphon/Art/SubscriptionShowcase.meta",
+      "sha256": "869aad217db3b40752108051501d6feac086d7b549126dbf2738fcf190c9a3fb"
+    },
+    {
+      "path": "Assets/Siphon/Art.meta",
+      "sha256": "73747f0c760f3657bef4a0650e3c20b396128dc58c587dbf7b1e2b9d0481757a"
+    },
+    {
+      "path": "Assets/Siphon/Editor/AssaultSceneBuilder.cs",
+      "sha256": "bcb1a65d128280fcbbf1c45989e1526c666966c8b413ff1b089c7c805aaa0f9d"
+    },
+    {
+      "path": "Assets/Siphon/Editor/AssaultSceneBuilder.cs.meta",
+      "sha256": "f5477962f114e17da2caef95e630b2088a252528f068a7ed0803c41101459c76"
+    },
+    {
+      "path": "Assets/Siphon/Editor/CandidateIsolationValidation.cs",
+      "sha256": "8946065221bdd7c6ecad2de774f1ec1629860308f7d48fe3b9f8d13bc34afd59"
+    },
+    {
+      "path": "Assets/Siphon/Editor/CandidateIsolationValidation.cs.meta",
+      "sha256": "2299632e3d17020bf17ff3136f2df6bdc24ed178c18df1e4b56d06a6f1421a87"
+    },
+    {
+      "path": "Assets/Siphon/Editor/EncounterValidation.cs",
+      "sha256": "9fc6ba3e28a3cb910498bdc9698ca2c03d6a0aba9bb8c14a25d2f2d0ce4ffc2c"
+    },
+    {
+      "path": "Assets/Siphon/Editor/EncounterValidation.cs.meta",
+      "sha256": "22d82e620d5dc127a72345efab2ad04d372e94575ef7d0ba17b725f8770a5b38"
+    },
+    {
+      "path": "Assets/Siphon/Editor/FieldValidation.cs",
+      "sha256": "90aa74e30552133b030e6583b1c2160cd7b43328e3015a0c049842d81771287b"
+    },
+    {
+      "path": "Assets/Siphon/Editor/FieldValidation.cs.meta",
+      "sha256": "3fc6fab977d020e522b196147a9bb7db224946603bc394746ba434341db67ac5"
+    },
+    {
+      "path": "Assets/Siphon/Editor/LayoutValidation.cs",
+      "sha256": "b994175dac554f8d42b04186c891872fcce6cd4af6d17679c4a2db6761eb0cdc"
+    },
+    {
+      "path": "Assets/Siphon/Editor/LayoutValidation.cs.meta",
+      "sha256": "ee6be38a40be0e24f73c8910ce7b0356bb88a660ebc72e7931df610aab289cb4"
+    },
+    {
+      "path": "Assets/Siphon/Editor/NavigationBaker.cs",
+      "sha256": "c2a33ab0b8f581047194a1fc0fde7ce7625c7b00b50fa6f572dbbfc0a8d15e8c"
+    },
+    {
+      "path": "Assets/Siphon/Editor/NavigationBaker.cs.meta",
+      "sha256": "536bb4bb17ca4c0f5f90e8f7db8dbfec24de58efc43671d46376265d20176437"
+    },
+    {
+      "path": "Assets/Siphon/Editor/PlaygroundBuilder.cs",
+      "sha256": "7a97901247d4ae7b5b18e2867209f1f20193b22f490b3589406b221bcb690ed7"
+    },
+    {
+      "path": "Assets/Siphon/Editor/PlaygroundBuilder.cs.meta",
+      "sha256": "c777f2a96f31e0541cb6929aef8412927ecc2c22db4955fb68fdbf8a047acfef"
+    },
+    {
+      "path": "Assets/Siphon/Editor/PlaygroundValidation.cs",
+      "sha256": "4c895aae3eed3dbea6827e9510d98a188bc6aba929a0d9ba0eaf12d688413cb2"
+    },
+    {
+      "path": "Assets/Siphon/Editor/PlaygroundValidation.cs.meta",
+      "sha256": "a1e6e0e19805d1d3ca675a13daf4b3fe87291f243322bbf7603ed66f3eb5b1e2"
+    },
+    {
+      "path": "Assets/Siphon/Editor/PrototypeArtifacts.cs",
+      "sha256": "f8232091da718dcb8b042c648bfe6190ec9ac0cbda58d5afb4c72d142c439867"
+    },
+    {
+      "path": "Assets/Siphon/Editor/PrototypeArtifacts.cs.meta",
+      "sha256": "3db7232764726189bcfa35fa8dc922ad69a6f91e17d9e0b5ad2b24777f0e24c2"
+    },
+    {
+      "path": "Assets/Siphon/Editor/RenderSetup.cs",
+      "sha256": "b17167e69cd1cc40e13a71eb4251f73122d7317ceb775271ec06a36096dfa118"
+    },
+    {
+      "path": "Assets/Siphon/Editor/RenderSetup.cs.meta",
+      "sha256": "a4eff8545e64e40aba0795b706a015fb556235b02004a8bab911475c7ef63b91"
+    },
+    {
+      "path": "Assets/Siphon/Editor/RifleAssetBuilder.cs",
+      "sha256": "4eb40536f51f567027eb5c3b5069aa54042acddee24bd680d05d7d64c8068a22"
+    },
+    {
+      "path": "Assets/Siphon/Editor/RifleAssetBuilder.cs.meta",
+      "sha256": "4f1443fa3d31bb30767af4b3df2be1fa9dbf477d8d0cb1edfb80f5df4c9873f0"
+    },
+    {
+      "path": "Assets/Siphon/Editor/SiegeValidation.cs",
+      "sha256": "05a2176bf892b03232560a9dcf45ab4274c55cd053ee30b26a4ae26e67b744e8"
+    },
+    {
+      "path": "Assets/Siphon/Editor/SiegeValidation.cs.meta",
+      "sha256": "61ed1922bed0cdc3911022e7f64943290455dd8f6684e279f10ea6b385f070ba"
+    },
+    {
+      "path": "Assets/Siphon/Editor/SpawnValidation.cs",
+      "sha256": "993f447f199ef7ce9178629bb9bf222576bd6e0fa7543bf589e973a803ec21f7"
+    },
+    {
+      "path": "Assets/Siphon/Editor/SpawnValidation.cs.meta",
+      "sha256": "f21d1d09eb748b5edaabf4a7912c7fcf377925b942d3d4824979a5a07f1476a3"
+    },
+    {
+      "path": "Assets/Siphon/Editor/StalkerValidation.cs",
+      "sha256": "e0fcd18fc990555f838042506ec1ab3af4d4ccdb36577bdbe7eefde7897a1370"
+    },
+    {
+      "path": "Assets/Siphon/Editor/StalkerValidation.cs.meta",
+      "sha256": "9eb1339713a7cafc07fafb841f99da1a7feb0d152da2d449c67af414e034a5aa"
+    },
+    {
+      "path": "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs",
+      "sha256": "71ee7b4beb174818fdf6e60c35a9ba60fcb98c3cce75048c9bee4eef447fbbb4"
+    },
+    {
+      "path": "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs.meta",
+      "sha256": "64fcc94e72ed08b6f922fd3542f15f96406d91bb950f56a67635b60a0431031a"
+    },
+    {
+      "path": "Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs",
+      "sha256": "c767939f33cc2d4d2fc1984ecee17c5b5ff5f7bed316dfa5ad7a621c160c795e"
+    },
+    {
+      "path": "Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs.meta",
+      "sha256": "88cccf5ae0acf168d7030bd724cf982b357f142a50aea13e2c406bff76d726e6"
+    },
+    {
+      "path": "Assets/Siphon/Editor.meta",
+      "sha256": "4170cc5eb5760e3e43acf6d03af60bd3d45d51f52a856c6231272793d6388ffc"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Blue team.mat",
+      "sha256": "cb963df1ff1bc95e82da71974bab90f5901254e648eb9d597cbeba0155950aba"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Blue team.mat.meta",
+      "sha256": "b677cec01741b081ddf10e14236ba2cd1100c33bef706b1c3901fa9c6d129647"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Crystal.mat",
+      "sha256": "afbd12984a92fe9772c1f96494bced85b93326bedf75bd44ccafa964a8d75490"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Crystal.mat.meta",
+      "sha256": "eedb073b5568b70eab4147142a0bdac693f774b1df2009585963e1713a99f32a"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Ferrite.mat",
+      "sha256": "91381a621e054b730f9a47f0b6d4b1c064727417df86c3ebb39327136aa4a32d"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Ferrite.mat.meta",
+      "sha256": "8a701d5627e337c06536dfa319d54464cff4d0fb7badd4649fc5218cc84516c9"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Field sky.mat",
+      "sha256": "5f1a27a0fb9b78bbe4ae9e5ff53a50af9ce4cb0391381f9f4ed6a9773391fc06"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Field sky.mat.meta",
+      "sha256": "cd56b21903ee3bbe771ca6898e7277f06962cca09c1d6d08d2be7c1542009bfd"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Forest.mat",
+      "sha256": "5a9b95bbb6373c8473f077282119504f019b395d0e46c0ed2322311ce174f084"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Forest.mat.meta",
+      "sha256": "92e5dcf5b249339c68be24aad618d9a82a8a6c2050328714d3c89d91bd3236f8"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Ground.mat",
+      "sha256": "e1c0be70e925d450e0baa935722be89c75e4699b2fdeec81752efa5f98c5fb73"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Ground.mat.meta",
+      "sha256": "36a991a7b969c5af6bb078a4c7c56a2122b4a2d3e1bc7bfd67defc31f72fc46f"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Industrial.mat",
+      "sha256": "c72bef2b53d0f8c734a0b20b55880705ff21a01e47ee9d6274cda560d5cd67bd"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Industrial.mat.meta",
+      "sha256": "5adef27efdb237e405db8ef8b56d61427eee32378675c1d47fd10986b3594adf"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Leaves.mat",
+      "sha256": "6e3b9d78700de9954ff1ab759f010d251b8db6eab12200c5ad980eaf81b7b73e"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Leaves.mat.meta",
+      "sha256": "b59fcf88a69dab4664f7c1ec20c1ad01301461493ad6f1150c96187c554faae5"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Obstacles.mat",
+      "sha256": "64e832578a7fdf8bbf3e6846e0d1dacbee097148a741b7329541559e658bb2da"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Obstacles.mat.meta",
+      "sha256": "8e8a4df602c88acac43372cb63eab415c79612219e8e4da44e4e65ea7410b0c2"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Ramps.mat",
+      "sha256": "1fae35b296aab0a523e61adf1c7fe25f21e35e9037d925dfbc16450f607f697d"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Ramps.mat.meta",
+      "sha256": "bb79dd2661db86540b3674ad5ddde8ae2149a0f27375482c8cc9e81ca7a20189"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Red team.mat",
+      "sha256": "616be072aa2fad65d38f04a3cc2895fd4e08e27deaa6493ff3bc880b5261f3bb"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Red team.mat.meta",
+      "sha256": "b57df65cdf7c021dadae408c7c9e5cadbe3e6adb132437ab69041a101070b435"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Snow.mat",
+      "sha256": "ffba89b6866ddde7a890e4ba2236c30c9eafbbd1855eac9912fe8e072bbfe56d"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Snow.mat.meta",
+      "sha256": "9ec1327b4d3587ca56731901664d9099d27dce6514fe76c7ad6090b7d564ec8c"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Targets.mat",
+      "sha256": "62e328405f3da74df8cfa6df12af52741946d96322a07f9ec45df01442742b67"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Targets.mat.meta",
+      "sha256": "64055bdc4177a0cf3be53ee8c54682dccf784985878680c094d006e8f3b639ff"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Trunk.mat",
+      "sha256": "d2103a61952796e725e1f66699da9bf0d8cc33643bfd7b9d9348a3e3577bca7b"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Trunk.mat.meta",
+      "sha256": "3458d9363ce1ad926dea74c10cd6e0f5f375a6c40884f17d639a44f91884d757"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Valley.mat",
+      "sha256": "506464bd4c27e8b75773aa718a0f39a570706734d57223ca357a2a04126c9531"
+    },
+    {
+      "path": "Assets/Siphon/Materials/Valley.mat.meta",
+      "sha256": "7085ac4af510ed745afafd13494280f51a7918193d0ebcbb2fe116477f510255"
+    },
+    {
+      "path": "Assets/Siphon/Materials.meta",
+      "sha256": "f60b86303eed1c1e47d5936d244b0b5d48bdb4432c1b040f6dcd7e458af0cb96"
+    },
+    {
+      "path": "Assets/Siphon/Meshes/Candidate600.asset",
+      "sha256": "a2f3ff584dada9c99ff4cb83bc2db4d56f1bac8198313ac076beca0367d4b0c1"
+    },
+    {
+      "path": "Assets/Siphon/Meshes/Candidate600.asset.meta",
+      "sha256": "d600c5198851d204f0015db7480b7386778c01d1df7c6bda8a2a18747a5527d7"
+    },
+    {
+      "path": "Assets/Siphon/Meshes/Field.asset",
+      "sha256": "32c6dbb3383c2ba6462a0bd5effcfdb2ee38c54f32ad473b510626486fdcaf8c"
+    },
+    {
+      "path": "Assets/Siphon/Meshes/Field.asset.meta",
+      "sha256": "59e079bb392db1c087e308658d7f122b67068a4584fb101487c02dd44a679045"
+    },
+    {
+      "path": "Assets/Siphon/Meshes.meta",
+      "sha256": "7ef06c907a00f859873005542bc0312b2e3003e8622345d9b12b78bd4a529720"
+    },
+    {
+      "path": "Assets/Siphon/Resources/BuildGhost.mat",
+      "sha256": "821b26a02342a08a645ca9d86786c67738b6f1e10fbff1148af40df931e44cb8"
+    },
+    {
+      "path": "Assets/Siphon/Resources/BuildGhost.mat.meta",
+      "sha256": "3df3600c3c21c9f871eaedec6c181e6aea1a1ad1fde83b24a66d41f25e430c11"
+    },
+    {
+      "path": "Assets/Siphon/Resources/CombatLines.mat",
+      "sha256": "70100c3c0e6334e18ab0d7bb21b8c58f2589eaf291ce78fa46b3fc75239ef913"
+    },
+    {
+      "path": "Assets/Siphon/Resources/CombatLines.mat.meta",
+      "sha256": "bd601eba41ff45220557e2e51a86bfe0346995ac62b3a0ca4110cf06ab8d428c"
+    },
+    {
+      "path": "Assets/Siphon/Resources.meta",
+      "sha256": "ee0f5ab9c66806fc1fbf4268af3d11c36c9cf45fa9100e634e63bf6da40191ac"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/AssaultLayout.cs",
+      "sha256": "5e1763bf1d7ddc66bada2da1c4df7e9f3990f6c102a39f5652390ed4a9e8c3fa"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/AssaultLayout.cs.meta",
+      "sha256": "4bcf596a454da56f49bd83489c4fdcaca8faebbddd0005191160f8eca51cbe78"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/BotBrain.cs",
+      "sha256": "a21980053de4834e300859dbd1e832080060ac340ecabaecd5ac00d4fb3cedba"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/BotBrain.cs.meta",
+      "sha256": "5dc65737f742cab180d129e3c5574b8fe2c10a3803d27def869902c750014b17"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/BotLocomotion.cs",
+      "sha256": "ce69c1991b5e2f83c53bae08f743046722cc5e612a2318edc56cf5f80e4754ff"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/BotLocomotion.cs.meta",
+      "sha256": "64a764c7e23b736b18de0e2c028983015e3ac486835b3fd230d17ee7f3aefd82"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/CombatAudio.cs",
+      "sha256": "d89088b42254e79fec7aa8edddc2547f41a0b11e196bc75dfecf7f09a16f50c6"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/CombatAudio.cs.meta",
+      "sha256": "1d55c09607ce61b06a4672ec6bf0e5be9f4bed190f11e582a34f7ab19c0baa0c"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/CombatEffects.cs",
+      "sha256": "03faf406235e82296afe0447ddc3d90516183f9527ea8f12bd2967ffa1f0715f"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/CombatEffects.cs.meta",
+      "sha256": "933649daba9194d4b940b18f9dc040510d4a4b3cb5a370126359bb2d75271bff"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/CombatPhysics.cs",
+      "sha256": "e113b06b2f89211847e7ef34ce006cccf0c4e99090c3243b3a3f33f44030ca7d"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/CombatPhysics.cs.meta",
+      "sha256": "aa4f5f5408827ec8d60ff7c563b7954aff212aa233f9b1aace5801197e1afa3e"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/CombatProjectile.cs",
+      "sha256": "c88186d22e10759405e2dd407dc03d71a1e19b5b57770f66a211daa884ba18ad"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/CombatProjectile.cs.meta",
+      "sha256": "7975d6dc26b252fff85d7c4dc47205dcc5fe836702e2d760af5729663c4136a0"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/Combatant.cs",
+      "sha256": "6f8d343e48e91b2ebb6f1ff9df4a93dd89e4706101150ebab50fe5363616d2a7"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/Combatant.cs.meta",
+      "sha256": "9fba28d7b6f23df0570a631967bf69a03232a309e2315afe43846aa273a8b142"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/DefenseStructure.cs",
+      "sha256": "21849e090adea81fd93265d5b043ff3e32173f08e100172a5e582b19da2e74d3"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/DefenseStructure.cs.meta",
+      "sha256": "94330afe7dd9cbc5dd2e47ee2331d6f59c2d2187f524b268042e5690a03a12b1"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/DroppedCargo.cs",
+      "sha256": "f94823da10626d5477caf5f4cffce5453801afe88869a812c4c170509598c7df"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/DroppedCargo.cs.meta",
+      "sha256": "a75d3bfa9a7bd95982cbb62231c0adedb48ef282b7465b9540bb1790e91b7fa0"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/FieldGear.cs",
+      "sha256": "c1a684b056178a75a076e164085bbda8185ad0be360696786c7f99eb0a455e13"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/FieldGear.cs.meta",
+      "sha256": "da9b25084acd4c65de35b0eaad7e43ef6733b6e4c4cee77bd1aa6ce5e7233829"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/FieldHud.cs",
+      "sha256": "43281ec8387ea1072d17e49ad60baea87387bf6c4da9e91d2f342c652f4acbb6"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/FieldHud.cs.meta",
+      "sha256": "1cdb2b150330f4eb9cb1b5a5a4500695b02741c20f3fcf88bab539c1f63a6d79"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/FieldSaveSystem.cs",
+      "sha256": "d45f1bb23103ed858fc01cc390aef88de621aed82037ba69c89243eb5045c918"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/FieldSaveSystem.cs.meta",
+      "sha256": "1d35e708c3c3c2e58b2ce0f819fd92c7576f96574f4db4c6e040b9998a80032b"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/MovementTuning.cs",
+      "sha256": "00fd184464fa19f577c6d5928efa5c026fe37e9108e28c6c3a30dc67ab43b2b7"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/MovementTuning.cs.meta",
+      "sha256": "c14b2e854efc5126615d4a0b7f5f8706d98c3df806f9ed757f1854db1710cc95"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/NavigationField.cs",
+      "sha256": "64f3a0c6f1cbe6d4ce530676ca286277e3fabc294a7045564278a2f73d64a089"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/NavigationField.cs.meta",
+      "sha256": "904b8be2d65058c0d3a0070b233d0063d98d0b7e6da520e0dc21d8609685f0f2"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/NavigationWorld.cs",
+      "sha256": "74b256efc03966102c24576c10ff040a927b5dfa4b1a65740bf0ef29b9d42e93"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/NavigationWorld.cs.meta",
+      "sha256": "82ec54b4a1ffda0ec7bb7aa9f0623d26c4311fa08e4a479e39c349f667069e4b"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/PlayerCombat.cs",
+      "sha256": "bfbabf6d166878808d3f1e2c510dc2dce2b0fd8c518e41f4c0d7e8e30f047180"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/PlayerCombat.cs.meta",
+      "sha256": "8950121f1c7d91ef737e36f6ae6801cf16c41233ad7d3b44bea7f86ac5502a96"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/PlaygroundPlayer.cs",
+      "sha256": "a937d30d90facdecd00b467e50cc49b207a0a9017bc2b3862d34af4244179f50"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/PlaygroundPlayer.cs.meta",
+      "sha256": "c1fc1b3062d78d4a53cc987e920a05080e1a3ae53ddf0a54253f7f4d3ad371f8"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/PlaygroundTarget.cs",
+      "sha256": "0c11d08032e33b3c37e43a34d0f7359f34cab17070e31cae7874a5d0435d9d4d"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/PlaygroundTarget.cs.meta",
+      "sha256": "aff485890d4b739e421bfcca50411f3ef3027f7d042610ee92711dd07edd90df"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/ResourceBag.cs",
+      "sha256": "e2e307a449538145bd30f5e1bb3ba43af15bda3bd7284769e9c6aee7bca8735b"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/ResourceBag.cs.meta",
+      "sha256": "55c3266cd423bd806585e9296dab1b41622dd29c3898d63f1c0996cd71cc3f61"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/ResourceNode.cs",
+      "sha256": "4843bfb8853d5df15347706c86f74cd477bc3535fc343fa15df8ff2803d46341"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/ResourceNode.cs.meta",
+      "sha256": "72a7de31f0832dbaaabc8525ef63efef40cd6b9c7a6b2629f4f8b96e3554a6cb"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/RespawnNetwork.cs",
+      "sha256": "117dfa65b21af4dff8268c8b042d23f560202fcf810e2bb1c37b67d12ae2e19c"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/RespawnNetwork.cs.meta",
+      "sha256": "ef681c7bd6f0f4360a60ed21e05aa05de8404e12267a09879fabd835ef3d1334"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/SiegeBattery.cs",
+      "sha256": "897e6ba7a40b83ce049229c092563e0956c5e925cb106310d367160a87719cde"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/SiegeBattery.cs.meta",
+      "sha256": "10231913f465eb6c9082550ef1fe2ef03a8014f463fcd6d9205491a25fb70ee4"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/StalkerBehaviour.cs",
+      "sha256": "117215081b48f4e88dfea89322f831704dec5794796427e6910936ef1dbba001"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/StalkerBehaviour.cs.meta",
+      "sha256": "ebb6689fbb8c90a4b1cdff923e0a84fe9edda6954dd9ee584ec5b2c88d8881d4"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/StandaloneSmokeCheck.cs",
+      "sha256": "dfaf3a6545910ccd554575b22d546aa033e83b5fcdd217be8aea894e42f69fbf"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/StandaloneSmokeCheck.cs.meta",
+      "sha256": "df4540d0be3a4a578b7c345f75c576e1bda0c23c8dad8bfd32170d7725fa6e76"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/StructureCatalog.cs",
+      "sha256": "b1f1c17d9856a6e04f671e716c6610b4318abfb4d1565f3f07b96783962b3db2"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/StructureCatalog.cs.meta",
+      "sha256": "cb9318f982240c39016c761baa4960a8a6a96d127274d203f42c35b17e21acb2"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/SubscriptionShowcase.cs",
+      "sha256": "a5b5fdd3ea8f546d768895715a18672d3e824be2a7cb1d53738f87d385af4fb3"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/SubscriptionShowcase.cs.meta",
+      "sha256": "aae34d256f9c73fad61cbb9508d4d48e85bfe9d11d5dc0ba7801db61a0bbfe02"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/WarDirector.cs",
+      "sha256": "959c0b9fca16cdd8bfda7e4f280d88344e1977b54214141242fc6ed994bd6b95"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/WarDirector.cs.meta",
+      "sha256": "879085952abfb6d8dfa48588932a99fe01785d1aa36e910bdb84d50a7b59d077"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/WardenBrain.cs",
+      "sha256": "3ac7ccf48f7dabf23136affb97d6b647a21cd0e53eb865296336e9be15eda6fe"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/WardenBrain.cs.meta",
+      "sha256": "1a1081bfff84d140c92fc2146821edc6a5f98d1e48a1ed207265965d740394d6"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/WeaponPresentation.cs",
+      "sha256": "06f8f35e603151d81c5b8e405cf0a1100194f646b8155722bb24523b50d92d0c"
+    },
+    {
+      "path": "Assets/Siphon/Runtime/WeaponPresentation.cs.meta",
+      "sha256": "58088c03375c30e57d41048b809ccebef0990eb7abc51dc8c26d59912a7621cc"
+    },
+    {
+      "path": "Assets/Siphon/Runtime.meta",
+      "sha256": "50359ccdbde5077b3eab8909f31c7ff523ac9b51cf531593c5c99d254458d543"
+    },
+    {
+      "path": "Assets/Siphon/Scenes/AssaultCandidate600.unity",
+      "sha256": "7d2ead2828943dd95ac09d2feddf56f0181f2934ab8a5384989c3e149aaded41"
+    },
+    {
+      "path": "Assets/Siphon/Scenes/AssaultCandidate600.unity.meta",
+      "sha256": "f01462735e91210cf18c03cb2960b846ba3c6a200b0bd65221b10ee4639e2fc6"
+    },
+    {
+      "path": "Assets/Siphon/Scenes/AssaultPlayground.unity",
+      "sha256": "6b5d2c97de68683a4bd18b0c27bfcc64f363cca165ee7571b2514021fce53169"
+    },
+    {
+      "path": "Assets/Siphon/Scenes/AssaultPlayground.unity.meta",
+      "sha256": "1ee37dbee400bc3dc7d6c7d343f592b4ce04f62cca195a6fee43c29d64c5ee5b"
+    },
+    {
+      "path": "Assets/Siphon/Scenes/MovementPlayground.unity",
+      "sha256": "eb6d493db99e4b2b68398963e0ef942ec16b855c2d9629d2f3f42c19e377e3c1"
+    },
+    {
+      "path": "Assets/Siphon/Scenes/MovementPlayground.unity.meta",
+      "sha256": "ff0d398b9e7fbf7bcefa31dbad94d80078702a1101e869a1f9030b81546c5dcc"
+    },
+    {
+      "path": "Assets/Siphon/Scenes/SubscriptionShowcase.unity",
+      "sha256": "358da7d73b2c7ebdda2a1583e84c567d67ce9c771142bb5aac5f76038b6eca75"
+    },
+    {
+      "path": "Assets/Siphon/Scenes/SubscriptionShowcase.unity.meta",
+      "sha256": "5c6b5f4972a28bd92005a523f44de8d35a424826a7c09f18823fa7cd93f0f0a0"
+    },
+    {
+      "path": "Assets/Siphon/Scenes.meta",
+      "sha256": "53865353e15428344853dc00d1ca1f45a4bac18b9b283ec37d5d4e2f7c654546"
+    },
+    {
+      "path": "Assets/Siphon/Settings/Candidate600Navigation.asset",
+      "sha256": "8eba582f9efc9d16d5315bdf68c6bbe5100be2e8e65bef7c248a45a9d013be73"
+    },
+    {
+      "path": "Assets/Siphon/Settings/Candidate600Navigation.asset.meta",
+      "sha256": "485be1c7c0ad6c9131ddfcd121b6775795aacd71045db69089a2746c64dd1bcc"
+    },
+    {
+      "path": "Assets/Siphon/Settings/FieldNavigation.asset",
+      "sha256": "37f91514e69376e0de3ac5b951a0cac0f09bdd9afbf358236ed715fc17c15f68"
+    },
+    {
+      "path": "Assets/Siphon/Settings/FieldNavigation.asset.meta",
+      "sha256": "07ada5ab7b05c683f16081e169d32c14912cf96f5d7f3d52013be68090d51108"
+    },
+    {
+      "path": "Assets/Siphon/Settings/Movement.asset",
+      "sha256": "7d6b83e20c28795500b592dcb3463d55742d665f9ff4bf0f5474c82579567d70"
+    },
+    {
+      "path": "Assets/Siphon/Settings/Movement.asset.meta",
+      "sha256": "0c4dee01bf2db13a40f2e578db51d6135212d058dcd5b3d06fa7f61419364095"
+    },
+    {
+      "path": "Assets/Siphon/Settings/SiphonRenderer.asset",
+      "sha256": "943093a1ffa59aef4ce5b5f6a322732c322af4978560a276adf5d93b7330eed6"
+    },
+    {
+      "path": "Assets/Siphon/Settings/SiphonRenderer.asset.meta",
+      "sha256": "9de1f9caba79fc86a094f5728573e76c8455596c068172fedcaa61a843a518eb"
+    },
+    {
+      "path": "Assets/Siphon/Settings/SiphonURP.asset",
+      "sha256": "5ac391b3d934f12eec1981ef7b52fd7d24564755f0bbb97864819853b8d4b186"
+    },
+    {
+      "path": "Assets/Siphon/Settings/SiphonURP.asset.meta",
+      "sha256": "ad243f8442af948565474c8e848eec2bb6e141520020bbec840e2e4af6347d56"
+    },
+    {
+      "path": "Assets/Siphon/Settings.meta",
+      "sha256": "58fcbdd4f98d34e765c3710852cc3309bc81786aa5b22d6fa4f643ad0bf4731d"
+    },
+    {
+      "path": "Assets/Siphon/Shaders/CombatLines.shader",
+      "sha256": "e23caf4e731e92a615e291048e1ae8185f83cc2baa89a92b23bd3347c3f64659"
+    },
+    {
+      "path": "Assets/Siphon/Shaders/CombatLines.shader.meta",
+      "sha256": "0272d0bcd646e2688b0f3d08f20b34906e395f58a9618d164457f184716fa72d"
+    },
+    {
+      "path": "Assets/Siphon/Shaders.meta",
+      "sha256": "b2c58f1fe9b3fee1ff371bcb08f21aaaea2a9516d8c1bcabf7e569a5266b98f9"
+    },
+    {
+      "path": "Assets/Siphon.meta",
+      "sha256": "fa709454101f4699660d97e77a17a6117da16454be19eb3f89095a0faaba890a"
+    },
+    {
+      "path": "Assets/UniversalRenderPipelineGlobalSettings.asset",
+      "sha256": "45b0b0b5c3a88ea832ce9a752fc8520c359cb5137ba55f87c86e03876a703a4b"
+    },
+    {
+      "path": "Assets/UniversalRenderPipelineGlobalSettings.asset.meta",
+      "sha256": "142d94667402f149dab56bd883735ec270fa72ab051d31a3b060994cc4ad76c1"
+    },
+    {
+      "path": "Packages/manifest.json",
+      "sha256": "8a1f8893be2297e1118d8c5ef2d7bd9bf4c6203fa6b66dfa0605e76494d1a989"
+    },
+    {
+      "path": "Packages/packages-lock.json",
+      "sha256": "c379ee44bc63c914d245964379d43888cb0390ce8a01de1c448e43bddbe5015f"
+    },
+    {
+      "path": "ProjectSettings/AudioManager.asset",
+      "sha256": "9543c41dbfc7d3951217c4dd9481ed026eb8e529b85ecf4463969a0fea747729"
+    },
+    {
+      "path": "ProjectSettings/ClusterInputManager.asset",
+      "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+    },
+    {
+      "path": "ProjectSettings/DynamicsManager.asset",
+      "sha256": "785919ec02924b9125bd572087d9e3ceb1844b1cceb3ff6144c1c1f56cd79047"
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "e843073675940e2a004f3a3c4a48c509e749415dd906ac5a2368efb1331f792b"
+    },
+    {
+      "path": "ProjectSettings/EditorSettings.asset",
+      "sha256": "9ec69aa9706b50c1104067e9347ce1ec23d8f9ad0ea996ea1eeb64c5d01d41f8"
+    },
+    {
+      "path": "ProjectSettings/GraphicsSettings.asset",
+      "sha256": "d5f30259d6a8c81ffb85839294cc3926dfb7bc8dd25af9f97d517ea1cbe47a33"
+    },
+    {
+      "path": "ProjectSettings/InputManager.asset",
+      "sha256": "7ae5ce92fcac97cc0f3188c52d38cf5cbce5fb90d12365d2a7e7eda600571c6d"
+    },
+    {
+      "path": "ProjectSettings/MemorySettings.asset",
+      "sha256": "25fb3fdd1ce94347ccdcf23d5d5e446055ca81d8b3756a7df85d614645a71ac4"
+    },
+    {
+      "path": "ProjectSettings/MultiplayerManager.asset",
+      "sha256": "aba89fd1a1ddad182727ad82727e536d27372e90328a8196da2a4560398983dd"
+    },
+    {
+      "path": "ProjectSettings/NavMeshAreas.asset",
+      "sha256": "7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658"
+    },
+    {
+      "path": "ProjectSettings/PackageManagerSettings.asset",
+      "sha256": "cd9fd5c2a1127735839ff32b0070e63783d4439bfc0a549173514bf0b8d62834"
+    },
+    {
+      "path": "ProjectSettings/Physics2DSettings.asset",
+      "sha256": "7280037ac908e26d4519825446c92c80a8520308016b171522760b535aadcbc0"
+    },
+    {
+      "path": "ProjectSettings/PhysicsCoreProjectSettings2D.asset",
+      "sha256": "bedc5339a832c60dc3f11b84abc4f4384dbfa20b0cd9ad6c444b907e751fc35e"
+    },
+    {
+      "path": "ProjectSettings/PresetManager.asset",
+      "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c"
+    },
+    {
+      "path": "ProjectSettings/ProjectAuditorSettings.asset",
+      "sha256": "9e68444b9bda981e2927a98df9edf69ea88362f0c6b7f3c81b39b9d515d2a416"
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "sha256": "a1722f53187a454ab55cfc2149e0f9880129da036ddeb98277461debaa580b8c"
+    },
+    {
+      "path": "ProjectSettings/ProjectVersion.txt",
+      "sha256": "39584c3e6c1e571d53a79ef2dd6ea91c0568ac086792cc435e86401a0ba824ed"
+    },
+    {
+      "path": "ProjectSettings/QualitySettings.asset",
+      "sha256": "4bad023463ea8f05ad1f769ac31f1fd1fa589d56432177d21deac4da45d8db20"
+    },
+    {
+      "path": "ProjectSettings/SceneTemplateSettings.json",
+      "sha256": "bb9098b3bfcde78d93e264b96f7b77b5430e64e8c57a7aad7f5a5d9c3945e16a"
+    },
+    {
+      "path": "ProjectSettings/ShaderGraphSettings.asset",
+      "sha256": "6fead5a816c4eed70f224d5472340ecf1ea0b4de4f87d5926bb17fa10ffb3dc9"
+    },
+    {
+      "path": "ProjectSettings/TagManager.asset",
+      "sha256": "996628fdc904025b83606bbfbda4fe08c0bbe916475146110e77cdc2f22c2013"
+    },
+    {
+      "path": "ProjectSettings/TimeManager.asset",
+      "sha256": "3396f52fdc16d445024e01d7a2d99db6f0a37569d1d73c0302e9ffb857d90287"
+    },
+    {
+      "path": "ProjectSettings/URPProjectSettings.asset",
+      "sha256": "68d75e5e1502dd7a4c18b7306430916b5ee8dadfdb0fbb588893fe38eaa2c056"
+    },
+    {
+      "path": "ProjectSettings/UnityConnectSettings.asset",
+      "sha256": "bfd9b4ad7ba0f6044f0957cd427df1d8e49dcf9453fdfc35dac74c64bbffa8f3"
+    },
+    {
+      "path": "ProjectSettings/VFXManager.asset",
+      "sha256": "d2937fe93ff49c2ce60f888056b70ebc0a1df7dd5e22dab3fa41678c2a3f3858"
+    },
+    {
+      "path": "ProjectSettings/VersionControlSettings.asset",
+      "sha256": "e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b"
+    }
+  ],
+  "build_files": [
+    {
+      "path": "Siphon.x86_64",
+      "sha256": "de3009bc2c3a8a7c25f347c0c0a098a1c49dbbb6ee6ec100562e61fb50cae261",
+      "bytes": 4808
+    },
+    {
+      "path": "Siphon_Data/Managed/Assembly-CSharp.dll",
+      "sha256": "52b33d09d08f7747cfde82b901f0c881b0ac680f50c77f9fa4c08503153f1756",
+      "bytes": 140800
+    },
+    {
+      "path": "Siphon_Data/Managed/Assembly-CSharp.pdb",
+      "sha256": "bd6c38cc5d4bcbf11ec81b67e796fc1718130f36a3e05e9e94b3b5e8b31c268a",
+      "bytes": 57536
+    },
+    {
+      "path": "Siphon_Data/Managed/Mono.Security.dll",
+      "sha256": "2db021bce3f4fb7d30b465aa47d9c34d8657355f1cd4dd918459eaaeeb99dd6b",
+      "bytes": 241152
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Buffers.dll",
+      "sha256": "762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb",
+      "bytes": 4608
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Collections.Immutable.dll",
+      "sha256": "5b1b1c83ba3d135c2fdfe425842fbe9c7432878b7e468623acb554c69b4c130f",
+      "bytes": 252680
+    },
+    {
+      "path": "Siphon_Data/Managed/System.ComponentModel.Composition.dll",
+      "sha256": "e4f03299f9df25a9ff26d48b81ac2277606dd98dc0b07c6cae26c989d47e5cb8",
+      "bytes": 257024
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Configuration.dll",
+      "sha256": "855cad3257796ea31fc5d04a92f75ab931cc19ea4f9f4b0129bf5170b1cfbf19",
+      "bytes": 124928
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Core.dll",
+      "sha256": "078fd26dee7ba65d43682e318a55d59c5bcf9e8d19caa2789a14db17a91ed71e",
+      "bytes": 1115136
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Data.DataSetExtensions.dll",
+      "sha256": "0b2f6255222702e1b2bbac32ec4745995c9290ba308bc6f2d946e2a851d9c9cf",
+      "bytes": 29696
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Data.dll",
+      "sha256": "96eac0b32d973b52cf7465959c1c382d10578438a1405caeff71415b9669e105",
+      "bytes": 2104320
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Drawing.dll",
+      "sha256": "7bb356b7a995f696e57f51744a5d87c759af71e7e218a14c1fddd769ec89ad07",
+      "bytes": 489984
+    },
+    {
+      "path": "Siphon_Data/Managed/System.EnterpriseServices.dll",
+      "sha256": "10085cae7a30474f710f0ac822dde8f6a10620bdbf82dd6772237697d67d7ceb",
+      "bytes": 44544
+    },
+    {
+      "path": "Siphon_Data/Managed/System.IO.Compression.FileSystem.dll",
+      "sha256": "5f33b53e711172e2534e901b8b24bc7c9759ff17a42e23c6c616b3599eca3a05",
+      "bytes": 18432
+    },
+    {
+      "path": "Siphon_Data/Managed/System.IO.Compression.dll",
+      "sha256": "7f537f1e944af9c2d1670af5b7f92debd9755e071519fbc99a42cc61439965e3",
+      "bytes": 114688
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Memory.dll",
+      "sha256": "c4f030a2cba7da7cdcf493257c24560e203d355904aee490d645a935842f834a",
+      "bytes": 4608
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Net.Http.dll",
+      "sha256": "787fbfc3fd472684decbcadd12177aa75ae04809748ff409da83d1c8a8959ab2",
+      "bytes": 281600
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Numerics.dll",
+      "sha256": "3d19399c0303784c00937bde0c9d90c944ad8a4a7d2686597204beb1cab52247",
+      "bytes": 119296
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Reflection.Metadata.dll",
+      "sha256": "afcfd6c166fe0d59f45cc6363082806f6a7ea8ceed9dc6c75eec9fd79ccb5717",
+      "bytes": 487584
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll",
+      "sha256": "fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297",
+      "bytes": 19256
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Runtime.Serialization.dll",
+      "sha256": "505b71ccd0e67a9e74d9b225c69984c5bc697c268ad7c7cf0d461832a3e69170",
+      "bytes": 934400
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Security.dll",
+      "sha256": "ef7d1f56c61df80b6506c32d373576bacf10775ffd13b73d56a39977b96f857c",
+      "bytes": 314880
+    },
+    {
+      "path": "Siphon_Data/Managed/System.ServiceModel.Internals.dll",
+      "sha256": "2ae5f37f6187184fe384479c1ee25f0a0efa276c94bfd7f87bd5e35ea9f7150a",
+      "bytes": 215040
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Transactions.dll",
+      "sha256": "f23b4bdd139ba6257d06cabcf86a8baf0b6427f631d0ddec95359de4cd2f15f7",
+      "bytes": 35328
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Xml.Linq.dll",
+      "sha256": "9bae36bdaa8fbc96ed0ae1261af63aca90c2c31efa3b5d6262cc9b1188bdf005",
+      "bytes": 136704
+    },
+    {
+      "path": "Siphon_Data/Managed/System.Xml.dll",
+      "sha256": "7648e01f806e64f29de3e947ed934347d5ed384d55dc97baef5c6f9a769f750f",
+      "bytes": 3160064
+    },
+    {
+      "path": "Siphon_Data/Managed/System.dll",
+      "sha256": "7136672574ab2f389e00f06dbcc5f1395a30a76c1ffc5de70832668da39a3ced",
+      "bytes": 2656256
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Burst.dll",
+      "sha256": "b0c775fd10395fbb0313f706f05d062a23c20b24afddeee30031567d1312975d",
+      "bytes": 5120
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Burst.pdb",
+      "sha256": "90b3bc475834cdb78e298491261be97b957bcd3cdd717de6b583c49d55f313f3",
+      "bytes": 16220
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll",
+      "sha256": "ff50383f807f9692e4913b97e47d86fefcb8faa33d6d48cd3e3fd6fc7ffb448d",
+      "bytes": 5120
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.dll",
+      "sha256": "4e6a8bc4072b626d92febbfc90adc554f79ecc2764b800d06d5c194604961229",
+      "bytes": 4608
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.pdb",
+      "sha256": "d47cadd0f037c8bd2e1622092e544214ba0c04a63b44cc36abba2c250cc7bab5",
+      "bytes": 16480
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.Tests.CoreCLR.PrivateJobNested.dll",
+      "sha256": "8bf2d36049db7fbbf4692eda8e36ea0faf905eca61e516121436a32c1b04d650",
+      "bytes": 4096
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.Tests.CoreCLR.PrivateJobNested.pdb",
+      "sha256": "80fb7dcf4beeaf75f8e30fee970e5bba0cecffdb7e40ffa63d173accd4a72649",
+      "bytes": 16468
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.Tests.CoreCLR.ProtectedJobNested.dll",
+      "sha256": "5b252df21e312d010f3da28635c6e0a55223b4a3d8a7bee23ac53efe9a109e4f",
+      "bytes": 4096
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.Tests.CoreCLR.ProtectedJobNested.pdb",
+      "sha256": "a5ae6d800d7def2b200df2dc5c3997287a11c50d23e7304c115c140c59b341c2",
+      "bytes": 16472
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.dll",
+      "sha256": "2d88a1bd81b6224e4b1f9cfb11ca6311ee02d7433e4d695ad1400699494c3b95",
+      "bytes": 4608
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.pdb",
+      "sha256": "28a276de5df81b67202de2755f5184a2418f7f095208b71d704f8d6ab354ebee",
+      "bytes": 16592
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.dll",
+      "sha256": "dd7fa2aa851f73d82afff07cb123446a647e157f3016b41201f89b539f3fd563",
+      "bytes": 442880
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Collections.pdb",
+      "sha256": "025034f1316910f7fb163927ea0da4ca1b6d6182d20a398d52b143b46e3ec4aa",
+      "bytes": 232032
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll",
+      "sha256": "5450a393fe9eb2b0744a9eff0a2946d4bdbcd7888dda3143516d7061541dff62",
+      "bytes": 5632
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.pdb",
+      "sha256": "ced00cebf2ed1e7027fdc39c4bc38555e2027d68d73072c1556c487dba5e73e7",
+      "bytes": 16844
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.dll",
+      "sha256": "d584306bd4d33f396a9576bba8f2884eafb0bc92d3b1914de07f2516a00f2c0b",
+      "bytes": 3584
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.pdb",
+      "sha256": "4d1b72016a7052495848a0094167677317e0a28d9578ec3ecf2e3e0cc5038c18",
+      "bytes": 16332
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.PathTracing.Runtime.dll",
+      "sha256": "85001a6f9b22d1f72f471fdd966a5b45571aed2e0f0fe45fb769cc607f322077",
+      "bytes": 159744
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.PathTracing.Runtime.pdb",
+      "sha256": "27ed245948e9e73ea2d3345f20cf61ec1dc2fbf46e95b80c1baa826f04ce3ed4",
+      "bytes": 65880
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Profiling.Core.dll",
+      "sha256": "7918f882b7aae9e7976aeb2366c6a4ebaea8ae05a62006e089eadb2f824d5915",
+      "bytes": 10240
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Profiling.Core.pdb",
+      "sha256": "108cd21b5099cec59178a57dd6a65f60bd711294617db40e81dc4e2da27a64a3",
+      "bytes": 19060
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll",
+      "sha256": "01cb89e5f145ba37253ff561dc3168e5c53bff3bab1d2ffec36b3c0b0e0d8a4d",
+      "bytes": 7680
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.pdb",
+      "sha256": "fbf6d2ddfb2a7af654b3eb2cb479cf29e22cbd655ea4c4a77e46834eb32f5f6e",
+      "bytes": 16564
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll",
+      "sha256": "7176f10103f32b3418d6053419a890902206b8f69bc5b9f2003e4943d84d2d4e",
+      "bytes": 11264
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.pdb",
+      "sha256": "761cdf02c4adce87a147a300ef226e17e69d4f1eb3937e57372819d0211b110f",
+      "bytes": 18756
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll",
+      "sha256": "837e978c5c0727aa915dec3a0ba48e66c3177e263a7e5d4e4a1ab75f4d88a8da",
+      "bytes": 1094656
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Core.Runtime.pdb",
+      "sha256": "15fcd2c1ccdf312213c2f94507435b7893cc7d67542068965d106dec5679c38a",
+      "bytes": 325596
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll",
+      "sha256": "903b543e832a28f635965b8d83560e93b9f9501fac87e854cf61f07272bfd052",
+      "bytes": 3584
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.pdb",
+      "sha256": "6b15b732a7460a4f028225b21f1fd8cb0b1b4899c2792aca71a55b8d25c5ef0c",
+      "bytes": 16260
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll",
+      "sha256": "feafc5c0402f183524734b14896b202da13618e45b283f800cc8fbdd05eab333",
+      "bytes": 299520
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.pdb",
+      "sha256": "a4c22b47e00eeb77401c7f178a84fd2c7bd5439919b578d53e29f6d413901ecb",
+      "bytes": 116228
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll",
+      "sha256": "5a6a6ba6db510c62d521df18d4fba83c258a090851fd59cf0f8b1730172eac70",
+      "bytes": 3584
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb",
+      "sha256": "0491cfe9623310e9d7e953d9f88ebf80d10263ce131c01888271559bd286c354",
+      "bytes": 16260
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.dll",
+      "sha256": "ce3b30598dac1c78897d0e7249b1e4cf7411e092657537e5955b3d7a4240ac3c",
+      "bytes": 217600
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.pdb",
+      "sha256": "f9dc573198471f9655b9033da1d8760619745ae408a808af30614478aaea4b00",
+      "bytes": 107300
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll",
+      "sha256": "0ce2b6cd2d494e7d5fcddbcfd424ecb8f1b9280d44fa1a12889f862b158abeec",
+      "bytes": 4096
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.pdb",
+      "sha256": "1095aa5cfbad3fe9dc7498cf7bcf84621c3fd9f6fc2cbe84508a0f52bb5f5b79",
+      "bytes": 16344
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll",
+      "sha256": "88303783e63efb4d78fe650292c154a67f6ea060bc5e6b8e257677b3f8436df4",
+      "bytes": 759296
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Universal.Runtime.pdb",
+      "sha256": "c60d185919b3b7226680afb8f44b378e90dceea9d959f40630d8bad14ba9d3e3",
+      "bytes": 254376
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll",
+      "sha256": "6d58859537e5b5e83e99ff91fb4bd7ea9e776a9232e01417f0c0082112440089",
+      "bytes": 3584
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.RenderPipelines.Universal.Shaders.pdb",
+      "sha256": "a7322a329ad69f8051748ac8ab4f0d5ec1ed86d0ae130766b4b13bdf61374206",
+      "bytes": 16248
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Scripting.dll",
+      "sha256": "2e68e737dc33b33b013cdaf0fc40940ff320121133316a64845c2d4bb639f0b5",
+      "bytes": 59904
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.Scripting.pdb",
+      "sha256": "5dc237365358ac0b83febd433e47b0499872fd10fd467346d188d18b3f896b68",
+      "bytes": 29200
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.SurfaceCache.Runtime.dll",
+      "sha256": "d6d09253cbac96889a4823e104546a6e75c4e8cca33a30bbf932d3b76b6f0b8a",
+      "bytes": 36864
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.SurfaceCache.Runtime.pdb",
+      "sha256": "52e8ce94c70acefa5d2d9cb7390831f37470cc9bf406c6e90c2d9d9e6b986545",
+      "bytes": 26020
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.UnifiedRayTracing.Runtime.dll",
+      "sha256": "b6578eb0391a6e837f311ffa98d8403962b912c6271ee8da1dd75620c056b767",
+      "bytes": 105984
+    },
+    {
+      "path": "Siphon_Data/Managed/Unity.UnifiedRayTracing.Runtime.pdb",
+      "sha256": "6f55341d8647f033969b5c213cb45b5f3fde32e4ee0bff93e081a0182dfe1b37",
+      "bytes": 50720
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AIModule.dll",
+      "sha256": "fb40d1ceaadd25694bca0800092b83de41d8014a3ef7a1c84a31fe07b3347f6f",
+      "bytes": 76800
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AIModule.pdb",
+      "sha256": "84f6e830da594eb93d9e16dae2dbb65dcab28ca81cc35d8201b8ea72b62a5519",
+      "bytes": 22788
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AccessibilityModule.dll",
+      "sha256": "9580bfb10bafdd219c3accfae966908278fc604e27832c8db3c4079a33cf2e20",
+      "bytes": 38912
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AccessibilityModule.pdb",
+      "sha256": "155a5544b396417dfe0ecc1d90e1faa3468250a958b485043e2cc6efbb068b34",
+      "bytes": 20500
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll",
+      "sha256": "55b1ec64292d99462f23b7a6c5080a2249fef1a6485af14f3410748553db7dca",
+      "bytes": 111104
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AdaptivePerformanceModule.pdb",
+      "sha256": "03b7d377f4d01304e2a892cbe093a1e1d44cfa8024611b4bd9352d7556a6a61e",
+      "bytes": 48480
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+      "sha256": "062b3aac87366f7479675dc7608ee602488eee564b86f697a93f35cddb8aa179",
+      "bytes": 110592
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AndroidJNIModule.pdb",
+      "sha256": "cdf3c6a1403444ea2d08611217b6b91307349283c10ec516fd64b3c9c86693de",
+      "bytes": 40676
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AnimationModule.dll",
+      "sha256": "16105864d58a4d0d9894b6dfea960b8996818d26e0a422e87765a029ab515e99",
+      "bytes": 207360
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AnimationModule.pdb",
+      "sha256": "213df369f0b5825a53ec52c3966e725a131973c88e96ef068232c26eb90d0d68",
+      "bytes": 49240
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AssetBundleModule.dll",
+      "sha256": "1fa5b024a04c1bab11a9e4d856691a2472581afcfd8d3791f301556499fd9257",
+      "bytes": 32256
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AssetBundleModule.pdb",
+      "sha256": "e90690841a6c78fda9c8916c54e69fe75c357f44f7477433f4103f5500d16b63",
+      "bytes": 13664
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AudioModule.dll",
+      "sha256": "22343b58273a3314a81ba178ba17ac8a6c9721c55bd205bcfd3259e43f4f3106",
+      "bytes": 131584
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.AudioModule.pdb",
+      "sha256": "c47ae1b1c59e65fbffda6a3b84594ddc9e4826dcfb9d900d56894e53950aed3a",
+      "bytes": 30780
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.BurstModule.dll",
+      "sha256": "112fad3b0576e669c1dd4d32529c2642d511ea061c3d962dd118240182ed6bb5",
+      "bytes": 327168
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.BurstModule.pdb",
+      "sha256": "4208f8b10c9784cdab551f92ceff36a3853b01ecc86c9aecee554d60ae80ef89",
+      "bytes": 170280
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ClothModule.dll",
+      "sha256": "9ff2de2f5521d52554574a40adce4a1fd22c56bed1624d887741641e38f61bc6",
+      "bytes": 27136
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ClothModule.pdb",
+      "sha256": "92dfc2a8bc7e20b465f794eed18a3ff8baa539e15964f4a187c759d74c29b8c0",
+      "bytes": 11100
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ClusterInputModule.dll",
+      "sha256": "065aa4a6392899b72dd10cdfe9f5d70c676fe7cae5989db825cbef60d93c504d",
+      "bytes": 18944
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ClusterInputModule.pdb",
+      "sha256": "5305d48a44a9886778fcb36e13e05c2c957116fad91afd6816d321bd28871670",
+      "bytes": 9956
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+      "sha256": "07dcb4c344008fb0fc44ed83e5072bfb5cc72e55eac0df12dd7bebe135457fd7",
+      "bytes": 17920
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ClusterRendererModule.pdb",
+      "sha256": "cef893074da8ecea1a10e6c8089d4ea46890a8ea19b36dd8d1385eb83deab624",
+      "bytes": 10432
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ContentLoadModule.dll",
+      "sha256": "5f8ea4615587e87f65fa69738b53bc96bbf950a35e80dfc28bb565dcf9ac6649",
+      "bytes": 45568
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ContentLoadModule.pdb",
+      "sha256": "f63b87ee473efb4f2a27f6a00ec19fe1d33b1bf40cdcaa10fd78d7eef8e878bb",
+      "bytes": 17824
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.CoreModule.dll",
+      "sha256": "ca59ce56fadbd79dffb21fe602f821786c5312043fa4b3656bbc5b0edeb374cd",
+      "bytes": 2014720
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.CoreModule.pdb",
+      "sha256": "662918e088546536cdf6c44efb72ce70651927361add44e80c3d852191e4b8aa",
+      "bytes": 499140
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.CrashReportingModule.dll",
+      "sha256": "feb8331e2c4a6707a5e36f5ab7eaf8912fe9471fcb424d913cf91d84f69c830f",
+      "bytes": 17920
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.CrashReportingModule.pdb",
+      "sha256": "5eb1c8bee807c189f1716e8d4d06bd3f8967cbb8504f75581f09dc94d2937c47",
+      "bytes": 10600
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.DSPGraphModule.dll",
+      "sha256": "afe86b7fe767b7e3f48b07f86c9ce725974ba8eef1a24a11b6d214c2b2c95d54",
+      "bytes": 22528
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.DSPGraphModule.pdb",
+      "sha256": "97c1f49f8c659aaddc69d6d64caa072f388f870c348335501664ddab1242d363",
+      "bytes": 10164
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.DirectorModule.dll",
+      "sha256": "4c9ca9c019aa48adeee7c3477e95a51663cb2a8c93e211fa5314546a27e63203",
+      "bytes": 31744
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.DirectorModule.pdb",
+      "sha256": "6e5d7f50f53bce8a5099caa41358b8d77ea685a77d5d88920b9099fa00eac755",
+      "bytes": 13524
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.GIModule.dll",
+      "sha256": "6a662c3f5ab2a7bfc905d7cd712b37efb364eaa64e73a58adae8cd1d7c95ac2e",
+      "bytes": 15360
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.GIModule.pdb",
+      "sha256": "2c26839bf32bb84e1c01adff16779243fc83706bdea57ec1412c868026e042b1",
+      "bytes": 9828
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.GameCenterModule.dll",
+      "sha256": "7c76369951192c347b0c8e5b3d99ecb1c8ee9d7c9e77217c765c283edb5ab55d",
+      "bytes": 35328
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.GameCenterModule.pdb",
+      "sha256": "e3e43d45a467d99ceea49d535af3f9e8e36b8e05240fbdb979f815bcb4fb7976",
+      "bytes": 16284
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
+      "sha256": "86ee3407210e930e927a1c99546c619ace19202df4ac172e74dd006e87e102af",
+      "bytes": 3584
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.pdb",
+      "sha256": "f3adf22eaaae4fc75910972ba61689c9b620ec313fc2ccd4690bbd0b53b02dde",
+      "bytes": 9856
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.GridModule.dll",
+      "sha256": "ae8ba3aee152d87354ab29439d2f97f0f91c6718bc56bed6f9f37232ae05e731",
+      "bytes": 22016
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.GridModule.pdb",
+      "sha256": "ecd4d1ed9686f7589172d5c89c7a530ba67e3bd0bc208eaecf68bc7e14ddaeb4",
+      "bytes": 10620
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.HierarchyCoreModule.dll",
+      "sha256": "cad113f4c658dacf1867879359bfa963281ac800be33c430512faf92500d842f",
+      "bytes": 100864
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.HierarchyCoreModule.pdb",
+      "sha256": "49ffba824602cd4066793e6ee6d501ea14ebf7e02107feb123ab627123e58608",
+      "bytes": 34484
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.HierarchyModule.dll",
+      "sha256": "b532e1eb33921805c14dc244e46f80bc08add17e0ca747649312b07d4b3b3e96",
+      "bytes": 102912
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.HierarchyModule.pdb",
+      "sha256": "9c9358d643a8aa6c9e6680cac983190ff264905b58342556bea0344738d81d8f",
+      "bytes": 45680
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.HotReloadModule.dll",
+      "sha256": "35da3244223b9d0cee4a3ed2c9742c0aac8256a95adec305d7ef0fb137610391",
+      "bytes": 15360
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.HotReloadModule.pdb",
+      "sha256": "04c150fc2a281a9c36ef50771df4a30a8a5e6cbe474c1e8551f4c87670210d9e",
+      "bytes": 9828
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.IMGUIModule.dll",
+      "sha256": "9b325e95044101234d084c08ee1e1d06a7078c42d3cc9c9e9bb382037df494d8",
+      "bytes": 179712
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.IMGUIModule.pdb",
+      "sha256": "cd8c0f9ab4ce1f4932fd243e56640660d0c32d2b3bda08a03d096ef032a735e2",
+      "bytes": 64264
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.IdentifiersModule.dll",
+      "sha256": "66c2a8c8910747584b72eb1ad2ef6db5a08a5d34c8aa76e8804fb157fd147ea4",
+      "bytes": 6144
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.IdentifiersModule.pdb",
+      "sha256": "e8cec0bff1125fb5818210fecb43c74d5e2eb689b9eb6bbd7b0672fde18774e3",
+      "bytes": 10272
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ImageConversionModule.dll",
+      "sha256": "93bdc2ea887feca1ef37a53427e7c11fd7281eddacea9d9073340ce6210b2b90",
+      "bytes": 23552
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ImageConversionModule.pdb",
+      "sha256": "62a4fa7d5fe2a6ac32e4ebb962555ee73709b96596f7cd72835611bf6e33b8a8",
+      "bytes": 11048
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.InputForUIModule.dll",
+      "sha256": "cb4caad3587b3e5f6a1ef7b9a6d1d90a990fc48574616144c4db4aff1e5b4b7b",
+      "bytes": 46080
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.InputForUIModule.pdb",
+      "sha256": "582ec0ee5ceb93244f5d4dad3c365156d3bd8801ca541e1771db3f5bd81efb5b",
+      "bytes": 23984
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.InputLegacyModule.dll",
+      "sha256": "348bc96f72bbb019755811b2a71f07d9da8b6f6e7b0a8da39cc86c45ef3621f2",
+      "bytes": 32256
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.InputLegacyModule.pdb",
+      "sha256": "6d7fd9db1a4f4bde07df0834667fc1125c89a5588955ed53f7a7aea7e4d5122c",
+      "bytes": 14020
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.InputModule.dll",
+      "sha256": "83f1986c8954f49a92443674b8c0afd4160007f44e86da041c8ebd9c0c776ff2",
+      "bytes": 21504
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.InputModule.pdb",
+      "sha256": "145cee2ae7c4082afa19c89b84129b1b7de8101170dffc7943de6b780b221f61",
+      "bytes": 13124
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+      "sha256": "8e455b93e2f2914791eb43996fe3c3c9814a80e7e538dff59e1c7a17e0507cfc",
+      "bytes": 17920
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.JSONSerializeModule.pdb",
+      "sha256": "cd6445e2b7d0eb8fc263f1efc1be619d6816dd5277b0f9c58251a25639dd1f46",
+      "bytes": 10328
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.LocalizationModule.dll",
+      "sha256": "6793cc764f369eba23c896c152ba33536e3126eddce9ae5c8111fe3817e367e1",
+      "bytes": 17920
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.LocalizationModule.pdb",
+      "sha256": "78a6ac77147b77298ed50b95cc9140d02182a116412b63666191808a04bfacb6",
+      "bytes": 10264
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ManagedKernelModule.dll",
+      "sha256": "565b1de1bd2a3ef6b40d3a0bd94d870821e9afeddec7ff136a565fdf6ad2d52c",
+      "bytes": 3584
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ManagedKernelModule.pdb",
+      "sha256": "dffa346587e7caa6f4328a7a5a5c50fbb50437dd228792609c0148f7052dc2f9",
+      "bytes": 9856
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.MarshallingModule.dll",
+      "sha256": "641c0c1ed1ddddc78399cf59211e46770dfb4db56584439b5514424dbfac8b87",
+      "bytes": 89600
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.MarshallingModule.pdb",
+      "sha256": "86a593a7173dfcfde2bdd8b802174cd186cf52e16e6a3d710b5e92fb4e423e5a",
+      "bytes": 16804
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.MathematicsModule.dll",
+      "sha256": "4c9dc3920ade79ef1f086b1212fef9196b0181f5e3ee750f56462cfbfa257aad",
+      "bytes": 730112
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.MathematicsModule.pdb",
+      "sha256": "160560fd8378291f338093f6509e582a943c92591b8e9456fac3de8554381895",
+      "bytes": 324296
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.MultiplayerModule.dll",
+      "sha256": "ac362f51e104404367305229a882767c97c9566ba9cf1de436ace758cd81eb42",
+      "bytes": 7680
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.MultiplayerModule.pdb",
+      "sha256": "6695dbd8f53df7ed3b6f1cb92ac4033039b948f0e1b7c2a11950680a8c3a13e6",
+      "bytes": 11028
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+      "sha256": "f59346be571e82413e8e2158384a7c316d4a017c3b67a7e8a841802f867dda44",
+      "bytes": 158720
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ParticleSystemModule.pdb",
+      "sha256": "a8c480af41dfdfab6cb36e0e768c8199fde696ca41075428f96062fc71257cff",
+      "bytes": 35836
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+      "sha256": "a97ed21c2545e0584ce947646f49372bf81e9f3eb8cdfb4376dc11a6b1a616da",
+      "bytes": 16384
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PerformanceReportingModule.pdb",
+      "sha256": "851b687c70d1b0d7cee03a99589608db95934027f107779791b0ea4f326c6f6d",
+      "bytes": 10072
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.Physics2DModule.dll",
+      "sha256": "e357ac594bc97f4316fa6571fb0f602ef803f54c14125ad76fa9cb8a61d431b4",
+      "bytes": 211968
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.Physics2DModule.pdb",
+      "sha256": "a587ef18428b24464010b6f4f0a77699de657d813ef522e1520bb04aa8ae5b75",
+      "bytes": 43156
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll",
+      "sha256": "56748bedba430648bbe770dabaa49cecd9a53ba0d5e312cab735ee4afd28909b",
+      "bytes": 3584
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.pdb",
+      "sha256": "004019b288291bf41367dafd4dd72dfdb9de413c909564c07cfb06a4d9878937",
+      "bytes": 9852
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PhysicsCore2DModule.dll",
+      "sha256": "4fc8b40538e83ecba84f02ba7f5eafa0c966340df0e2a4a8f6230be277dbcb40",
+      "bytes": 471552
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PhysicsCore2DModule.pdb",
+      "sha256": "5b75f2581682e8d6c64c9bf0864951884eae358cdad7f1e07ca076f1aa4f797c",
+      "bytes": 114896
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PhysicsModule.dll",
+      "sha256": "2f9a395552b90636303e4229a9f7c0a485c7033dae76f64549625b1556adfbfe",
+      "bytes": 171008
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PhysicsModule.pdb",
+      "sha256": "4d743f46fc7c04fa55fad73801959090b896cbe11406f831c2d99b0ac6a0f9ce",
+      "bytes": 39720
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PropertiesModule.dll",
+      "sha256": "2fa045c0ab15559091d2be4d1d9a37b6a0a981bc7abb0ef1ce19c452adf820d1",
+      "bytes": 114176
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.PropertiesModule.pdb",
+      "sha256": "86f6ffbf829ea5ab53ad0e2e51eb0259bf915897244a9fa970c2b6e38ab6a697",
+      "bytes": 51656
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.RenderAs2DModule.dll",
+      "sha256": "89426e8442f1881e8be40792b21236e1dc94ab6ada5abce61d00479bccbb7ff0",
+      "bytes": 16896
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.RenderAs2DModule.pdb",
+      "sha256": "95decf3d9536c5f915f76c7ac7f0bea56f3c642739cf152b4f1eff7af84232c7",
+      "bytes": 9888
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+      "sha256": "2049fa7af4a3eb31e8ba111ce290567dc7e88f3725c95535156411f80251c7aa",
+      "bytes": 15360
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.pdb",
+      "sha256": "ca5fa48b96705dd98e1528c0d4b1215c0e35724f90f964d54772777f9e426670",
+      "bytes": 9892
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+      "sha256": "c69f35a1d338aad21ff3c8f833361343181d912607bdaccad00bc947396cc148",
+      "bytes": 17408
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ScreenCaptureModule.pdb",
+      "sha256": "07362bc3e651920dd7e7b2540190d06dfc2a4af7c3eb2e262d6d52d47db62320",
+      "bytes": 10368
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ScriptingModule.dll",
+      "sha256": "ca550e86219ca7d0847ce74016b15ee8500036c5beba77b5c4ae75a49d78dea1",
+      "bytes": 54784
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ScriptingModule.pdb",
+      "sha256": "f4d148871f4e1da8ba941b9a834f208d3602bf5d9441641c792e3f9370eafe04",
+      "bytes": 24344
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll",
+      "sha256": "1e25d50ad2642aee82378d98fad48d8dd4ef5046f2d1ff03ebe69ebfe6ce8a54",
+      "bytes": 15360
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.pdb",
+      "sha256": "590257a58e38c5e4b23a071c2ed54b36fa2ac703cd47799156a31852602a810d",
+      "bytes": 9960
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+      "sha256": "0a0803361d6f7a3e81325e5d17c812fe7c24ad45a1dcbb5ea4cde8285b3e451b",
+      "bytes": 19456
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.SpriteMaskModule.pdb",
+      "sha256": "670c72ecead5838c60893c017726378fa5f4949a264262b2980f4e076f2e1081",
+      "bytes": 10176
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+      "sha256": "9c55bb1de77d47e715ae4a7c38b461ee4bf843a0dcc5ca313d80b46e43608bd0",
+      "bytes": 23552
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.SpriteShapeModule.pdb",
+      "sha256": "cdf7b3066b8bd604b5df6acb6e263b537b8dcf7f008cc23834f78662d70352f7",
+      "bytes": 11232
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.StreamingModule.dll",
+      "sha256": "50e2e022334a3a52140820c3708df637457ddae1d301eb4fd0ab1ce7ca99c4bf",
+      "bytes": 16896
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.StreamingModule.pdb",
+      "sha256": "ec123e2be932586b73fe1dd3ab897cc6b8c7bffe5442a94962d6a344784dcbf2",
+      "bytes": 9916
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.SubstanceModule.dll",
+      "sha256": "7682676692a40ffa051edf8aa2533f197caac0dec17a8973a3d1b8eab1ceccd0",
+      "bytes": 20480
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.SubstanceModule.pdb",
+      "sha256": "36b6f8d69a6291e2f9267135af13ee33606a4154bb39d43367cedd7d5a4333dd",
+      "bytes": 11796
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.SubsystemsModule.dll",
+      "sha256": "02bb5eed1661ac3c1e0a1d81532a4d95ee25b1d3d2ed7e42d47d2426fe470d3d",
+      "bytes": 32256
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.SubsystemsModule.pdb",
+      "sha256": "8f943daa1c39de7cf28e715834d91ba74df9a9e0453a8eb1441ddbbd27d92364",
+      "bytes": 15840
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TLSModule.dll",
+      "sha256": "69e3013dd645c3524f6e6d81ceccd0bd2a840d39d6c10c8d318a61a86fa600a5",
+      "bytes": 23040
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TLSModule.pdb",
+      "sha256": "01072e07db8017b9f5eaa0f9e91a558255f62e53165a94bbe93dc1b271d55684",
+      "bytes": 10016
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TerrainModule.dll",
+      "sha256": "d9589797672dc7d09668b7be40d206068889eeb355fb2b4be339ca2c60d3ba2e",
+      "bytes": 121856
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TerrainModule.pdb",
+      "sha256": "6292c231af6aeb72108c15cc5f86e57515acfe4e3f238f2180d7dfd4499cf03f",
+      "bytes": 28872
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+      "sha256": "46781fee5fd8a6e736dd3ceac96b2d5d785f373121bb0d18161286ee3c4d8632",
+      "bytes": 16896
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TerrainPhysicsModule.pdb",
+      "sha256": "7f381a5d71d638be203bbfacb4243d0d097359113ef0234d551901351f144fee",
+      "bytes": 10288
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TetgenModule.dll",
+      "sha256": "07a4a5e3ba1c202011d34c2c55ae33b8d4fc2fcaefcfbb72e561e02d3eefc8c3",
+      "bytes": 15360
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TetgenModule.pdb",
+      "sha256": "208f6fc48a4e8af0556052bd895b8307fb0ac6d5004827534884ef5826241101",
+      "bytes": 9828
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+      "sha256": "da88ffff4e2a8faae7b58c4d56519a07b7ebb92acae21512ddab41725bd76a7f",
+      "bytes": 75776
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TextCoreFontEngineModule.pdb",
+      "sha256": "b3c63046e916ebc624afb20a8d11cd2b5f1b2baa1c8180d29ceeb9d107ff4992",
+      "bytes": 26208
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+      "sha256": "8b323a2a815706f3f7edfb51aac4165a57928e19f6e14db0e7565555c8388743",
+      "bytes": 303104
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TextCoreTextEngineModule.pdb",
+      "sha256": "6d9f12bf5b42f42e079e6ed1999cc2e44816a721e65ca3a1e075cfeefba989fd",
+      "bytes": 116260
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TextRenderingModule.dll",
+      "sha256": "c2723b7e1745cf18f0c434ddafff24c8966b19be9b08a24e033f223c2b1e50ff",
+      "bytes": 28672
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TextRenderingModule.pdb",
+      "sha256": "be3746914c54f5e201f18b79d93c4cf266f27526dd7bc984eee618ae6d044b6b",
+      "bytes": 14372
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TilemapModule.dll",
+      "sha256": "de28434f05de8dbb96c14f4221e7bf512552b8fca7618227788307c15a804025",
+      "bytes": 65024
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TilemapModule.pdb",
+      "sha256": "63792f107b0df214442c4b571aa7b77b0eb1f7508e377442ea9f6810fa971493",
+      "bytes": 22708
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TimelineFoundationModule.dll",
+      "sha256": "a48d08da468ac759b1528342d3d1dbb1f1bdd8cfd0e3e0db7b2675ed6a38ff01",
+      "bytes": 156672
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.TimelineFoundationModule.pdb",
+      "sha256": "2fd2750433874fb0af558e48487f969fa68e36132ec64e8cef015de0f23989ec",
+      "bytes": 81008
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.U2DRuntimeModule.dll",
+      "sha256": "92969ffee0d74849ff509c300b000305d3baee8b453ef63425e8f55536ea7bb6",
+      "bytes": 62976
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.U2DRuntimeModule.pdb",
+      "sha256": "2513104dc9b5bcb9f5a7379d4b2a3f11cdf23193eae3c2ae809dff2028ad0e62",
+      "bytes": 33804
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UIElementsModule.dll",
+      "sha256": "38dda3cd241b0d5b4ff7d8b02eefcdadfb0c1c7cf4dc4cb8cc7a73f4caa8d419",
+      "bytes": 2521600
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UIElementsModule.pdb",
+      "sha256": "4c70402e4e8c827d09be79e2f5edbd2497b550c5f4a2ab2758f46a0367f72468",
+      "bytes": 1004928
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UIModule.dll",
+      "sha256": "fe9eb7537690a68840afe6cc2a13652ef6d102228d1b74b026e1cb953b00758e",
+      "bytes": 46080
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UIModule.pdb",
+      "sha256": "b32c55a175229de813d6375aab930c04dcc71923acc97d881606172a4a407ca8",
+      "bytes": 15412
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UmbraModule.dll",
+      "sha256": "f9e747a791d90182d5e6e7943ea5483461b6cd74f4f20197d7e35fe8ffd179dd",
+      "bytes": 15360
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UmbraModule.pdb",
+      "sha256": "f332025322197b4f0d5582cd5fefa3f8a05e97e8e01a637e163440bf6c965cbf",
+      "bytes": 9828
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+      "sha256": "f7f4ca83a4977c1b811dc328f504bc7e6355aa955cc870d94b5689babffa734b",
+      "bytes": 25600
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.pdb",
+      "sha256": "1eb986e50b417bf0d9dae4309754ef93d1abfaa0495f0ee432948137ccc34212",
+      "bytes": 13640
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+      "sha256": "aae23244ffd322e8ea130c592b74c58e68e0e7956efd62022613d8abc2420fce",
+      "bytes": 51200
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityAnalyticsModule.pdb",
+      "sha256": "2d263485fd72b355fea2903cd5aaf490524bc1c69f3a56b1ae74976e5ac0f1b0",
+      "bytes": 18292
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityConnectModule.dll",
+      "sha256": "e66736021ac449cde0d6260a02a4507807d0b05cc88fc38efaf9aada404d8d00",
+      "bytes": 18432
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityConnectModule.pdb",
+      "sha256": "3ee32c24939300f09e569e8addf1ea60d19e0135a033419616147e10148fbfe5",
+      "bytes": 10404
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityConsentModule.dll",
+      "sha256": "a6100e74f90ce9c8339e79447a99080996fd99c7d3c30bcaa27a8e10a23f708a",
+      "bytes": 5632
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityConsentModule.pdb",
+      "sha256": "885b4ef9902b508c930c539e0f89998c90b3fff00eff79932977945a5cda177c",
+      "bytes": 10412
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityCurlModule.dll",
+      "sha256": "ce11a8bae382325d8d0aef2c1c918dc9b831605f402fe5b77b8de93caaeba2d1",
+      "bytes": 17408
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityCurlModule.pdb",
+      "sha256": "2d0c4cc4acc2cf47eb32b9aaa0cce0d6cc7180ecc7e57f06503ea1fdad27ae92",
+      "bytes": 10232
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "sha256": "e0b9589d1d5347572f64380c00e9d5d8589a056a6e328043feda5d4106e73cca",
+      "bytes": 19968
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.pdb",
+      "sha256": "8689d7cd7a83b3980f3f94b0ef7e3fb70becca78cedc4776ab9961dd3053f590",
+      "bytes": 11124
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+      "sha256": "605ee41f15fe13c4710093b92818fd5df83f1f2262e890e0033183deac757618",
+      "bytes": 19968
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestAudioModule.pdb",
+      "sha256": "b7f33b9f28d0ce8d1388f90f5b89f2e2a97af4cad1116a2ed7ef6edfe5016ec3",
+      "bytes": 11180
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+      "sha256": "b93769a9552c2a02a46d6afb516445761ac452d5c3a398f1e5daa19c7f2906ed",
+      "bytes": 69632
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestModule.pdb",
+      "sha256": "421b2c0e0e9a365918f128df0d1266297ab6b2ccee24060378777f385cda7274",
+      "bytes": 27428
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+      "sha256": "961b6388aa9031b815da7f78451496218d8146424f86ddd2b7f5929df5bec0b4",
+      "bytes": 18432
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestTextureModule.pdb",
+      "sha256": "e1b28ad4d7fbe58eb166eb6adff4da4fea4ec247790263df5a6814a312ed7beb",
+      "bytes": 11184
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+      "sha256": "3291ae161cb1986a8e71f47bb40b6a48788c2c9beabd803d2c5b7f3888cbe610",
+      "bytes": 24064
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.UnityWebRequestWWWModule.pdb",
+      "sha256": "831af000604207c266ea6c5c94bc2b77ce4ec28d76ac9fd4536306eb05fc9548",
+      "bytes": 12820
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VFXModule.dll",
+      "sha256": "c95ada4fa96d00b4b0f9ab3ecadada209a3482dc125fd2b9a45dccf71cf03366",
+      "bytes": 71680
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VFXModule.pdb",
+      "sha256": "30efc726ca791287041b2f9fd9109b85caaacf3cebb82ec077e2016d7f232531",
+      "bytes": 18396
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VectorGraphicsModule.dll",
+      "sha256": "7155c87382b216f476a3d7955c2797b4d5fdeaf8f40b1b2ba3497c0a0bec5df2",
+      "bytes": 218624
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VectorGraphicsModule.pdb",
+      "sha256": "14fb04864ae809fd0f7801a530c6d936c26eaee74f4177794fb9c112323d5eae",
+      "bytes": 103620
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VehiclesModule.dll",
+      "sha256": "ac266980f615e04cf9a8afe84cf5e50fd0d777a5baf65821a694746f6103c650",
+      "bytes": 22528
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VehiclesModule.pdb",
+      "sha256": "ddcc1bb49156df1a424a5690c963cc2c3a237cdda7aed42ad761ce00a7cb0922",
+      "bytes": 10904
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VideoModule.dll",
+      "sha256": "39c0ca630db3330a53aaa1cfd8693ebcf0a21f175998ad0c84d7ba4c45abaefb",
+      "bytes": 37888
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VideoModule.pdb",
+      "sha256": "41219c5306b13348627d534484a8fcd1ebfedf07e285ac96ee5ea116688b4c4e",
+      "bytes": 14132
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+      "sha256": "39f2c21fb4c19b9870b3871e4e5c3063c76457aec34cfb69c7d2e1557d1b550f",
+      "bytes": 33280
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.VirtualTexturingModule.pdb",
+      "sha256": "afed8c7db7a42bcb22231ad4439c3057fdb2c6ec218521c0659d4e7ac87b224a",
+      "bytes": 12996
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.WindModule.dll",
+      "sha256": "7e1de90fd46a3f6da25432fa4c2d6ba6c9e4c9946ee26653592a278525d76c50",
+      "bytes": 17920
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.WindModule.pdb",
+      "sha256": "d023d868bf95f2c76b2c0c6a9ca2379ceb6743fb79e61a0bed3afb7f16c9422f",
+      "bytes": 9972
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.XRModule.dll",
+      "sha256": "b19db3a87e598517785831f58283745f848b0129408a8408707ebf820fa0f6ac",
+      "bytes": 85504
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.XRModule.pdb",
+      "sha256": "9bff73ee5178a942e08b0181dfaedfd6e92407630a85fb645d651ff846bc0000",
+      "bytes": 23280
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.dll",
+      "sha256": "86295c2cc01868da6a247700bece0f53cea4aeaf7ee80774c7f834c12977585e",
+      "bytes": 213504
+    },
+    {
+      "path": "Siphon_Data/Managed/UnityEngine.pdb",
+      "sha256": "36fbd02a392482d0273e786f968d2fa0d1ce724df29f83a035090332084fcdbb",
+      "bytes": 12980
+    },
+    {
+      "path": "Siphon_Data/Managed/mscorlib.dll",
+      "sha256": "34b96d5f298aefa0a487d628a33ba885cdc8fe6dc24e812ec828b283d620a7bc",
+      "bytes": 4623360
+    },
+    {
+      "path": "Siphon_Data/Managed/netstandard.dll",
+      "sha256": "bf0b7eac9010b75413e4ec1a07a3453bc6a68eeb8e916fbed7c1f2777841f7c7",
+      "bytes": 90624
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "bytes": 1605
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "bytes": 60575
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/2.0/machine.config",
+      "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30",
+      "bytes": 29066
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/2.0/settings.map",
+      "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2",
+      "bytes": 2622
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/2.0/web.config",
+      "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92",
+      "bytes": 11635
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "bytes": 1605
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "bytes": 60575
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.0/machine.config",
+      "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed",
+      "bytes": 33598
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.0/settings.map",
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+      "bytes": 2622
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.0/web.config",
+      "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492",
+      "bytes": 18802
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "bytes": 1605
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "bytes": 60575
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.5/machine.config",
+      "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c",
+      "bytes": 34056
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.5/settings.map",
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+      "bytes": 2622
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/4.5/web.config",
+      "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824",
+      "bytes": 18811
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/browscap.ini",
+      "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e",
+      "bytes": 311984
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/config",
+      "sha256": "b12f4e32436f1b417451eb5f69433433ae1f732b0c9e80b039073e1b6daa24da",
+      "bytes": 3764
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/etc/mono/mconfig/config.xml",
+      "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d",
+      "bytes": 25817
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/x86_64/libMonoPosixHelper.so",
+      "sha256": "b62f77389283a3dc6943f4dee5eaba50fd9c28414d61943340b3418c29cece6b",
+      "bytes": 264160
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/x86_64/libmono-native.so",
+      "sha256": "a32af01f8354367e1ded025486c6d78feda6826c0418d094413c019c4f51275d",
+      "bytes": 2286344
+    },
+    {
+      "path": "Siphon_Data/MonoBleedingEdge/x86_64/libmonobdwgc-2.0.so",
+      "sha256": "ba21ad03b8c96e5d406d93f38dda9e7e12f0d8ea532a9514455f4c5e5705214e",
+      "bytes": 3860272
+    },
+    {
+      "path": "Siphon_Data/Resources/UnityPlayer.png",
+      "sha256": "7ea94a5d57a58d58c52618e592fd73d9f8487e6026b2531ae2e7b4ee440367b4",
+      "bytes": 58193
+    },
+    {
+      "path": "Siphon_Data/Resources/unity default resources",
+      "sha256": "696b9afaee02b5d45978634f1450ef18423c19177933b997fd8ee364d70cdd61",
+      "bytes": 5919584
+    },
+    {
+      "path": "Siphon_Data/Resources/unity_builtin_extra",
+      "sha256": "1cc3e810b22e8767ef7f47cd3351c0baf212c41b37e5b8e83a00dba57609f62c",
+      "bytes": 724700
+    },
+    {
+      "path": "Siphon_Data/RuntimeInitializeOnLoads.json",
+      "sha256": "38109a2aa71966a371da74d0c2671f3ebe975b4fa96db38d871c564a63e1f80e",
+      "bytes": 2514
+    },
+    {
+      "path": "Siphon_Data/ScriptingAssemblies.json",
+      "sha256": "641d70b8461c5bb3ab7b2fd10d5cf170b73e43e6da2d82e11d76094806d76b24",
+      "bytes": 4390
+    },
+    {
+      "path": "Siphon_Data/app.info",
+      "sha256": "480b46fce0a4832475697246db7a506a7d06b6928c181d81898804ab13dd296b",
+      "bytes": 13
+    },
+    {
+      "path": "Siphon_Data/boot.config",
+      "sha256": "ab13be621d4bba7f620197491ad4228a8addbf247f9a7132b070baf6ce7e9127",
+      "bytes": 640
+    },
+    {
+      "path": "Siphon_Data/globalgamemanagers",
+      "sha256": "864e9fa787833abca73a468e3496f2057b5619668e6795b9e44c5a72dd6470a0",
+      "bytes": 61156
+    },
+    {
+      "path": "Siphon_Data/globalgamemanagers.assets",
+      "sha256": "ce9a11b4c9c309c279ed170fcddfdef96dbcf318ea2fc88706742c9f13f179d9",
+      "bytes": 827264
+    },
+    {
+      "path": "Siphon_Data/globalgamemanagers.assets.resS",
+      "sha256": "735fe70099bbdba97d7d99b50e9bf09d20be9bf30838b369082f5687bed74973",
+      "bytes": 5438176
+    },
+    {
+      "path": "Siphon_Data/level0",
+      "sha256": "e61f71ebc533cb5fcf44ca057f77a470573024cb2c00f61d6398ad4c6751eef0",
+      "bytes": 15208
+    },
+    {
+      "path": "Siphon_Data/resources.assets",
+      "sha256": "788c4fdf71d48ea04030026964c8899539bdaf321e11307b55e21370334f3d7e",
+      "bytes": 32140
+    },
+    {
+      "path": "Siphon_Data/sharedassets0.assets",
+      "sha256": "0bfdfb00370e30c010338f3d2bf6ad16f41d7c08f98f2375ec78c0311c3b97fd",
+      "bytes": 394592
+    },
+    {
+      "path": "Siphon_Data/sharedassets0.assets.resS",
+      "sha256": "6e10926ad8f654d2f3d609c78757c5dddf87ee19af2bb89b4b66c919e20c22b9",
+      "bytes": 294414176
+    },
+    {
+      "path": "Siphon_Data/sharedassets0.resource",
+      "sha256": "35892124b1fcc36efd2d205a87bb2553d4ce196a91d98121fe7996875ef09546",
+      "bytes": 906240
+    },
+    {
+      "path": "Siphon_s.debug",
+      "sha256": "abf0ff523633744296dae61c2a17ec1cfff4a8febd4fdcbce1d4dc40d40b1ae0",
+      "bytes": 5912
+    },
+    {
+      "path": "UnityPlayer.so",
+      "sha256": "13c1047621a8fae538c24701376fa393e329f94e8152123b37d255f1d22ed002",
+      "bytes": 98556552
+    },
+    {
+      "path": "UnityPlayer_s.debug",
+      "sha256": "5e0be06ced257f14fd320fe292e408adfb1c2aa3ecad2f3b6765ea3d4b72ea0f",
+      "bytes": 26987448
+    },
+    {
+      "path": "libdecor-0.so.0",
+      "sha256": "c624974348a9c91034a17430fa684119d8bb71d828cd8921e54198a7c9c57eef",
+      "bytes": 45536
+    },
+    {
+      "path": "libdecor-cairo.so",
+      "sha256": "4a2c5bb1399eed40528e5d34049694d6409ec24e60b41f89264d423fa7058a3a",
+      "bytes": 69664
+    }
+  ],
+  "logs": [
+    {
+      "path": "artifacts/showcase/validation.log",
+      "sha256": "24a04aa77603874f569d36ba652e8af82d08f65a3bd53262a44bbdfbea3b5933"
+    },
+    {
+      "path": "artifacts/showcase/build.log",
+      "sha256": "5d7fe66e4fc3befaa069d09d80f56ee69a8e3f062213402d434c81dedbc66fd7"
+    },
+    {
+      "path": "artifacts/showcase/smoke.log",
+      "sha256": "9b1fc9c24275bf7ca85f0e9e75c8255c37281389bf7af9bdba5cc3635c57e6eb"
+    },
+    {
+      "path": "artifacts/showcase/portability.log",
+      "sha256": "1dfd6613553b204ec4d2ad74206cb3ec4239b5691e73a07fc2879b167288a142"
+    }
+  ],
+  "smoke": {
+    "player_exit": 0,
+    "seconds": 21.871788394171745,
+    "audio_streams_routed": [
+      113176
+    ],
+    "capture_peak": 0.121551513671875,
+    "capture_rms": 0.005338143590955807,
+    "renderer": "llvmpipe (LLVM 23.1.3, 256 bits)",
+    "audio_note": "Only this player FMOD stream moved to an isolated null sink; monitor capture had nonzero signal. Capture proves output signal, not a subjective listening verdict. Temporary sink unloaded; default devices untouched.",
+    "audio_capture_sha256": "9a275e123344273d23c4011c886da5684414b5312e2d463337e2fef6fe9e528d"
+  },
+  "screenshots": [
+    {
+      "path": "docs/briefings/images/2026-11-29-showcase/player-1.png",
+      "sha256": "1d5a8a168f88ac18a98e87bea257cc959711070b624a1a713d0203aa2f52fedb"
+    },
+    {
+      "path": "docs/briefings/images/2026-11-29-showcase/player-2.png",
+      "sha256": "d42c1969344e6a941bc2746ae2000ccd089464dad6614c8214f2398a95870798"
+    },
+    {
+      "path": "docs/briefings/images/2026-11-29-showcase/player-3.png",
+      "sha256": "e1ae37ebdd40659c54428c72878b5b5714c98b3584c457cbd1902a81d875d687"
+    },
+    {
+      "path": "docs/briefings/images/2026-11-29-showcase/player-4.png",
+      "sha256": "920b8cbaab97273996c0f9b32249fd1411e3f65bafd2aa58fbc4acf93599faf0"
+    },
+    {
+      "path": "docs/briefings/images/2026-11-29-showcase/player-5.png",
+      "sha256": "f1c4045a48feb821fa936a913f4d86a4989d2ca6882d703d5751b0dddba2b231"
+    },
+    {
+      "path": "docs/briefings/images/2026-11-29-showcase/player-6.png",
+      "sha256": "fe1c47979f936eda33ffe8febfa1c7a9131cbeb7ff7ae2d1189d0485331685fe"
+    },
+    {
+      "path": "docs/briefings/images/2026-11-29-showcase/player-7.png",
+      "sha256": "c0426d8577c3ffce44d008f1e73794763eb03a256bf6ce0b0c53f63733c4eb8e"
+    },
+    {
+      "path": "docs/briefings/images/2026-11-29-showcase/player-overview.png",
+      "sha256": "6930ee8f07dd9ddfc6e672b80a2fbd11f553c9e11eab512ebcbc6342edbc85c4"
+    }
+  ],
+  "baseline_fixture": "docs/assets/showcase-baseline-2026-11-29.sha256",
+  "preflight": {
+    "exit": 0,
+    "checks": [
+      "actual project identity accepted",
+      "wrong product GUID rejected",
+      "wrong baseline sentinel GUID rejected",
+      "committed 194-file baseline bytes unchanged",
+      "blank lines accepted",
+      "empty/malformed/path traversal/missing fixtures rejected before regeneration"
+    ],
+    "temporary_harness": "artifacts/showcase/portability-harness.cs.txt",
+    "temporary_harness_sha256": "3928c4e4570c6da3a2beb83c565eb03d24d01b882f4c4cfafa9d8833cb787b02",
+    "note": "Harness temporarily compiled into Validation.cs, removed before final validator/build. No scene mutation by harness."
+  },
+  "commands": {
+    "startup": "python3 tools/unity_auth.py",
+    "preflight": "/home/jbud/Unity/Hub/Editor/6000.6.0f1/Editor/Unity -batchmode -nographics -projectPath /home/jbud/jdrive/jstuff/work/personal/siphon -executeMethod Siphon.Editor.SubscriptionShowcaseValidation.VerifyPortability -logFile /tmp/siphon-showcase-portability.log",
+    "validator": "/home/jbud/Unity/Hub/Editor/6000.6.0f1/Editor/Unity -batchmode -nographics -projectPath /home/jbud/jdrive/jstuff/work/personal/siphon -executeMethod Siphon.Editor.SubscriptionShowcaseValidation.Run -logFile /tmp/siphon-showcase-validation.log",
+    "build": "/home/jbud/Unity/Hub/Editor/6000.6.0f1/Editor/Unity -batchmode -nographics -projectPath /home/jbud/jdrive/jstuff/work/personal/siphon -executeMethod Siphon.Editor.SubscriptionShowcaseBuilder.BuildLinux -quit -logFile /tmp/siphon-showcase-build.log",
+    "smoke": "python3 artifacts/showcase/capture_player.py",
+    "audio_sink_create": "pactl load-module module-null-sink sink_name=siphon_showcase sink_properties=device.description=SiphonShowcase",
+    "audio_sink_remove": "pactl unload-module 536870916"
+  },
+  "capture_wrapper": {
+    "path": "artifacts/showcase/capture_player.py",
+    "sha256": "4000f5cded24f3a4bb1d507b37b2de5e442e2fcfccb32a87477129538d9c4b2a"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "model": "elevenlabs-sound-effects-v3",
+  "params": {
+    "prompt": "Steady compact science fiction suit thruster, smooth pressurized air hiss and controlled low turbine hum, constant power, seamless loop, no startup or shutdown, no voices music or environment.",
+    "duration": 4,
+    "output_format": "wav_mono",
+    "loop": true
+  },
+  "out": "artifacts/unity-ai/2026-11-29/jet-loop.wav",
+  "org": "1375988431442"
+}

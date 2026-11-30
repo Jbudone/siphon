@@ -1,2 +1,6 @@
 Assets/Siphon/Art/PulseRifle/*.fbx filter=lfs diff=lfs merge=lfs -text
 Assets/Siphon/Art/PulseRifle/*.png filter=lfs diff=lfs merge=lfs -text
+Assets/Siphon/Art/SubscriptionShowcase/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/Siphon/Art/SubscriptionShowcase/**/*.png filter=lfs diff=lfs merge=lfs -text
+Assets/Siphon/Art/SubscriptionShowcase/**/*.wav filter=lfs diff=lfs merge=lfs -text
+docs/assets/motion-trials/*.glb filter=lfs diff=lfs merge=lfs -text

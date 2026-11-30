@@ -1,0 +1,14 @@
+{
+  "mode": "preview",
+  "prompt": "Original industrial sci-fi equipment for Siphon, a fast aerial team shooter. Single full-body agile aerial infantry scout in symmetric neutral A pose, feet apart, fingers separated, arms away from torso and empty hands. Enclosed wedge visor helmet, slim segmented chest armor, compact integrated twin-thruster flight pack, practical reinforced boots, flexible undersuit at joints. Human proportions, no cape or weapon. Large clean forms, restrained panel seams. Single isolated complete model. No text, logos, background, floating pieces or recognizable franchise features. Geometry only; neutral untextured model.",
+  "ai_model": "meshy-7.1",
+  "model_type": "standard",
+  "geometry_resolution": "standard",
+  "should_remesh": true,
+  "topology": "triangle",
+  "target_polycount": 12000,
+  "target_formats": [
+    "glb",
+    "fbx"
+  ]
+}

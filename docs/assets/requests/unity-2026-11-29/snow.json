@@ -1,0 +1,12 @@
+{
+  "model": "patina-material",
+  "params": {
+    "prompt": "Seamless wind packed alpine snow ground with shallow icy grains and subtle blue gray mineral dust, broad low contrast forms, no footprints, no objects, flat neutral albedo lighting, one meter surface patch.",
+    "width": 1024,
+    "height": 1024,
+    "enable_prompt_expansion": false
+  },
+  "out": "artifacts/unity-ai/2026-11-29/snow.png",
+  "org": "1375988431442",
+  "purpose": "Siphon material candidate; no baseline terrain replacement"
+}

@@ -1,13 +1,13 @@
 # Generated asset pipeline
 
-Updated: 2026-11-15. Existing Meshy API and Unity AI credits are authorized for Siphon. Use them deliberately for the roadmap rather than letting them expire. Do not purchase credits or enable overages automatically.
+Updated: 2026-11-29. Existing Meshy API and Unity AI credits are authorized for Siphon. Use them deliberately for the roadmap rather than letting them expire. Do not purchase credits or enable overages automatically.
 
 ## Access status
 
 | Provider | Observed access | Next step |
 | --- | --- | --- |
-| Meshy | Working: .envrc loads vault entry meshy-key. Balance 1870 after one rifle preview (20 credits) and refinement (10). Outputs downloaded; see [rifle record](PULSE-RIFLE.md). | Use direnv exec . for commands; submit/resume the rifle preview. |
-| Unity AI | CLI 1.0.0 and AI Generators 0.1.0-beta.1 installed. Login, renewable auth broker, subscription/terms and service verified; 884/1000 credits available. | Use the verified default org josh-none (1375988431442). CLI generation is independent of the Editor connection; do not mutate Yendor. |
+| Meshy | Working through `direnv exec .`; 2026-11-29 pool 2250→2030, 220 credits spent, 760 monthly + 1270 permanent remain. [New candidates and exact jobs](MESHY-2026-11-29.md). | No generation in flight; inspect/import the four refined candidates. Prior rifle is complete; never resubmit its jobs. |
+| Unity AI | CLI 1.0.0 / AI Generators0.1.0-beta.1. 2026-11-29 1000→774/1000, 226 credits used (22.6%); [current trial and billing discrepancy](UNITY-AI-2026-11-29.md). | Org/payer josh-none (`1375988431442`). Override inherited broker suppression with `env -u UNITY_NO_AUTH_BROKER`; CLI generation is independent of Editor. No paid jobs in flight; rig/motions archived in Git LFS, static showcase separately verified. |
 
 The Unity automation bridge and Unity's paid AI generators are different capabilities. CLI generators are now available through `unity ai`; they do not require linking Siphon in the Editor. A six-hour access monitor alerts on login failures; see [workflow](../WORKFLOW.md). A working bridge does not establish subscription access. Unity documents project linking, account setup, and its [AI menu](https://docs.unity.com/en-us/engine/6000.5/manual/unity-ai/ai-menu-access); verify packages and support against installed Unity 6000.6.0f1 before installation.
 

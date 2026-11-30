@@ -1,0 +1,14 @@
+{
+  "mode": "preview",
+  "prompt": "Original industrial sci-fi equipment for Siphon, a fast aerial team shooter. Single freestanding outpost power generator, 3 metres wide, low rectangular armored chassis on four integrated feet, two recessed vertical turbine housings, central energy core protected behind thick ribs, accessible service panels. All parts connected, flat base, readable at long distance. Large clean forms, restrained panel seams. Single isolated complete model. No text, logos, background, floating pieces or recognizable franchise features. Geometry only; neutral untextured model.",
+  "ai_model": "meshy-7.1",
+  "model_type": "standard",
+  "geometry_resolution": "standard",
+  "should_remesh": true,
+  "topology": "triangle",
+  "target_polycount": 8000,
+  "target_formats": [
+    "glb",
+    "fbx"
+  ]
+}

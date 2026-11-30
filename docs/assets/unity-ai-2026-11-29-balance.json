@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "event": "points",
+      "org": "1375988431442",
+      "orgName": "josh-none",
+      "pointsAvailable": 774,
+      "pointsAllocated": 1000,
+      "error": null,
+      "message": null,
+      "billingOrg": "1375988431442",
+      "billingOrgName": "josh-none",
+      "billingOrgOverride": false
+    }
+  ]
+}

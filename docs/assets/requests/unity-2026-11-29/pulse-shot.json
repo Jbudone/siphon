@@ -1,0 +1,10 @@
+{
+  "model": "elevenlabs-sound-effects-v3",
+  "params": {
+    "prompt": "A single dry compact sci-fi pulse rifle shot: sharp electrical crack, tight low mechanical punch, brief ion tail. No voice, music, ambience, reverb or repeated shots. Original industrial game weapon.",
+    "duration": 1,
+    "output_format": "wav_mono"
+  },
+  "org": "1375988431442",
+  "purpose": "Subscription evaluation; opt-in showcase and staged animation trials"
+}
