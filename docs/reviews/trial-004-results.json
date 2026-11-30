@@ -1,0 +1,1883 @@
+{
+  "pr": 4,
+  "pr_url": "https://github.com/Jbudone/siphon/pull/4",
+  "head": "11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+  "base": "10b73c19b9db3a6bc1da589a5bbb64ea1cb443c7",
+  "merge_commit": "7186d56284abde07bf8f942bb76d44c495f926a5",
+  "ocr_run": 46326661713,
+  "pr_agent_run": 46326661717,
+  "pr_agent_context_estimate_tokens": 10788,
+  "pr_agent_pruned_diff": false,
+  "pr_agent_billed_tokens": null,
+  "attributable_cost": null,
+  "pr_agent_runtime_image": "pragent/pr-agent:github_action@sha256:548e894a88071180832b2f4233f734d0acd0db1a879e2fcbaa70bac8b8372ebe",
+  "ocr_report": {
+    "status": "complete",
+    "llm": {
+      "model": "anthropic/claude-sonnet-5.5"
+    },
+    "message": "Review complete: 0 finding(s) across 4 selected item(s).",
+    "summary": {
+      "files_reviewed": 4,
+      "comments": 0,
+      "total_tokens": 147809,
+      "input_tokens": 139881,
+      "output_tokens": 7928,
+      "elapsed": "1m8s"
+    },
+    "tool_calls": {
+      "total": 12,
+      "by_tool": {
+        "code_search": 5,
+        "file_find": 7
+      },
+      "failure": 0,
+      "failure_by_tool": {},
+      "failure_details": []
+    },
+    "comments": [],
+    "groups": [
+      {
+        "label": "Subscription showcase feature (runtime + editor builder/validation)",
+        "files": [
+          "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs",
+          "Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs",
+          "Assets/Siphon/Runtime/SubscriptionShowcase.cs"
+        ]
+      },
+      {
+        "label": "Git attributes config",
+        "files": [
+          ".gitattributes"
+        ]
+      }
+    ],
+    "session_id": "0b2e6914-c039-49d0-94a0-cd15ed6b9e43",
+    "manifest": {
+      "schema_version": "ocr.run-manifest/v1",
+      "run_id": "0b2e6914-c039-49d0-94a0-cd15ed6b9e43",
+      "operation": "review",
+      "terminal_state": "complete",
+      "repository": {
+        "identity_sha256": "a9a530de83953dabe2d44d7e4ac3727238acc7b8de1f671cd01a538c49ee7cb3"
+      },
+      "input": {
+        "mode": "range",
+        "requested_from": "10b73c19b9db3a6bc1da589a5bbb64ea1cb443c7",
+        "requested_head": "11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+        "resolved_base": "10b73c19b9db3a6bc1da589a5bbb64ea1cb443c7",
+        "resolved_head": "11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+        "exact_range": "10b73c19b9db3a6bc1da589a5bbb64ea1cb443c7..11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+        "source_artifact_sha256": "d7b2b1493176a2b4d885d25cea344d2e8fc336518ffa21f6fb2fbdba45c2030e"
+      },
+      "execution": {
+        "ocr_version": "v1.13.10",
+        "model": "anthropic/claude-sonnet-5.5",
+        "configured_concurrency": 1,
+        "max_tool_request_times": 100,
+        "rule_config_sha256": "1bcc9e2620bd11e7eda6047340b2ae573bc7931547e49a9739b63691c4fc470a",
+        "runtime_config_sha256": "7e4bd6df4c3cdb5771d582d43f5f3ef9410bf03794af0530ee9ff67af2c4591e"
+      },
+      "coverage": {
+        "selected": [
+          {
+            "item_id": "0291b8509f4639a4b7536ab80c4af574269252f11703fbf63692b3e2b32e098c",
+            "path": "Assets/Siphon/Runtime/SubscriptionShowcase.cs",
+            "fingerprint": "9a30cac4d80df4b881fe124fe94f6b6fa804d9a99ffe9fec0def4f66f3076f0a"
+          },
+          {
+            "item_id": "0315baac532460670b63fbae39318001db4d1ed76f256f207f5c0f3b6e427bdf",
+            "path": "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs",
+            "fingerprint": "368fd16010d9819352b7ec59eb6fd33eb4bf8b0c5d754f66e11f4cbca0a7d59e"
+          },
+          {
+            "item_id": "2d7b946d13940927329aaef5726b9cf61e762946b42cdd9a5573326039469b02",
+            "path": ".gitattributes",
+            "fingerprint": "ff0a3f7a5da9cb4e11517ec742e9791095375a1326ec80166da9691154e9efff"
+          },
+          {
+            "item_id": "768258833925d77c7b15ea108a2f2abcf07eafd7fb293a3ee6bc90afb46bbd93",
+            "path": "Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs",
+            "fingerprint": "57fd2f0763dba2e14e43b445a1ef21c59fd0b3b9ec45a31ba24294e9bc9da79a"
+          }
+        ],
+        "completed": [
+          {
+            "item_id": "0291b8509f4639a4b7536ab80c4af574269252f11703fbf63692b3e2b32e098c",
+            "path": "Assets/Siphon/Runtime/SubscriptionShowcase.cs",
+            "fingerprint": "9a30cac4d80df4b881fe124fe94f6b6fa804d9a99ffe9fec0def4f66f3076f0a"
+          },
+          {
+            "item_id": "0315baac532460670b63fbae39318001db4d1ed76f256f207f5c0f3b6e427bdf",
+            "path": "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs",
+            "fingerprint": "368fd16010d9819352b7ec59eb6fd33eb4bf8b0c5d754f66e11f4cbca0a7d59e"
+          },
+          {
+            "item_id": "2d7b946d13940927329aaef5726b9cf61e762946b42cdd9a5573326039469b02",
+            "path": ".gitattributes",
+            "fingerprint": "ff0a3f7a5da9cb4e11517ec742e9791095375a1326ec80166da9691154e9efff"
+          },
+          {
+            "item_id": "768258833925d77c7b15ea108a2f2abcf07eafd7fb293a3ee6bc90afb46bbd93",
+            "path": "Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs",
+            "fingerprint": "57fd2f0763dba2e14e43b445a1ef21c59fd0b3b9ec45a31ba24294e9bc9da79a"
+          }
+        ],
+        "reused": [],
+        "failed": [],
+        "waived": [],
+        "excluded": [
+          {
+            "item_id": "01625422df5ea3796cb27585adddf98caee473e3a96fd430e6d21c0cb59ca725",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/normal.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "0193de946f4155bf8add7a5f9c14e6a18ef193236505d963ca6fcc87f60ac385",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "02462f471d6b5cd4b6768077565d785e7619b3c870c8a469fe3c587c80709869",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/Surface.mat.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "026bf20ab96b94aa93566762b54e0dde7737384a5686f8b6d779674018aecc80",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/roughness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "02e9a284f027f99f57721ce41502006f37fe909d5e6d1b3a9056f62106ea75d0",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/Surface.mat.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "03cd541bdafe94bb294c6335a4df0ce21aaeead3920bb60184c6f67e0624c988",
+            "path": "docs/reviews/trial-004-initial-results.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "04b86b90b9ec0c1a02d32f5cb24b6c331d1966e10baf7badaa8ab3ce8c4a55db",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "04d7702b60ecc8d0df259358ffb91d89fe20846d7450704b316ddf529e0a8145",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/model.fbx",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "05285f11a0b02605ab9c6fd445419a731271d62b07c7e82d964fcd05adb9c51e",
+            "path": "docs/assets/motion-trials/heavy-rig.glb",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "05458a51ef41fc9d1ba4f57610fb653fe233846f5f87d1ef73cc2df41d8e36fb",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/metallic_smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "05a8f34e28a12b2b7bd9c67c539f297d8cf3456f4072f4a8673885fb534d79a0",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/metallic.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "0605f8f26b7eee7fb4f3d494b316704f0e9ed2c37da8084639e721a696e2837d",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Plinth.mat.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "07f2c61bdf2492d4d1947edb33e55b976580cf864c2f9b48ba3b624de0a9b4af",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "084c10ad2e2c6171fba8f748f8ba58ceae5813b66269cec801f481f3b72ea29b",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/height.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "096dbf4e5af16a77e739281546ba207c9e991502597f3cd41418611053718f6e",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Floor.mat.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "0a51bbdee95c8b201e83214f3399010288fd60fd6cd04ccdf23cdd4f13526d22",
+            "path": "docs/assets/requests/unity-2026-11-29/pulse-shot.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "0bcec23743ebea85a6538f17b4b7cf9a1e5884d9662cc195b789ab5e99b0f42b",
+            "path": "docs/briefings/images/2026-11-29-showcase/player-6.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "0d177a8f87a13c5562eec31d6982c347362046fa0976488ed1c047ccbce51c6d",
+            "path": "docs/assets/showcase-2026-11-29-build.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "0debbc1834bec962ba689f239d88c1a006439b9f8e8ea9234f410b4fcd6ed7ea",
+            "path": "docs/assets/motion-trials/heavy-run.glb",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "0e205b507b16e30014f9ccac8cca0f248265eb105f2ce6d0d3b1d051066262e0",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/pulse-impact.wav.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "0fb2f427744fa7a3c7c6ca3781e23bd8402562498731ac44febffb321ac884b2",
+            "path": "docs/assets/requests/outpost-supply-2026-11-29-refine.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "10fdfe0695ba845bd42729e5085a5a327ecb3b772a0525d92f9535dd84a86cd9",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/disc-impact.wav",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "110e8c529be6182600b190a656c9d92dc2f03071edb0c2da53aff00dcbbbffc5",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/grapple-launch.wav.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "11211be370223e7b7f01ea3914594e7f74df1421f75b67f81c80eb8f93616615",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/basecolor.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "127113adab3da5ebeb36b4f87c9f9fce53265b88c69160e42c07fb52bc601f17",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/Scout.prefab.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "1284761ab8879a055fe2e154e92d2e584fba4d5a9dddd5fcda8909913a60495c",
+            "path": "docs/assets/requests/unity-2026-11-29/heavy-run.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "12bb0e1ca77e5471a07451284e9c5bcb780d5afd959a772c7c25b53baa5a4386",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/Surface.mat.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "14e4fa908f8e626dcf04cf19bb046f9413888a3a361da564ad3561f0e35a72b2",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/height.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "16e035354f4bc60b2bd9dca674acff5fe7ad3fe13aa3364889e9d529ba2c5b66",
+            "path": "ROADMAP.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "16fcc9ac50eb7d79c5a47031ca2209e35553892fc60de21b6debcb6964ee08e5",
+            "path": "docs/briefings/images/2026-11-29-showcase/player-2.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "178bfd040d0975516706ddd190c1bc9e17229c9f7c3c768f3ae0574329eaa931",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/metallic_smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "17d3392707a01dfc592ba88983314e677baf98077d7b8f9fc43fc82706a7ffd4",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/Surface.mat",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "1a3b177eb3419f8129d61febc07559299dfd1f9214f89eb55627d7038010e712",
+            "path": "docs/assets/showcase-baseline-2026-11-29.sha256",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "1ab095e69e2657417d35aff32ccd8d9981b6b7cdce0f5994d91ca2ab1726823d",
+            "path": "Assets/Siphon/Scenes/SubscriptionShowcase.unity",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "1ba25b59287423f3a06a70a1a50e7213f56fad4eb51048a1ad9505ebd5f47053",
+            "path": "docs/assets/requests/unity-2026-11-29/heavy-jet.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "1dad5a154accfbf907418ce85870e2b4293cdab391dfd2ce9c3400d79809467d",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/basecolor.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "1e09278cee759e8bd8b9946b12d053efd82d927d2ff225198edab7f521238f8b",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/metallic_smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "22f0a2151d0aa5b1a19882f9897ff1d348dc1ec74528b2d09892c30ed975d43c",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Floor.mat",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "2474e854ae2e624127091220f1e7252b6405b1eaca6527e3e286805aa9b34bc8",
+            "path": "docs/assets/requests/unity-2026-11-29/disc-impact.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "24d8e99e525a867c11c6a423123708a1b9bf6e24353799158358a7d6e321447c",
+            "path": "docs/briefings/2026-11-29-subscriptions.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "28c209c7f3c4e703222059428d28a8fb10dcef53ab97fb35e7c1c15208559a6e",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/grapple-launch.wav",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "2efd425cd8bede0ad2240f1c97a5d4a10af8726cd02ef02ec7396a446a1185f3",
+            "path": "docs/assets/motion-trials/heavy-jet-poses.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "3002724f4b24cf0d8e646efc5a0734fb5f0f4d959dda1001170c53083069e716",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/metallic_smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "30d7593ca5967c35fba38128a43e36a871ac00f55949dbf4e87950858be3b512",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/roughness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "322d7bbb9322a9b3d0f95a708b0af0e49ae65a3b83be1b5a32e7808be48e7093",
+            "path": "docs/briefings/images/2026-11-29-showcase/player-overview.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "32316889654082fc29433e8f13d2f8c74109537a71115e1a020335036f70eed6",
+            "path": "docs/briefings/LATEST.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "34fab8c0574c6b209586103d2db4fb699c1c84ae279d2bc057029c0a58ab25d4",
+            "path": "docs/assets/requests/unity-2026-11-29/industrial-deck.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "35561c4eb44d4639cbe8470740a1a52761253e4c3490ff15a11768f83aef2cf4",
+            "path": "docs/assets/requests/soldier-scout-2026-11-29-preview.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "35c641fd27e41737cfa5ebf2cf83aa64324646689cb24e5c2c43c16953cc5b34",
+            "path": "docs/assets/requests/outpost-relay-2026-11-29-preview.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "36bab66337492bfc77308a5538bfc8b8eaf7daabd1901bd9ce907e0546770236",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/model.fbx.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "373b82674f1098082aed52b7f0f3a481cdb01428f2203eac4eaaa2054eafa812",
+            "path": "docs/reviews/local-2026-11-29-portability.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "37c3a20c3521161f7d55b42eea3144cdeec36a7b0e4f4a5287ea234f3baff674",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/model.fbx.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "38233ef29e0d2e9ce2928fbe50bc852e96623bc0cee9fc7a968aac242fa8c0da",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/Surface.mat",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "3a20e0d77e09b5283dfdd7afe05ce378c9b6a9dfa2f7c336f64660dadafc1364",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/jet-loop.wav",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "3d10facaca753789e493a1f8bdb5a6e108866ce1145b48cd159e9f9e3517cffd",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/normal.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "3dfe2716e49b1d628c0eaf67f7bda1b06650c0bd092d270883f88f223e2f45cf",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "40ac1bfde130e4b37f5e85b2a4726ba1303dfacbbbdcb80f8a1ab6850479694e",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/metallic.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "414611095210a079dfb28dfe0f7f0837963354309e959de1cfaac01f0c44674d",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/roughness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "4194aa4f38fe5a0f8a04e12bd0a08ebb63dacd3adf1018365298b8842661a941",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/base_color.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "419ccdc9f091cd1dc75c83b4cf5cb0ca06d4b4c47b6f44841bef5a6b183d91f6",
+            "path": "docs/assets/requests/outpost-supply-2026-11-29-preview.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "41ac144138773238e9f192e549548e1c36a4c0f1a53693345e750500d7b3c890",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "4348da53b17e446e25f7104b35693a4b12e822567f9c6789d63fe1aa833062d1",
+            "path": "docs/assets/requests/unity-2026-11-29/heavy-idle.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "450c99e1f14902b72febe8add2e302c1b73274dd027a29da4a63539f81d1f919",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/pulse-shot.wav",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "452eddc03cc63f01615802132bc3483d3bd8228e95701244f596e98f6a1f6da0",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/Surface.mat.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "45a09672af63f61ec3813b09785f267bdf5b8eff1678f73640665e93813b0e82",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/normal.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "46b88d679721884721562fdb5fa1bbd625b163e929356156797d77dacfb61f67",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/model.fbx",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "46d7a920b9f08f7aa202dc9d8c320a749a12c3198d213fcdc00d89f03a8ef090",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "47f6144976e11b84e4180d7a46b2a48f5f540612a04192f1ef15355a0ee1c4b7",
+            "path": "docs/assets/requests/disc-launcher-slot-2026-11-29-preview.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "4866f8d946384bdd53dabd3975f49764611cf0327ef19aa5a84041d684164d65",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/disc-launch.wav.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "49b1df33cac717001554f2e65ca069594113817e82f788ddd914f2440a235d37",
+            "path": "docs/assets/requests/disc-launcher-fork-2026-11-29-preview.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "4a7cf53a592f422f9cb038419fd127857fa74fb2e9262eb8ea215ae544f922af",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/base_color.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "4d37360aa5541180d313728c2b13a29ea0ed408e814d4e01af08616a286ba473",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/metallic_smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "50f63adacd91d9e124a9f5f1777504ab8f26173e3c2c31ec631d562856e18016",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/Heavy.prefab",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "50f7192ce4fb735ed811082450459b2360bf6d213c5b85cd9fdf05c508d41979",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "534ab4b1ffd339810e27e1ec4b0b152e95b8f6ad25bf7e7bdc7d9c8bfbb6071c",
+            "path": "docs/agent/CURRENT-TASK.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "53613b61bf58fb43ada6582f65a75e2d260f24b20ba6aedae1fd7450c20628ce",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/model.fbx.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "5398327da123c1b7cc759c4f0b15fae26ff6ab91179e84cfb107d084cf1e89be",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "53eb91192c9f39e969c921b0bf7195e3a27d0d91f5279d2d816cf963c14467d1",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "54823c8c0d9385b319777b867153f0ac763a7d5c2dd2f8d62af48345ae7774c4",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/model.fbx.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "5513e08b2a7a2bd1474a6452d9bc1b53c9b16406f75a10e4eaf4d17e219a038c",
+            "path": "README.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "5ac91e3c99d76d14990b94dd8087caa16055870d403bf9292ee2f357cfac1038",
+            "path": "docs/briefings/images/2026-11-29-showcase/player-7.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "5b192ce84abd4f23df4df6ff7469661d6de4683fc7ada3230047abd6b0539ed7",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/metallic.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "5b9c29c4c2971521321d845ad16904752a66df400c1bd4427d4337a18afec43e",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/metallic_smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "5b9cdea42e6bf782600e169c0e418116b319e9d8f0ceb86b823dc7712ff6f19b",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/roughness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "5bd6b71b42e03afa4510dea7cc75c479ce1a852d2db9cb6afb52f3cfcd845189",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/Surface.mat",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "5cc637a39a4ad092d9815984e63b88e76b5cc45d3c4659efabd23a63a2a97b43",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "5e88b9c7dd81a7643c03033e299395b594834a0a9baa3c4ab08797ea365d2a83",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/normal.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "600b21efdcf48452a9886f9f122a8c65e42a8d2af02a984c9c75c04ca0dd4b67",
+            "path": "docs/assets/requests/unity-2026-11-29/basalt.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "604a9d135a16373059e9c08e68f5a0125d7c40b89e07f65c3391b6308c4d4c61",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/Supply.prefab",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "6063516f97adabbaa356095244646291dde647841972617d20eb622d647a04a6",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/Generator.prefab",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "6159d331424c6e4fe15386ca9054117d88025fe54d55ebcfd351c7ce9007bbeb",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/metallic.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "6286249ae523f696d6068e0866a7f935d13fcc48f3abb264d1dde2c7c80abc57",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/metallic.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "650fe76d29d25431166bc7e4a609e6bec26d24bb5afac6d4c1ed93cbc76799a6",
+            "path": "docs/assets/requests/unity-2026-11-29/grapple-launch.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "6518e4145ea8cdb2d32ac9f4a730933762dcec0beec20461406f5fd01246f092",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "65e93362ed61f35f7462e568ec390b4da6ccd79f8b25c455168b440ec25312b5",
+            "path": "UPDATES.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "675ebf3185ffa002ccaeec648f77284990a666a01a790a94e0e94535bdd15424",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/metallic.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "6764af5bde0af5a94d7396a129cc11bf274049d6d01fc2b05731f19e2e6d3aef",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/base_color.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "6765abd1d8880c0f1d447afac540f986bc0a3c4834fcf07b2070290e170b400b",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/model.fbx",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "685b2bc5d04cf51d440e017a25b10057046cff2dd181014c4842e894da6e3f79",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/disc-launch.wav",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "695c5b319a54bdb274e6165d55e18d55dcfddcc2554ace6157aa4dc4e531a5f5",
+            "path": "docs/assets/motion-trials/heavy-idle-poses.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "6ba035dff2ba72fb3341716d14d710093c846a28832222cb0aa5a6a4e30da9b0",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/normal.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "6f93c44d52412bf85da6fa321c6daefbe08b74dddc0b66c6b814e5fe80a97e52",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/base_color.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "71df90a3d15d5a3c09c1c1e4a916fa78592116cf7bbb90876520a00c95d36fa2",
+            "path": "docs/assets/motion-trials/heavy-jet.glb",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "75b3697531544e6d1e19788ee177565eda377c785a8d0382e0194b9ffe0ef0f1",
+            "path": "docs/briefings/images/2026-11-29-showcase/player-1.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "76434244abb50f4a338b6db373c94257e498d8e518da4f5e8a348f73118d0b01",
+            "path": "docs/agent/STATE.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "768ca8c3d3785ebf73763561a650f0675ad1e277fa4bcbba26aef858f1863957",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/metallic_smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "7854e5e63d630dcd18fa08cf7302ed5d8c3d6223ed65236cb7f43b9543cb6c01",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/Surface.mat.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "78865be653338b42147103795743a996a18b2c2f29e621837725c0e5a6e8533a",
+            "path": "docs/assets/requests/unity-2026-11-29/heavy-rig.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "7afd6c0af27b8e2d2de95192c684619cd518e6361f303b56f31daaefaf806701",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "7b5a52419fa1a42243273f7c348ab8eb70ed3cccc4226eb257d0628b5c4ca72a",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/base_color.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "7d0f1e967cfc26fcb85fc3bf65a442fe4682b925ed8f692c8a2d992838dc5eae",
+            "path": "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "7efd7790f1b3f9c088fd946488ecb420489356e977bce9bf72ad0ec7bde52770",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/basecolor.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "7fdece60f0e3c9de3413208cd041d72368e3ab6bdcdf4d694b5dadfa9fb29182",
+            "path": "docs/assets/PIPELINE.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "80316491f9951a9c2e023bb50032662c52f620a8f6e01073b86ec5f88612af0c",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/metallic.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "8150e6b73054fdaeccad89efdf0cc3018ca2c0a98f36601e390351f3fb0286e1",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/Surface.mat.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "820878f74effe63afd883c941bf24813e3d9fb7d19a5f592c24a4c5df418d78e",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/Generator.prefab.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "83adb54558cf9d8205b1e9854dcf7e0c02ed46259bd6ab73c69da88a553250bc",
+            "path": "docs/assets/UNITY-AI-2026-11-29.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "84a4f57bce9788340f4dadbe1bbe6e2ffc9301c5371a42933c669a422ae9cfe9",
+            "path": "docs/assets/requests/unity-2026-11-29/disc-launch.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "85c50e5e520421e7b05beacd45d87b3c2c9d276ff78978fde30955653c96c617",
+            "path": "docs/assets/requests/outpost-generator-2026-11-29-preview.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "890bfd4da6d5ac600b241bd2e4b32efde2791ef79415b62d47aef115551f5463",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/metallic_smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "8c1618f6bbe658a9e2c88c2b274c83a4163071975536722887407f3d9186a815",
+            "path": "docs/briefings/images/2026-11-29-showcase/player-4.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "8f3870aedd3ccf419fe7acbae59e895417290270e8a2a54ba99bb05eb719d4e2",
+            "path": "docs/briefings/images/2026-11-29-showcase/player-5.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "925259eae12a41c6e98eb691fdc4f094699ed9ab7ac8c3395ee8bd78c47fc44d",
+            "path": "docs/assets/unity-ai-2026-11-29-provenance.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "9455ac07645ddc04386f9813296b307f82cb8d000e884a66753a9ee58deeaa64",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/Surface.mat",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "96526919cbcfea5689245f333ddade6cf14fe3f3a7dfab679865d1392be75cad",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "96754a52d05254baf8632fa85b5969f0ec8cd22dc0b481eae6fb6f08826ec68f",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/jet-loop.wav.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "979692b5363d51a798901d77f8f098a7b2b74106be86ec7f11018d45c43096a5",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/metallic_smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "97f17ff572e9000d402d723c38ab1cabfba99880a0c1344f959e4ab52d17940a",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/base_color.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "998ea2c56665453a6e518a65232d5ad48521ab9cdde711016281cdc0851dde3a",
+            "path": "docs/assets/requests/outpost-barrier-2026-11-29-preview.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "99e61b5728e73cb97c04670061c6bbb3ab5a4cf0386cc5769f0f928b7b6f2cdf",
+            "path": "docs/briefings/images/2026-11-29-showcase/player-3.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "9a19aa05116aaad056d184580b043a2dc1b5f15f004f679302fd331b8c46a369",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/height.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "9ba6f3cd2da101e9611fb7dfa0664ea046be443cfa470c32e44f9f08b746a89c",
+            "path": "docs/assets/SHOWCASE-CHECKS.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "9c3f2be789d135fa53c4add7deb1d13eb5b9389bf8c508055ef80109498a29e6",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/Supply.prefab.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "9cf9ef81d09bfa44bbbbb0b086fcaa814c4d457ebe14903c63d22780d94274c8",
+            "path": "docs/assets/motion-trials/heavy-idle.glb",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "9e10563facb034be9ef85b3f65f9db43dab5dafcee40514fc6e7812bc40262ae",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Supply/metallic_smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "a2f9e524fee07edb00632ed8e1e0072c2b5a30a45c8643b10b557bad3993dbe0",
+            "path": "docs/assets/requests/unity-2026-11-29/snow.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "a4aabb4457bfada4d0d0e9d68f29ba00e9ef70ca8bc4b52e08a514b913fd9d8e",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/metallic.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "aaea55b4e0907a3d534516fcb2c3ed7495a9c62b612fe9f140f9a70f650746b0",
+            "path": "docs/assets/requests/soldier-scout-2026-11-29-refine.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "abd3972b2d58b30c3eed2f0693e21eaecde1bb9895c309701c07d21609f2a1f3",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/normal.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "acf56d3bf00d5a3f79f5ffab67fbeb99535d4540eed2ea51557fd6c869a7577e",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/basecolor.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "ad5cc6105154fe3b94cbc47c72a7836851b2cc4553d6aa2a5e33408ce43e8bac",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/metallic.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "aefa9951825e50250e870efd89412b4393324f2f6e29431448be88a82fefc150",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/roughness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "af05eaa171c11b395040c83dd19da2cf318373296712cbd2b104bf5a20676a92",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/metallic_smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "b0da62bb8ca580e6b285b9915c9ab764cf364db56caec65b714d821e4bf2722a",
+            "path": "docs/assets/requests/disc-launcher-drum-2026-11-29-preview.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "b18463144c390772139106b633ae42fadaaca6b2a6048e0d30067793501e88b4",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/basecolor.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "b3335f65626a4c72914b5e9b774d7f16fea59e70da8a4333c0601437c06ec3e8",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/basecolor.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "b3702da4bfb5b5ca64a0f974c65666fcffdca79c60532c4297fef74f7155d912",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/height.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "b4347606d26a92b16a743a4880a28f72988b01774d6c0ec14d239acf810aaadb",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/metallic_smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "b64e414658e92e66fdd843645f85ecb7ea91c3d8ae9ad5c627d9e2e84d85eb15",
+            "path": "docs/assets/requests/unity-2026-11-29/pulse-impact.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "b7d480c6abe4f0978d02f0d4bad427650f75d0c4d8695974db535c1834330fc0",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/Surface.mat",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "b8570f6d8ffbb17a3d33b78a8d41f19bd876ae375040d1497ec80bcdcce6db47",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/roughness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "b953f15d2d539599e9e8b563ebe3a9f9da2b574f342b392a75067faf84de18c2",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/normal.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "bca6ebb6514939ea52b9f3bd99539c985cd02cb730a723a2cee44ed8347ef32b",
+            "path": "docs/assets/requests/outpost-generator-2026-11-29-refine.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "bd113bc0be76182f15163e06272de3dcb29064c90644c610222fe49f0ddc1474",
+            "path": "docs/assets/requests/soldier-heavy-2026-11-29-preview.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "c0128d49558888eb6975255baa9533319f5f48d1907e98f07316d5b55ecc648e",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/normal.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "c1a8052d0e2e80789113a1b4f145054809d6e76e9718df56f2392567f89fab3e",
+            "path": "docs/reviews/local-2026-11-29.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "c1f5820da0f67b5d684708277eb511d802fad0c988af50be80046f49e6de3227",
+            "path": "docs/assets/motion-trials/heavy-rig-skeleton.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "c39b4fc943066aec6f4dedc6415416415611c0dd98680bb7cb65d55360cf43f2",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/base_color.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "c441d19d53def8a4fae4ece776512deec8a4e4c0f1575878f605ba968a4d79f9",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/normal.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "c4c2cff179ce5d0f2cdb4a0b5699702ccaa8f1d9f697a07398875c90093cb376",
+            "path": "Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "c60b4f2c2274ac7b7f3ecca64225f74e2c68d16702cdb9ca477d49de74ae3e07",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/roughness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "c9d33413ebdb0a6640a7a406e5d7128ec51f567e14e4dbb03bc5b98fcceb4b66",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "cb0675480b6e4fbf852563994f17fd670713ca79809423d16fad99e6f3afc350",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/metallic.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "ccf2447144345b0be29579161159859e7c4fcf99e2e25c17d695bcd98c82dc44",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/normal.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "cffcc7d13383441827cc4f0690842bb2f4195841011a07f06d82be5a826a378f",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/normal.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "d3b1a360a9a75142c13f2d9c13f9515a46c55bffb76c764a14c0e1ea49bcb7bc",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/metallic.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "d442a610825d2d7eca357466bbdef2cd701bdf38ef35e5be9a7719227d970239",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/Heavy.prefab.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "d498cab54d81751217b1e915f14d666367e0642b1c1cc9837ce7b08bcdfcbc64",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/Surface.mat",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "d79307706a15972fd1e111e995477111de05c255eba0d1c2cad5ac12e4fbe3b0",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/model.fbx",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "d8cac9842c7597fe7eab958bd11e4dac33b118b4c3e77c7ee0938bc7973d7e6a",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/disc-impact.wav.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "db1c51b52bd76cb90342aabcd390ce63ae5c906376f91005d99dc523f69f01fc",
+            "path": "docs/assets/unity-ai-2026-11-29-balance.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "dc77ec7c1166cac0e92f59e052a96b033dd0b1bee60c8b6e2ca9e559c148d49c",
+            "path": "docs/assets/motion-trials/heavy-run-poses.png",
+            "exclude_reason": "binary"
+          },
+          {
+            "item_id": "ddcdd5a6ed8a949c3acab3c9660adf31cbdd8adba25d897f204d33a9a0ac305f",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/pulse-impact.wav",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "ddd1edb07115e148d297730d8cbe938ede0e7525e256e426e6d409f7b888a8ce",
+            "path": "docs/assets/MESHY-2026-11-29.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "de9ce2457e366e922c24cacb24fdb6d318768ea9eee8ef184c0ecb226dd1fdc2",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/Surface.mat.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "e0c9c4a59f00b0e4a501c90de375ab2a5b5b7852877117e08646a426c5e48f49",
+            "path": "docs/reviews/trial-004.md",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "e120e75b253b11983a543e6e2373fe80c218dce87c56fd5d2717c25f7777810f",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/industrial-deck/height.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "e2ef16629fa6632f7edb4f8f66d599ad84f3846ebaca995e32644c353a730cc4",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/metallic.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "e69a43e468842a0434e944283cd977c33675f9a22e5fec0376a4a74bde5a6658",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/metallic.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "e720ed4980bd72100f35265f57b05dc84219fc799c759e386f6facde93fd09fc",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Generator/normal.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "e7e6346b7ccc388a34dc57b3a3ab06520160cec696d9c8af2bc25f29b9bf608e",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/normal.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "e94af5b71c3be844a3a1736455dcd37bc25477b6e855a2b84fd190ed825e2419",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "eaa29c09f52b891c9e2c6553c1a0200821cf81a0aeb58c56eb0cbfd368390b46",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/metallic.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "eb1790980cbb63a24d77083f551e17d582398de6155f18e7a833793e80365d93",
+            "path": "Assets/Siphon/Scenes/SubscriptionShowcase.unity.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "ebddf6ca991d195d736d78978641bf1b1801f2752fae6470eb4696b9d9cd229f",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Plinth.mat",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "ec51fc09dfd3a1c24f65f96735b658e097323c2064b260ddaa3e761a8ac072e2",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/metallic_smoothness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "ecb0fb616d79e6ebb5d80813f17f337bda73fad20419667d9d5e9b65b36a9ea5",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/metallic_smoothness.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "eefbaebe1544df38c3e0a2a2ca6a0b22619ae5de3c5de0f30a4ee8b80bf7ff9c",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/roughness.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "efc939bffbccd00726c6756f84fb72e719c03f3086fed8c39ea5625cdc3e75f7",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/Surface.mat",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "f013b3c147c3d5d5dd4d352e51bc7684a614743649a40bb55f52dba6ff183817",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/basalt/normal.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "f201b347b22863ad6cb9cb26fbb6da89ec7757f00d6b6ab9dff28d7862da9e00",
+            "path": "docs/assets/requests/unity-2026-11-29/jet-loop.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "f24cf79ae7e0df65600a6a589ce46b7cc34f7a3187bb691200241be7ec830da0",
+            "path": "Assets/Siphon/Runtime/SubscriptionShowcase.cs.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "f2d648ecdf8cbb4317d2d5afb0c38d382e98257ffdefab37c4aa9ec0752d23aa",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/snow/height.png.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "f3eb2866b034c4a00cbdf2069e38e846cbb86c043bff3383734deec527c3729b",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Heavy/base_color.png",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "f3ee9216c9ff9e981ba7e56d1332b3e31147b37c51da110f14eb9e70dcab1836",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Audio/pulse-shot.wav.meta",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "f4919e5e9e6158602854edcc6034a8f4072022cdcfd7642b65a45d896f062beb",
+            "path": "docs/assets/requests/soldier-heavy-2026-11-29-refine.json",
+            "exclude_reason": "user_exclude"
+          },
+          {
+            "item_id": "fd82f6294d42905df8fa2355e0a34cff4b13643316c8e8e7ebe72967e234ff53",
+            "path": "Assets/Siphon/Art/SubscriptionShowcase/Scout/Scout.prefab",
+            "exclude_reason": "user_exclude"
+          }
+        ]
+      },
+      "elapsed_ms": 67828
+    }
+  },
+  "issue_comments": [
+    {
+      "url": "https://api.github.com/repos/Jbudone/siphon/issues/comments/7264803641",
+      "html_url": "https://github.com/Jbudone/siphon/pull/4#issuecomment-7264803641",
+      "issue_url": "https://api.github.com/repos/Jbudone/siphon/issues/4",
+      "id": 7264803641,
+      "node_id": "IC_kwDOVvv21M8AAAABsQQbOQ",
+      "user": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-29T23:53:27Z",
+      "updated_at": "2026-11-30T00:04:50Z",
+      "body": "## PR Reviewer Guide \ud83d\udd0d\n\n<!-- pr-agent:review:full -->\n\n#### (Review updated until commit https://github.com/Jbudone/siphon/commit/11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4)\n\n\nHere are some key observations to aid the review process:\n\n<table>\n<tr><td>\u23f1\ufe0f&nbsp;<strong>Estimated effort to review</strong>: 3 \ud83d\udd35\ud83d\udd35\ud83d\udd35\u26aa\u26aa</td></tr>\n<tr><td>\ud83e\uddea&nbsp;<strong>PR contains tests</strong></td></tr>\n<tr><td>\ud83d\udd12&nbsp;<strong>No security concerns identified</strong></td></tr>\n<tr><td>\u26a1&nbsp;<strong>No major issues detected</strong></td></tr>\n</table>\n\n<details>\n<summary>\u2705 Resolved findings</summary>\n\n### Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs:52-55\n\n**Missing Baseline Input**\n\nThe validator reads `artifacts/showcase/baseline.sha256`, which is not part of this diff. I cannot tell whether it is committed or ignored. If it is untracked, the validator throws `FileNotFoundException` on a fresh checkout and exits 1 after the build step has already run. The line parsing also assumes every line has a `|` separator. A blank trailing line would throw `IndexOutOfRangeException` at `fields[1]` and report an unrelated error instead of a baseline mismatch. Either commit the manifest or fail with a clear message, and skip empty lines.\n\n### Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs:18-23\n\n**Hardcoded Machine Path**\n\n`Identity()` compares `Application.dataPath` to an absolute path under `/home/jbud/...`. Every entry point calls it: `Build`, `BuildLinux` and `SubscriptionShowcaseValidation.Run`. On any other checkout path, clone, CI runner or container, the menu items and the validator throw \"Wrong Unity project\" before doing any work. This breaks the claimed reproducible validator/build path outside the author's machine. The project-identity check is intentional per repo guidance. Compare against the project root (for example an environment variable, or a marker file or `ProjectSettings` GUID) instead of one user's home directory.\n\n</details>\n\n<!-- pr-agent-review-state:v1\n{\"findings\":[{\"body\":\"**Hardcoded Machine Path**\\n\\n`Identity()` compares `Application.dataPath` to an absolute path under `/home/jbud/...`. Every entry point calls it: `Build`, `BuildLinux` and `SubscriptionShowcaseValidation.Run`. On any other checkout path, clone, CI runner or container, the menu items and the validator throw \\\"Wrong Unity project\\\" before doing any work. This breaks the claimed reproducible validator/build path outside the author's machine. The project-identity check is intentional per repo guidance. Compare against the project root (for example an environment variable, or a marker file or `ProjectSettings` GUID) instead of one user's home directory.\",\"finding_id\":\"9c50c37fb80e\",\"first_seen\":\"2026-11-29T23:53:26.524580Z\",\"last_seen\":\"2026-11-29T23:53:26.524580Z\",\"last_seen_head_sha\":\"d9032b31e53201336ea85e9d87e2c18b97c4cfdb\",\"line_end\":23,\"line_start\":18,\"path\":\"Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs\",\"resolution_run_id\":\"https://github.com/Jbudone/siphon/commit/11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4\",\"resolved_at\":\"2026-11-30T00:04:50.097445Z\",\"resolved_head_sha\":\"11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4\",\"state\":\"RESOLVED\"},{\"body\":\"**Missing Baseline Input**\\n\\nThe validator reads `artifacts/showcase/baseline.sha256`, which is not part of this diff. I cannot tell whether it is committed or ignored. If it is untracked, the validator throws `FileNotFoundException` on a fresh checkout and exits 1 after the build step has already run. The line parsing also assumes every line has a `|` separator. A blank trailing line would throw `IndexOutOfRangeException` at `fields[1]` and report an unrelated error instead of a baseline mismatch. Either commit the manifest or fail with a clear message, and skip empty lines.\",\"finding_id\":\"b154bbda8dc1\",\"first_seen\":\"2026-11-29T23:53:26.524580Z\",\"last_seen\":\"2026-11-29T23:53:26.524580Z\",\"last_seen_head_sha\":\"d9032b31e53201336ea85e9d87e2c18b97c4cfdb\",\"line_end\":55,\"line_start\":52,\"path\":\"Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs\",\"resolution_run_id\":\"https://github.com/Jbudone/siphon/commit/11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4\",\"resolved_at\":\"2026-11-30T00:04:50.097445Z\",\"resolved_head_sha\":\"11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4\",\"state\":\"RESOLVED\"}],\"last_run\":{\"complete\":true,\"excluded_files\":[],\"head_sha\":\"11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4\",\"kind\":\"full\",\"run_id\":\"https://github.com/Jbudone/siphon/commit/11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4\"},\"schema_version\":1}\n-->\n",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/Jbudone/siphon/issues/comments/7264803641/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": {
+        "id": 15368,
+        "client_id": "Iv1.05c79e9ad1f6bdfa",
+        "slug": "github-actions",
+        "node_id": "MDM6QXBwMTUzNjg=",
+        "owner": {
+          "login": "github",
+          "id": 9919,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjk5MTk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/9919?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/github",
+          "html_url": "https://github.com/github",
+          "followers_url": "https://api.github.com/users/github/followers",
+          "following_url": "https://api.github.com/users/github/following{/other_user}",
+          "gists_url": "https://api.github.com/users/github/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/github/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/github/subscriptions",
+          "organizations_url": "https://api.github.com/users/github/orgs",
+          "repos_url": "https://api.github.com/users/github/repos",
+          "events_url": "https://api.github.com/users/github/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/github/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "name": "GitHub Actions",
+        "description": "Automate your workflow from idea to production",
+        "external_url": "https://help.github.com/en/actions",
+        "html_url": "https://github.com/apps/github-actions",
+        "created_at": "2018-07-30T09:30:17Z",
+        "updated_at": "2026-06-18T16:17:48Z",
+        "permissions": {
+          "actions": "write",
+          "administration": "read",
+          "artifact_metadata": "write",
+          "attestations": "write",
+          "checks": "write",
+          "code_quality": "write",
+          "contents": "write",
+          "copilot_requests": "write",
+          "deployments": "write",
+          "discussions": "write",
+          "drives": "write",
+          "issues": "write",
+          "merge_queues": "write",
+          "metadata": "read",
+          "models": "read",
+          "packages": "write",
+          "pages": "write",
+          "pull_requests": "write",
+          "repository_hooks": "write",
+          "repository_projects": "write",
+          "security_events": "write",
+          "statuses": "write",
+          "vulnerability_alerts": "read"
+        },
+        "events": [
+          "branch_protection_rule",
+          "check_run",
+          "check_suite",
+          "create",
+          "delete",
+          "deployment",
+          "deployment_status",
+          "discussion",
+          "discussion_comment",
+          "fork",
+          "gollum",
+          "issues",
+          "issue_comment",
+          "label",
+          "merge_group",
+          "milestone",
+          "page_build",
+          "public",
+          "pull_request",
+          "pull_request_review",
+          "pull_request_review_comment",
+          "push",
+          "registry_package",
+          "release",
+          "repository",
+          "repository_dispatch",
+          "status",
+          "watch",
+          "workflow_dispatch",
+          "workflow_run"
+        ]
+      },
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/Jbudone/siphon/issues/comments/7264807130",
+      "html_url": "https://github.com/Jbudone/siphon/pull/4#issuecomment-7264807130",
+      "issue_url": "https://api.github.com/repos/Jbudone/siphon/issues/4",
+      "id": 7264807130,
+      "node_id": "IC_kwDOVvv21M8AAAABsQQo2g",
+      "user": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-29T23:53:43Z",
+      "updated_at": "2026-11-30T00:05:20Z",
+      "body": "<!-- ocr-summary -->\n\u2705 **OpenCodeReview**: Review complete: 0 finding(s) across 4 selected item(s).",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/Jbudone/siphon/issues/comments/7264807130/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": {
+        "id": 15368,
+        "client_id": "Iv1.05c79e9ad1f6bdfa",
+        "slug": "github-actions",
+        "node_id": "MDM6QXBwMTUzNjg=",
+        "owner": {
+          "login": "github",
+          "id": 9919,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjk5MTk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/9919?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/github",
+          "html_url": "https://github.com/github",
+          "followers_url": "https://api.github.com/users/github/followers",
+          "following_url": "https://api.github.com/users/github/following{/other_user}",
+          "gists_url": "https://api.github.com/users/github/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/github/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/github/subscriptions",
+          "organizations_url": "https://api.github.com/users/github/orgs",
+          "repos_url": "https://api.github.com/users/github/repos",
+          "events_url": "https://api.github.com/users/github/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/github/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "name": "GitHub Actions",
+        "description": "Automate your workflow from idea to production",
+        "external_url": "https://help.github.com/en/actions",
+        "html_url": "https://github.com/apps/github-actions",
+        "created_at": "2018-07-30T09:30:17Z",
+        "updated_at": "2026-06-18T16:17:48Z",
+        "permissions": {
+          "actions": "write",
+          "administration": "read",
+          "artifact_metadata": "write",
+          "attestations": "write",
+          "checks": "write",
+          "code_quality": "write",
+          "contents": "write",
+          "copilot_requests": "write",
+          "deployments": "write",
+          "discussions": "write",
+          "drives": "write",
+          "issues": "write",
+          "merge_queues": "write",
+          "metadata": "read",
+          "models": "read",
+          "packages": "write",
+          "pages": "write",
+          "pull_requests": "write",
+          "repository_hooks": "write",
+          "repository_projects": "write",
+          "security_events": "write",
+          "statuses": "write",
+          "vulnerability_alerts": "read"
+        },
+        "events": [
+          "branch_protection_rule",
+          "check_run",
+          "check_suite",
+          "create",
+          "delete",
+          "deployment",
+          "deployment_status",
+          "discussion",
+          "discussion_comment",
+          "fork",
+          "gollum",
+          "issues",
+          "issue_comment",
+          "label",
+          "merge_group",
+          "milestone",
+          "page_build",
+          "public",
+          "pull_request",
+          "pull_request_review",
+          "pull_request_review_comment",
+          "push",
+          "registry_package",
+          "release",
+          "repository",
+          "repository_dispatch",
+          "status",
+          "watch",
+          "workflow_dispatch",
+          "workflow_run"
+        ]
+      },
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/Jbudone/siphon/issues/comments/7264950185",
+      "html_url": "https://github.com/Jbudone/siphon/pull/4#issuecomment-7264950185",
+      "issue_url": "https://api.github.com/repos/Jbudone/siphon/issues/4",
+      "id": 7264950185,
+      "node_id": "IC_kwDOVvv21M8AAAABsQZXqQ",
+      "user": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-11-30T00:04:51Z",
+      "updated_at": "2026-11-30T00:04:51Z",
+      "body": "**[Persistent review](https://github.com/Jbudone/siphon/pull/4#issuecomment-7264803641)** updated to latest commit https://github.com/Jbudone/siphon/commit/11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/Jbudone/siphon/issues/comments/7264950185/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": {
+        "id": 15368,
+        "client_id": "Iv1.05c79e9ad1f6bdfa",
+        "slug": "github-actions",
+        "node_id": "MDM6QXBwMTUzNjg=",
+        "owner": {
+          "login": "github",
+          "id": 9919,
+          "node_id": "MDEyOk9yZ2FuaXphdGlvbjk5MTk=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/9919?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/github",
+          "html_url": "https://github.com/github",
+          "followers_url": "https://api.github.com/users/github/followers",
+          "following_url": "https://api.github.com/users/github/following{/other_user}",
+          "gists_url": "https://api.github.com/users/github/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/github/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/github/subscriptions",
+          "organizations_url": "https://api.github.com/users/github/orgs",
+          "repos_url": "https://api.github.com/users/github/repos",
+          "events_url": "https://api.github.com/users/github/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/github/received_events",
+          "type": "Organization",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "name": "GitHub Actions",
+        "description": "Automate your workflow from idea to production",
+        "external_url": "https://help.github.com/en/actions",
+        "html_url": "https://github.com/apps/github-actions",
+        "created_at": "2018-07-30T09:30:17Z",
+        "updated_at": "2026-06-18T16:17:48Z",
+        "permissions": {
+          "actions": "write",
+          "administration": "read",
+          "artifact_metadata": "write",
+          "attestations": "write",
+          "checks": "write",
+          "code_quality": "write",
+          "contents": "write",
+          "copilot_requests": "write",
+          "deployments": "write",
+          "discussions": "write",
+          "drives": "write",
+          "issues": "write",
+          "merge_queues": "write",
+          "metadata": "read",
+          "models": "read",
+          "packages": "write",
+          "pages": "write",
+          "pull_requests": "write",
+          "repository_hooks": "write",
+          "repository_projects": "write",
+          "security_events": "write",
+          "statuses": "write",
+          "vulnerability_alerts": "read"
+        },
+        "events": [
+          "branch_protection_rule",
+          "check_run",
+          "check_suite",
+          "create",
+          "delete",
+          "deployment",
+          "deployment_status",
+          "discussion",
+          "discussion_comment",
+          "fork",
+          "gollum",
+          "issues",
+          "issue_comment",
+          "label",
+          "merge_group",
+          "milestone",
+          "page_build",
+          "public",
+          "pull_request",
+          "pull_request_review",
+          "pull_request_review_comment",
+          "push",
+          "registry_package",
+          "release",
+          "repository",
+          "repository_dispatch",
+          "status",
+          "watch",
+          "workflow_dispatch",
+          "workflow_run"
+        ]
+      },
+      "minimized": null
+    }
+  ],
+  "inline_comments": [
+    {
+      "url": "https://api.github.com/repos/Jbudone/siphon/pulls/comments/4733792540",
+      "pull_request_review_id": 6105485819,
+      "id": 4733792540,
+      "node_id": "PRRC_kwDOVvv21M8AAAABGifxHA",
+      "diff_hunk": "@@ -0,0 +1,148 @@\n+using System;\n+using System.IO;\n+using UnityEditor;\n+using UnityEditor.Build.Reporting;\n+using UnityEditor.SceneManagement;\n+using UnityEngine;\n+using UnityEngine.Rendering;\n+\n+namespace Siphon.Editor\n+{\n+    public static class SubscriptionShowcaseBuilder\n+    {\n+        public const string Folder = \"Assets/Siphon/Art/SubscriptionShowcase\";\n+        public const string ScenePath = \"Assets/Siphon/Scenes/SubscriptionShowcase.unity\";\n+        public static readonly string[] Models = { \"Generator\", \"Supply\", \"Heavy\", \"Scout\" };\n+        public static readonly string[] Surfaces = { \"basalt\", \"snow\", \"industrial-deck\" };\n+        public static readonly string[] Sounds = { \"pulse-shot\", \"pulse-impact\", \"disc-launch\", \"disc-impact\", \"jet-loop\", \"grapple-launch\" };\n+        public static void Identity()\n+        {\n+            if (Path.GetFullPath(Application.dataPath) != \"/home/jbud/jdrive/jstuff/work/personal/siphon/Assets\")",
+      "path": "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs",
+      "commit_id": "d9032b31e53201336ea85e9d87e2c18b97c4cfdb",
+      "original_commit_id": "d9032b31e53201336ea85e9d87e2c18b97c4cfdb",
+      "user": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<!-- ocr-46325627181-1-5c5cdf8c8de2c3ca -->\n![bug \u00b7 high](https://img.shields.io/badge/bug-high-red)\nIdentity() compares against a hardcoded absolute path from one developer's machine. Build(), BuildLinux() and SubscriptionShowcaseValidation.Run() all call it first. On any other checkout, CI runner or machine they throw \"Wrong Unity project\", so the showcase can't be built or validated there. Compare against the expected project by something portable instead. Examples are the presence of the showcase folder or a project marker, or an environment-variable override.\n\n**Suggestion:**\n```suggestion\nvar root = Directory.GetParent(Application.dataPath).FullName;\nif (!AssetDatabase.IsValidFolder(\"Assets/Siphon\"))\n    throw new Exception(\"Wrong Unity project: \" + Application.dataPath);\nDebug.Log(\"SHOWCASE projectPath verified: \" + root);\n```",
+      "created_at": "2026-11-29T23:53:44Z",
+      "updated_at": "2026-11-29T23:53:44Z",
+      "html_url": "https://github.com/Jbudone/siphon/pull/4#discussion_r4733792540",
+      "pull_request_url": "https://api.github.com/repos/Jbudone/siphon/pulls/4",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/Jbudone/siphon/pulls/comments/4733792540"
+        },
+        "html": {
+          "href": "https://github.com/Jbudone/siphon/pull/4#discussion_r4733792540"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/Jbudone/siphon/pulls/4"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/Jbudone/siphon/pulls/comments/4733792540/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 20,
+      "side": "RIGHT",
+      "author_association": "NONE",
+      "original_position": 20,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/Jbudone/siphon/pulls/comments/4733792563",
+      "pull_request_review_id": 6105485819,
+      "id": 4733792563,
+      "node_id": "PRRC_kwDOVvv21M8AAAABGifxMw",
+      "diff_hunk": "@@ -0,0 +1,148 @@\n+using System;\n+using System.IO;\n+using UnityEditor;\n+using UnityEditor.Build.Reporting;\n+using UnityEditor.SceneManagement;\n+using UnityEngine;\n+using UnityEngine.Rendering;\n+\n+namespace Siphon.Editor\n+{\n+    public static class SubscriptionShowcaseBuilder\n+    {\n+        public const string Folder = \"Assets/Siphon/Art/SubscriptionShowcase\";\n+        public const string ScenePath = \"Assets/Siphon/Scenes/SubscriptionShowcase.unity\";\n+        public static readonly string[] Models = { \"Generator\", \"Supply\", \"Heavy\", \"Scout\" };\n+        public static readonly string[] Surfaces = { \"basalt\", \"snow\", \"industrial-deck\" };\n+        public static readonly string[] Sounds = { \"pulse-shot\", \"pulse-impact\", \"disc-launch\", \"disc-impact\", \"jet-loop\", \"grapple-launch\" };\n+        public static void Identity()\n+        {\n+            if (Path.GetFullPath(Application.dataPath) != \"/home/jbud/jdrive/jstuff/work/personal/siphon/Assets\")\n+                throw new Exception(\"Wrong Unity project: \" + Application.dataPath);\n+            Debug.Log(\"SHOWCASE projectPath verified: \" + Directory.GetParent(Application.dataPath).FullName);\n+        }\n+        [MenuItem(\"Siphon/Build subscription showcase scene\")]\n+        public static void Build()\n+        {\n+            Identity(); AssetDatabase.Refresh();\n+            foreach (string name in Models)\n+            {\n+                var importer = (ModelImporter)AssetImporter.GetAtPath(Folder + \"/\" + name + \"/model.fbx\");\n+                if (importer == null) throw new Exception(\"Missing model \" + name);\n+                importer.addCollider = false; importer.materialImportMode = ModelImporterMaterialImportMode.None;\n+                importer.importAnimation = false; importer.SaveAndReimport();\n+                MaterialFor(name, true);\n+            }\n+            foreach (string name in Surfaces) MaterialFor(name, false);\n+            var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);\n+            RenderSettings.ambientMode = AmbientMode.Flat; RenderSettings.ambientLight = new Color(0.3f, 0.33f, 0.38f);\n+            RenderSettings.fog = false;\n+            var light = new GameObject(\"Gallery key light\").AddComponent<Light>(); light.type = LightType.Directional;\n+            light.intensity = 1.2f; light.transform.rotation = Quaternion.Euler(45, -35, 0); light.shadows = LightShadows.Soft;\n+            var fill = new GameObject(\"Gallery fill light\").AddComponent<Light>(); fill.type = LightType.Directional;\n+            fill.intensity = 0.45f; fill.transform.rotation = Quaternion.Euler(35, 150, 0);\n+            var camera = new GameObject(\"Gallery camera\").AddComponent<Camera>(); camera.tag = \"MainCamera\";\n+            camera.backgroundColor = new Color(0.045f, 0.065f, 0.09f); camera.clearFlags = CameraClearFlags.SolidColor;\n+            camera.nearClipPlane = 0.1f; camera.farClipPlane = 100; camera.gameObject.AddComponent<AudioListener>();\n+            var control = new GameObject(\"Showcase controls\").AddComponent<SubscriptionShowcase>(); control.view = camera;\n+            control.audition = control.gameObject.AddComponent<AudioSource>(); control.audition.playOnAwake = false;\n+            control.audition.volume = 0.2f; control.audition.spatialBlend = 0;\n+            control.clips = new AudioClip[Sounds.Length];\n+            for (int i = 0; i < Sounds.Length; i++)\n+            {\n+                string path = Folder + \"/Audio/\" + Sounds[i] + \".wav\";\n+                var importer = (AudioImporter)AssetImporter.GetAtPath(path);\n+                if (importer == null) throw new Exception(\"Missing audio \" + path);\n+                var settings = importer.defaultSampleSettings; settings.loadType = AudioClipLoadType.DecompressOnLoad;\n+                settings.compressionFormat = AudioCompressionFormat.PCM; settings.preloadAudioData = true;\n+                importer.defaultSampleSettings = settings; importer.SaveAndReimport();\n+                control.clips[i] = AssetDatabase.LoadAssetAtPath<AudioClip>(path);\n+            }\n+            var neutral = Solid(\"Plinth\", new Color(0.1f, 0.14f, 0.19f));\n+            Cube(\"Gallery floor\", new Vector3(0, -0.14f, 1), new Vector3(19, 0.2f, 15), Solid(\"Floor\", new Color(0.055f, 0.075f, 0.1f)));\n+            control.exhibits = new Transform[7]; control.labels = new TextMesh[7];\n+            control.titles = new[] { \"Power generator \u00b7 3m\", \"Supply locker \u00b7 2m\", \"Heavy infantry \u00b7 1.9m\", \"Scout infantry \u00b7 1.8m\", \"Basalt \u00b7 PBR study\", \"Snow \u00b7 PBR study\", \"Industrial deck \u00b7 PBR study\" };\n+            float[] dimensions = { 3, 2, 1.9f, 1.8f };\n+            for (int i = 0; i < Models.Length; i++)\n+            {\n+                var root = new GameObject(Models[i]); var mesh = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(Folder + \"/\" + Models[i] + \"/model.fbx\"), root.transform);\n+                if (i >= 1) mesh.transform.localRotation = Quaternion.Euler(0, 180, 0);\n+                var renderers = mesh.GetComponentsInChildren<Renderer>(); var bounds = BoundsOf(renderers);\n+                float scale = dimensions[i] / (i == 0 ? bounds.size.x : bounds.size.y); mesh.transform.localScale *= scale;\n+                mesh.transform.localPosition = new Vector3(-bounds.center.x * scale, -bounds.min.y * scale, -bounds.center.z * scale);\n+                foreach (var renderer in renderers)\n+                {\n+                    var mats = renderer.sharedMaterials; for (int m = 0; m < mats.Length; m++) mats[m] = AssetDatabase.LoadAssetAtPath<Material>(Folder + \"/\" + Models[i] + \"/Surface.mat\"); renderer.sharedMaterials = mats;\n+                }\n+                string prefab = Folder + \"/\" + Models[i] + \"/\" + Models[i] + \".prefab\";\n+                PrefabUtility.SaveAsPrefabAsset(root, prefab); UnityEngine.Object.DestroyImmediate(root);\n+                root = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(prefab));\n+                root.transform.position = new Vector3(-6 + i * 4, 0.4f, 4);\n+                control.exhibits[i] = root.transform;\n+                Cube(Models[i] + \" plinth\", new Vector3(-6 + i * 4, 0.18f, 4), new Vector3(3.5f, 0.4f, 3), neutral);\n+                control.labels[i] = Label((i + 1) + \" / \" + Models[i], new Vector3(-6 + i * 4, 0.65f, 2.25f));\n+            }\n+            for (int i = 0; i < Surfaces.Length; i++)\n+            {\n+                float x = -5 + i * 5; var root = new GameObject(Surfaces[i]); root.transform.position = new Vector3(x, 0, -2);\n+                control.exhibits[i + 4] = root.transform;\n+                var material = AssetDatabase.LoadAssetAtPath<Material>(Folder + \"/\" + Surfaces[i] + \"/Surface.mat\");\n+                var sphere = GameObject.CreatePrimitive(PrimitiveType.Sphere); sphere.name = \"Surface sphere\";\n+                sphere.transform.SetParent(root.transform, false); sphere.transform.localPosition = new Vector3(0, 1.1f, 0); sphere.transform.localScale = Vector3.one * 1.5f;\n+                sphere.GetComponent<Renderer>().sharedMaterial = material; UnityEngine.Object.DestroyImmediate(sphere.GetComponent<Collider>());\n+                var floor = Cube(\"Surface tile\", new Vector3(x, 0.03f, -2), new Vector3(3.6f, 0.1f, 3.6f), material);\n+                floor.transform.SetParent(root.transform, true);\n+                control.labels[i + 4] = Label((i + 5) + \" / \" + Surfaces[i], new Vector3(x, 0.4f, -4));\n+            }\n+            camera.transform.position = new Vector3(12, 10, -17); camera.transform.LookAt(new Vector3(0, -0.5f, 1)); camera.fieldOfView = 46;\n+            AssetDatabase.SaveAssets(); EditorSceneManager.SaveScene(scene, ScenePath);\n+            Debug.Log(\"SHOWCASE scene saved; existing scenes/build settings untouched.\");\n+        }\n+        public static Bounds BoundsOf(Renderer[] renderers)\n+        { if (renderers.Length == 0) throw new Exception(\"No renderer\"); var bounds = renderers[0].bounds; foreach (var r in renderers) bounds.Encapsulate(r.bounds); return bounds; }\n+        private static void MaterialFor(string name, bool meshy)\n+        {\n+            string folder = Folder + \"/\" + name;\n+            foreach (string path in Directory.GetFiles(folder, \"*.png\"))\n+            {\n+                var importer = (TextureImporter)AssetImporter.GetAtPath(path);\n+                importer.textureType = Path.GetFileName(path) == \"normal.png\" ? TextureImporterType.NormalMap : TextureImporterType.Default;\n+                importer.sRGBTexture = Path.GetFileName(path) == (meshy ? \"base_color.png\" : \"basecolor.png\");\n+                importer.alphaSource = TextureImporterAlphaSource.FromInput; importer.textureCompression = TextureImporterCompression.Uncompressed;\n+                importer.maxTextureSize = 2048; importer.SaveAndReimport();\n+            }\n+            var mat = Solid(name + \"/Surface\", Color.white);\n+            mat.SetTexture(\"_BaseMap\", AssetDatabase.LoadAssetAtPath<Texture2D>(folder + \"/\" + (meshy ? \"base_color.png\" : \"basecolor.png\")));\n+            mat.SetTexture(\"_BumpMap\", AssetDatabase.LoadAssetAtPath<Texture2D>(folder + \"/normal.png\")); mat.EnableKeyword(\"_NORMALMAP\");\n+            mat.SetTexture(\"_MetallicGlossMap\", AssetDatabase.LoadAssetAtPath<Texture2D>(folder + \"/metallic_smoothness.png\"));\n+            mat.SetFloat(\"_Metallic\", 1); mat.SetFloat(\"_Smoothness\", 1); mat.SetFloat(\"_SmoothnessTextureChannel\", 0); mat.EnableKeyword(\"_METALLICSPECGLOSSMAP\");\n+            // Unity AI supplies smoothness directly; Meshy roughness was inverted during staging.\n+            mat.SetTextureScale(\"_BaseMap\", Vector2.one); EditorUtility.SetDirty(mat);\n+        }\n+        private static Material Solid(string name, Color color)\n+        {\n+            string path = Folder + \"/\" + name + \".mat\"; var mat = AssetDatabase.LoadAssetAtPath<Material>(path);\n+            if (mat == null) { mat = new Material(Shader.Find(RenderSetup.LitShader)); AssetDatabase.CreateAsset(mat, path); }\n+            mat.color = color; EditorUtility.SetDirty(mat); return mat;\n+        }\n+        private static GameObject Cube(string name, Vector3 position, Vector3 size, Material material)\n+        {\n+            var cube = GameObject.CreatePrimitive(PrimitiveType.Cube); cube.name = name; cube.transform.position = position;\n+            cube.transform.localScale = size; cube.GetComponent<Renderer>().sharedMaterial = material; UnityEngine.Object.DestroyImmediate(cube.GetComponent<Collider>()); return cube;\n+        }\n+        private static TextMesh Label(string title, Vector3 position)\n+        {\n+            var text = new GameObject(title).AddComponent<TextMesh>(); text.text = title; text.anchor = TextAnchor.MiddleCenter;",
+      "path": "Assets/Siphon/Editor/SubscriptionShowcaseBuilder.cs",
+      "commit_id": "11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+      "original_commit_id": "d9032b31e53201336ea85e9d87e2c18b97c4cfdb",
+      "user": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<!-- ocr-46325627181-1-d5e48d8eccd913e4 -->\n![bug \u00b7 medium](https://img.shields.io/badge/bug-medium-orange)\nThe label TextMesh is created with AddComponent and no `font` is set. Its auto-added MeshRenderer is never given a font material. I haven't run this in the editor. In my experience, script-created TextMeshes in this state often render nothing, or leave the renderer's `sharedMaterial` null. Two things would then break. The overview labels in the saved scene would be invisible. `SubscriptionShowcaseValidation` would also throw on its `material != null` check for every renderer, including the 7 label renderers. To avoid this, assign `text.font` (for example `Resources.GetBuiltinResource<Font>(\"LegacyRuntime.ttf\")`) and set `GetComponent<MeshRenderer>().sharedMaterial = text.font.material`.\n\n**Suggestion:**\n```suggestion\nvar text = new GameObject(title).AddComponent<TextMesh>(); text.text = title; text.anchor = TextAnchor.MiddleCenter;\n            text.font = Resources.GetBuiltinResource<Font>(\"LegacyRuntime.ttf\");\n            text.GetComponent<MeshRenderer>().sharedMaterial = text.font.material;\n```",
+      "created_at": "2026-11-29T23:53:44Z",
+      "updated_at": "2026-11-29T23:53:44Z",
+      "html_url": "https://github.com/Jbudone/siphon/pull/4#discussion_r4733792563",
+      "pull_request_url": "https://api.github.com/repos/Jbudone/siphon/pulls/4",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/Jbudone/siphon/pulls/comments/4733792563"
+        },
+        "html": {
+          "href": "https://github.com/Jbudone/siphon/pull/4#discussion_r4733792563"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/Jbudone/siphon/pulls/4"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/Jbudone/siphon/pulls/comments/4733792563/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 145,
+      "original_line": 135,
+      "side": "RIGHT",
+      "author_association": "NONE",
+      "original_position": 135,
+      "position": 145,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    },
+    {
+      "url": "https://api.github.com/repos/Jbudone/siphon/pulls/comments/4733792574",
+      "pull_request_review_id": 6105485819,
+      "id": 4733792574,
+      "node_id": "PRRC_kwDOVvv21M8AAAABGifxPg",
+      "diff_hunk": "@@ -0,0 +1,74 @@\n+using System;\n+using System.IO;\n+using System.Security.Cryptography;\n+using UnityEditor;\n+using UnityEditor.SceneManagement;\n+using UnityEngine;\n+\n+namespace Siphon.Editor\n+{\n+    public static class SubscriptionShowcaseValidation\n+    {\n+        public static void Run()\n+        {\n+            try\n+            {\n+                SubscriptionShowcaseBuilder.Identity();\n+                SubscriptionShowcaseBuilder.Build();\n+                EditorSceneManager.OpenScene(SubscriptionShowcaseBuilder.ScenePath);\n+                var control = UnityEngine.Object.FindAnyObjectByType<SubscriptionShowcase>();\n+                Require(control != null && control.view != null && control.exhibits.Length == 7 && control.labels.Length == 7, \"Seven exhibits and camera serialized\");\n+                Require(control.audition != null && !control.audition.playOnAwake && control.audition.volume <= 0.2f && control.audition.spatialBlend == 0, \"Safe audition source\");\n+                Require(control.clips.Length == 6 && control.view.GetComponent<AudioListener>() != null, \"Audio listener and six clips\");\n+                foreach (var clip in control.clips)\n+                {\n+                    Require(clip != null && clip.samples > 0 && clip.length > 0 && clip.channels > 0, \"Imported playable clip\");\n+                    var samples = new float[clip.samples * clip.channels]; Require(clip.LoadAudioData() && clip.GetData(samples, 0), \"Readable audio data\");\n+                    bool signal = false; foreach (float sample in samples) { Require(!float.IsNaN(sample) && Mathf.Abs(sample) <= 1, \"Finite unclipped sample\"); signal |= Mathf.Abs(sample) > 0.0001f; }\n+                    Require(signal, \"Audio contains signal: \" + clip.name);\n+                }\n+                for (int i = 0; i < 4; i++)\n+                {\n+                    var root = control.exhibits[i]; Require(PrefabUtility.IsPartOfPrefabInstance(root.gameObject), \"Persistent prefab \" + root.name);\n+                    var bounds = SubscriptionShowcaseBuilder.BoundsOf(root.GetComponentsInChildren<Renderer>());\n+                    float expected = new[] { 3f, 2f, 1.9f, 1.8f }[i];\n+                    Require(Mathf.Abs((i == 0 ? bounds.size.x : bounds.size.y) - expected) < 0.002f, \"Intentional scale \" + root.name);\n+                    Require(root.GetComponentsInChildren<Collider>().Length == 0, \"No gameplay colliders\");\n+                    Debug.Log(\"SHOWCASE fitted \" + root.name + \" bounds=\" + bounds.size);\n+                }\n+                foreach (var renderer in UnityEngine.Object.FindObjectsByType<Renderer>())\n+                    foreach (var material in renderer.sharedMaterials)\n+                        Require(material != null && material.shader != null && !ShaderUtil.ShaderHasError(material.shader)\n+                            && material.shader.name != \"Hidden/InternalErrorShader\", \"No missing/pink scene materials: \" + renderer.name);\n+                foreach (string path in Directory.GetFiles(SubscriptionShowcaseBuilder.Folder, \"*.png\", SearchOption.AllDirectories))\n+                {\n+                    var importer = (TextureImporter)AssetImporter.GetAtPath(path); string name = Path.GetFileName(path);\n+                    Require(importer != null && importer.sRGBTexture == (name == \"base_color.png\" || name == \"basecolor.png\"), \"Texture color space: \" + path);\n+                    Require((importer.textureType == TextureImporterType.NormalMap) == (name == \"normal.png\"), \"Normal import: \" + path);\n+                    if (name == \"metallic_smoothness.png\") Require(importer.DoesSourceTextureHaveAlpha(), \"Smoothness alpha retained\");\n+                }\n+                foreach (string name in SubscriptionShowcaseBuilder.Models) CheckMaterial(name);\n+                foreach (string name in SubscriptionShowcaseBuilder.Surfaces) CheckMaterial(name);\n+                foreach (string line in File.ReadAllLines(\"artifacts/showcase/baseline.sha256\"))\n+                {\n+                    string[] fields = line.Split('|'); Require(File.Exists(fields[1]) && Hash(fields[1]) == fields[0], \"Baseline bytes unchanged: \" + fields[1]);",
+      "path": "Assets/Siphon/Editor/SubscriptionShowcaseValidation.cs",
+      "commit_id": "d9032b31e53201336ea85e9d87e2c18b97c4cfdb",
+      "original_commit_id": "d9032b31e53201336ea85e9d87e2c18b97c4cfdb",
+      "user": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<!-- ocr-46325627181-1-881efff461f345dd -->\n![bug \u00b7 low](https://img.shields.io/badge/bug-low-green)\n`fields[1]` is read without checking the line format. A blank line, such as a trailing one, or a malformed entry makes `Split('|')` return one element. The validator then fails with IndexOutOfRangeException instead of a clear message. The baseline file is gitignored (`/artifacts/`), so its format isn't guaranteed. Skip empty lines and require `fields.Length == 2`.\n\n**Suggestion:**\n```suggestion\nif (string.IsNullOrWhiteSpace(line)) continue;\nstring[] fields = line.Split('|'); Require(fields.Length == 2, \"Malformed baseline line: \" + line);\nRequire(File.Exists(fields[1]) && Hash(fields[1]) == fields[0], \"Baseline bytes unchanged: \" + fields[1]);\n```",
+      "created_at": "2026-11-29T23:53:44Z",
+      "updated_at": "2026-11-29T23:53:44Z",
+      "html_url": "https://github.com/Jbudone/siphon/pull/4#discussion_r4733792574",
+      "pull_request_url": "https://api.github.com/repos/Jbudone/siphon/pulls/4",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/Jbudone/siphon/pulls/comments/4733792574"
+        },
+        "html": {
+          "href": "https://github.com/Jbudone/siphon/pull/4#discussion_r4733792574"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/Jbudone/siphon/pulls/4"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/Jbudone/siphon/pulls/comments/4733792574/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": null,
+      "original_line": 54,
+      "side": "RIGHT",
+      "author_association": "NONE",
+      "original_position": 54,
+      "position": 1,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "ocr_run_metadata": {
+    "conclusion": "success",
+    "databaseId": 46326661713,
+    "headSha": "11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+    "jobs": [
+      {
+        "completedAt": "2026-11-30T00:05:23Z",
+        "conclusion": "success",
+        "databaseId": 141546921672,
+        "name": "review",
+        "startedAt": "2026-11-30T00:03:58Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-11-30T00:04:01Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-11-30T00:03:58Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T00:05:20Z",
+            "conclusion": "success",
+            "name": "Review through Alibaba Open Code Review",
+            "number": 2,
+            "startedAt": "2026-11-30T00:04:01Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T00:05:21Z",
+            "conclusion": "success",
+            "name": "Retain Open Code Review audit reports",
+            "number": 3,
+            "startedAt": "2026-11-30T00:05:20Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T00:05:21Z",
+            "conclusion": "success",
+            "name": "Verify selected review coverage completed",
+            "number": 4,
+            "startedAt": "2026-11-30T00:05:21Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T00:05:21Z",
+            "conclusion": "success",
+            "name": "Post Review through Alibaba Open Code Review",
+            "number": 8,
+            "startedAt": "2026-11-30T00:05:21Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T00:05:22Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 9,
+            "startedAt": "2026-11-30T00:05:21Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/Jbudone/siphon/actions/runs/46326661713/job/141546921672"
+      }
+    ],
+    "url": "https://github.com/Jbudone/siphon/actions/runs/46326661713",
+    "workflowName": "Open Code Review"
+  },
+  "pr_agent_run_metadata": {
+    "conclusion": "success",
+    "databaseId": 46326661717,
+    "headSha": "11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+    "jobs": [
+      {
+        "completedAt": "2026-11-30T00:04:54Z",
+        "conclusion": "success",
+        "databaseId": 141546923493,
+        "name": "review",
+        "startedAt": "2026-11-30T00:03:59Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-11-30T00:04:02Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-11-30T00:04:00Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T00:04:13Z",
+            "conclusion": "success",
+            "name": "Build The-PR-Agent/pr-agent@a76cb9111b6a944094e874b3d467c4e546946e7b",
+            "number": 2,
+            "startedAt": "2026-11-30T00:04:02Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T00:04:52Z",
+            "conclusion": "success",
+            "name": "Review through PR-Agent",
+            "number": 3,
+            "startedAt": "2026-11-30T00:04:13Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T00:04:52Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 4,
+            "startedAt": "2026-11-30T00:04:52Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/Jbudone/siphon/actions/runs/46326661717/job/141546923493"
+      }
+    ],
+    "url": "https://github.com/Jbudone/siphon/actions/runs/46326661717",
+    "workflowName": "PR-Agent review"
+  },
+  "remote_availability": {
+    "overview_sha256": "6930ee8f07dd9ddfc6e672b80a2fbd11f553c9e11eab512ebcbc6342edbc85c4",
+    "overview_bytes": 297334,
+    "lfs_uploaded_objects": 52,
+    "lfs_uploaded_bytes_approx": 156000000,
+    "representative_lfs_path": "docs/assets/motion-trials/heavy-rig.glb",
+    "representative_lfs_sha256": "658c5035940d1b9a25d84e0b7a2852c59bea5104ed0c232b78b558b83ebf12a4",
+    "representative_lfs_bytes": 7588208,
+    "overview_head": "11be2146e3e8a9c6ccdd57e44b54dcfd54edb7b4",
+    "representative_lfs_head": "d9032b31e53201336ea85e9d87e2c18b97c4cfdb"
+  },
+  "post_merge_hash_audit": {
+    "source_inputs": 341,
+    "build_files": 283,
+    "logs": 4,
+    "screenshots": 8,
+    "result": "All current bytes match final recorded provenance after integration. No engine rerun or source edits."
+  }
+}

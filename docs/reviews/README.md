@@ -19,3 +19,5 @@ Use the PR discussions and retained reports to inspect confirmed correctness bug
 GitHub PR comments/reviews retain the discussion. Actions artifacts retain the supported machine reports for the configured period; copy useful records into this directory before they expire. Avoid committing credentials, signed download URLs or provider headers. Generated Unity scenes, imported assets and LFS pointers are poor inputs for source review; record each tool's actual exclusions rather than claiming identical coverage. Human checks of Unity references remain necessary.
 
 No Langfuse service or automatic scoring is being installed for this trial. This directory captures evidence for the later audit requested by the user.
+
+[Trial 004](trial-004.md) covers the actual subscription showcase PR #4. Both hosted tools caught portability failures missed by initial local review. A fresh fix worker and separate fresh reviewer verified the corrections; both final hosted runs passed, OCR 4/4 complete, PR-Agent full diff under cap. Initial/final outputs and dispositions retained; no tool winner or attributable dollar cost established.
